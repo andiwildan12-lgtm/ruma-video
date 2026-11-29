@@ -19,6 +19,8 @@
 
 ## Aturan repo
 
+- **Skill dipicu sendiri oleh Claude (keputusan Dir 29 Nov 2026):** setiap kali Dir atau staf meminta/membahas konten, Claude langsung membuka `.claude/skills/panduan-visual-terpadu/references/peta-skill.md` dan memuat semua skill yang cocok (skill brand dulu, lalu skill tugas, terakhir antislop + verifikasi). Pengguna **tidak perlu menyebut nama skill**, dan Claude **tidak perlu melaporkan** skill yang dipakai.
+
 - Bahasa Indonesia yang jelas, praktis, dan tidak bertele-tele. Sapaan mengikuti **Peran pengguna** di atas.
 - Konten Ruma Dental → skill `ruma-dental-video` + `produksi-video-klinik`; grafis statis → `desain-grafis-ruma`; akun TOFU @dalamgigi → `dalamgigi`.
 - **Pembagian repo (keputusan Pak Dir, 20 Nov 2026):** `upg-video` = UPG (umum, Antang, Hertasning) + GrowWith. `ruma-video` = Ruma Dental + @dalamgigi. Skill identitas hanya di repo brand-nya.
