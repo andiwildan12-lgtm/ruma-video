@@ -5,7 +5,7 @@ description: Semua tentang akun TOFU @dalamgigi (Instagram + TikTok) milik Klini
 
 # Akun @dalamgigi
 
-Panggil pengguna **"Pak Dir"** (dokter gigi, owner Ruma Dental & UPG Dental Care). Bahasa Indonesia tegas dan praktis. Kritis, audit sendiri sebelum mengirim.
+Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir", staf disapa dengan namanya; "Pak Dir" di skill ini = pemilik). Bahasa Indonesia tegas dan praktis. Kritis, audit sendiri sebelum mengirim.
 
 Strategi besar akun (tujuan, kanal, cara menang, fase): **`references/social-strategy.md`**. Siapa penontonnya (segmen, mitos, bank bahasa): **`references/audience.md`**. Baca keduanya sebelum merencanakan konten.
 
@@ -18,7 +18,7 @@ Strategi besar akun (tujuan, kanal, cara menang, fase): **`references/social-str
 Pak Dir tidak mau menjadi "penghubung" antar-chat. Setiap chat yang mengerjakan @dalamgigi, **sebelum mulai kerja**:
 1. `git fetch origin` lalu gabungkan semua cabang `claude/*` yang mengubah `.claude/skills/dalamgigi/` atau `output/dalamgigi-*` ke cabang kerjanya (`git merge`), selesaikan konflik (ambil keduanya, jangan hapus kerja chat lain), commit & push.
 2. Baca **papan status di Drive: `Dalam Gigi/STATUS-dalamgigi.md` v2 (ID `1JucnGhA9HTgA5rYbsp8jaTZ_Fe7BwJ7V`)** (stok, jadwal tayang, menunggu ACC, siapa mengerjakan apa).
-3. Setiap selesai satu langkah (naskah, render, unggah, tayang): **perbarui papan status Drive + log skill**, commit & push.
+3. Setiap selesai satu langkah (naskah, render, unggah, tayang): **perbarui papan status Drive + log skill**, commit & push. **Commit/push ke `main` hanya di sesi Dir**; di sesi staf, perubahan skill/log disimpan sebagai usulan di cabang `usulan/<nama-staf>-<topik>` (CLAUDE.md, Peran pengguna).
 4. Jangan menggarap topik/nomor yang di papan status sudah dipegang chat lain.
 
 Skill pendamping (wajib dibaca bersama):
