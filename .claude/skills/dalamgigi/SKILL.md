@@ -218,6 +218,8 @@ Isi dari komentar "mau dibahas apa lagi?". Topik dengan peminta terbanyak diprio
 
 | 09 | 25 Nov 2026 18.46 WITA (manual Pak Dir) | sikat keras → ngilu kena dingin | - | Caption tanpa #makassar & tanpa cara bernomor (melanggar keputusan 23 Nov #3). #08: 2 hashtag terakhir tanpa # (benanggigi makassar), simpan 2 / 1,4 rb views. Windsor pulih 25 Nov setelah akun Facebook dilepas |
 
+| 10/11 | 27 Nov (kopi, 2 hashtag tanpa #, ditambal komentar) · 29 Nov 18.53 WITA (habis sikat jangan kumur banyak) | - | - | #11: caption lolos checklist (5 hashtag, #makassar, cara bernomor) — aturan 5 hashtag terbukti jalan. 1,3 rb views & 5 simpan ±1,5 jam |
+
 Naskah + hasil audit per konten (di `ruma-dental-video/references/`): #01 `naskah-scaling-160.md`, #02 `naskah-lubang-gua-02.md`, #03 `naskah-domino-03.md`, #04 `naskah-sakit-04.md`, #05 `naskah-gusi-05.md`, #06 naskah di caption + `scripts/napas_cfg.json`. Rencana dan caption #01: `rencana-konten-dalamgigi.md`.
 File video tidak masuk Git (sesi cloud sementara): selalu ingatkan Pak Dir mengunduh.
 
