@@ -5,9 +5,13 @@ description: Semua tentang akun TOFU @dalamgigi (Instagram + TikTok) milik Klini
 
 # Akun @dalamgigi
 
+<<<<<<< HEAD
 > **Anti-slop (21 Nov 2026):** semua naskah, teks layar, sampul, caption, dan balasan admin wajib lulus *Audit Tulisan Anti-Slop* di skill `produksi-video-klinik` bagian 2c (tanpa klaim/angka karangan, tanpa kata kosong, tanpa tanda pisah panjang, suara brand tetap ada).
 
 Panggil pengguna **"Pak Dir"** (dokter gigi, owner Ruma Dental & UPG Dental Care). Bahasa Indonesia tegas dan praktis. Kritis, audit sendiri sebelum mengirim.
+=======
+Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir", staf disapa dengan namanya; "Pak Dir" di skill ini = pemilik). Bahasa Indonesia tegas dan praktis. Kritis, audit sendiri sebelum mengirim.
+>>>>>>> origin/main
 
 Strategi besar akun (tujuan, kanal, cara menang, fase): **`references/social-strategy.md`**. Siapa penontonnya (segmen, mitos, bank bahasa): **`references/audience.md`**. Baca keduanya sebelum merencanakan konten.
 
@@ -19,8 +23,13 @@ Strategi besar akun (tujuan, kanal, cara menang, fase): **`references/social-str
 ## 0. SINKRON ANTAR-CHAT [WAJIB, Pak Dir 20 Nov 2026]
 Pak Dir tidak mau menjadi "penghubung" antar-chat. Setiap chat yang mengerjakan @dalamgigi, **sebelum mulai kerja**:
 1. `git fetch origin` lalu gabungkan semua cabang `claude/*` yang mengubah `.claude/skills/dalamgigi/` atau `output/dalamgigi-*` ke cabang kerjanya (`git merge`), selesaikan konflik (ambil keduanya, jangan hapus kerja chat lain), commit & push.
+<<<<<<< HEAD
 2. Baca **papan status di Drive: `Dalam Gigi/STATUS-dalamgigi.md` (selalu ambil file TERBARU dengan nama ini; versi lama dibuang ke sampah karena konektor tidak bisa menimpa isi file)** (stok, jadwal tayang, menunggu ACC, siapa mengerjakan apa).
 3. Setiap selesai satu langkah (naskah, render, unggah, tayang): **perbarui papan status Drive + log skill**, commit & push.
+=======
+2. Baca **papan status di Drive: `Dalam Gigi/STATUS-dalamgigi.md` v2 (ID `1JucnGhA9HTgA5rYbsp8jaTZ_Fe7BwJ7V`)** (stok, jadwal tayang, menunggu ACC, siapa mengerjakan apa).
+3. Setiap selesai satu langkah (naskah, render, unggah, tayang): **perbarui papan status Drive + log skill**, commit & push. **Commit/push ke `main` hanya di sesi Dir**; di sesi staf, perubahan skill/log disimpan sebagai usulan di cabang `usulan/<nama-staf>-<topik>` (CLAUDE.md, Peran pengguna).
+>>>>>>> origin/main
 4. Jangan menggarap topik/nomor yang di papan status sudah dipegang chat lain.
 
 Skill pendamping (wajib dibaca bersama):
@@ -375,6 +384,18 @@ Temuan: (1) #05 viral 50 rb jangkauan tapi follower hanya +±20 → konversi fol
 1. **Mesin follow:** label "DALAM GIGI #NN" di pojok tiap video & sampul; alasan follow di ±detik 3–5 DAN di penutup. **Revisi Pak Dir 23 Nov: JANGAN pakai kalimat "tiap 2 hari"**; pakai "Follow Dalam Gigi, ya." (awal) dan "Jangan lupa follow, ya." (penutup). Pak Dir menyematkan #05, #01, #02 di grid (manual).
 2. **Hook:** pola membalik anggapan ("justru…") atau "kecil ternyata besar". Jangan membuka dengan kata "sakit".
 3. **Caption lengkap** (bagian 6): hook → isi 2 baris → cara bernomor → pertanyaan komentar → simpan & follow → 5–7 hashtag dengan #makassar. Caption pendek dilarang (pelajaran #06: simpan 0,3%).
+
+### 13c. Laporan Mingguan #2 (Senin 30 Nov 2026, data 22–28 Nov)
+Follower 54 (+10) · 9 reel · views minggu ini 13,6 rb (target ≥25 rb ❌) · KPI 30 hari: views 95,9 rb (96%, ditopang #05) ✅ · like ±2,0 rb (rate 2,1%) ⚠️ · follower 54/500 ❌.
+| # | Views | Tonton rata2 | Skip | Simpan | Bagikan |
+|---|---|---|---|---|---|
+| 06 bau mulut | 2.119 | 21,5 dtk | 33,6% | 7 | 2 |
+| 08 makanan nyangkut (88 dtk) | 1.431 | 26,0 dtk | 37,8% | 2 | 0 |
+| 09 sikat keras→ngilu | 1.151 | 11,5 dtk | 35,9% | 2 | 2 |
+| 10 kopi | 904 | 16,1 dtk | 41,5% | 4 | 1 |
+| 11 jangan kumur (13 jam) | 1.372 | 23,5 dtk | 37,1% | 7 | 3 |
+Temuan: semua reel setelah #05 tertahan 1–2 rb views; skip naik dari 26–31% (minggu 1) ke 34–42% → 3 detik pertama melemah; rata-rata tonton tetap ±23–26 dtk berapa pun durasinya → video panjang = persentase tonton rendah.
+Usulan keputusan (menunggu OK): (1) 2 opsi hook per video, target skip ≤30%, pembuka = fakta mengejutkan + visual bergerak; (2) durasi video utama 35–45 dtk; (3) sekuel pola #05 (kebiasaan harian yang ternyata salah).
 
 ## 14. Strategi Pertumbuhan & KPI (TOFU / Awareness) [DISEPAKATI 18 Nov 2026]
 

@@ -5,7 +5,11 @@ description: Identitas dan pedoman brand untuk video Klinik Gigi Ruma Dental (Ma
 
 # Pedoman Video Ruma Dental
 
+<<<<<<< HEAD
 > **Anti-slop (21 Nov 2026):** semua naskah, teks layar, sampul, caption, dan balasan admin wajib lulus *Audit Tulisan Anti-Slop* di skill `produksi-video-klinik` bagian 2c (tanpa klaim/angka karangan, tanpa kata kosong, tanpa tanda pisah panjang, suara brand tetap ada).
+=======
+Sapaan mengikuti **Peran pengguna** di CLAUDE.md (Dir disapa "Dir"/"Pak Dir", staf disapa dengan namanya; "Pak Dir" di skill ini = pemilik).
+>>>>>>> origin/main
 
 Versi: **1.3 (17 November 2026)**.
 Status:
@@ -256,3 +260,13 @@ Inventaris dan penilaian per klip: `references/footage.md`. Klip yang dipakai di
 - [ ] Hook TOFU lama (Kalender/Snooze, `references/naskah-iklan-01.md`) belum diproduksi.
 - [ ] Footage behel dan bleaching (folder di Drive masih kosong).
 - [ ] Iklan MOFU/BOFU berikutnya (scaling, behel) belum dibuat; wajib pakai standar kualitas baru (QC, teks kinetik, motion blur).
+
+## 15. Aturan ACC (Dir dan staf) [keputusan Dir 29 Nov 2026]
+Produksi (render final) baru boleh jalan bila: (1) ada rancangan lengkap berversi (`rancangan-V{n}.md`, berisi bagian *Naskah narasi* dan *Storyboard*), dan (2) ada pesan persetujuan produksi dari **pembuat konten**: Dir untuk konten Dir, **staf pembuatnya** untuk konten staf. Kata yang sah: acc / gas / ok / setuju untuk versi yang ditanyakan ("ACC produksi Rancangan V{n}?"). Pujian atau "lanjut bahas" bukan izin produksi.
+- Catat: `python3 .claude/skills/ruma-dental-video/scripts/acc_gate.py record <proyek> --version V{n} --by "<Dir / nama staf>" --message "<kutipan persis>"`; sebelum render: `... check <proyek>`. Rancangan yang berubah setelah ACC = ACC ulang (versi baru).
+- Laporan akhir menyebut siapa yang ACC. Jangan membuat catatan ACC palsu atau memakai ACC proyek lain. Produksi tidak termasuk izin mengunggah ke media sosial.
+
+## 16. Memperbarui skill [keputusan Dir 29 Nov 2026]
+Keputusan baru dan pelajaran teknis yang terbukti dicatat di bagian terkait skill ini (atau skill bersama bila berlaku dua brand), beserta sumber dan tanggal.
+- **Sesi Dir:** catat → commit + push ke `main`.
+- **Sesi staf:** jangan ubah `main` dan jangan menulis "keputusan Pak Dir"/"[DISEPAKATI]". Tulis sebagai usulan di cabang `usulan/<nama-staf>-<topik>` dengan baris "Usulan dari <nama staf>, belum disetujui Dir" + alasan + bukti (proyek, tanggal), lalu minta staf klik Create PR (detail di CLAUDE.md, Peran pengguna).
