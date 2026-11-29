@@ -89,6 +89,13 @@ Editing **tetap dikerjakan Claude sampai video jadi** (animasi 3D, teks, SFX, tr
 
 ## 3. Formula Video
 
+### 3a-0. SYARAT TOPIK: "KEBIASAAN TERBALIK" [Pak Dir 28 Nov 2026] — wajib lolos sebelum naskah
+Topik hanya dipilih bila memenuhi salah satu:
+1. **Yang orang hindari, padahal justru harus dilakukan** (contoh pemenang #05: gusi berdarah dihindari saat sikat → justru harus disikat).
+2. **Yang orang lakukan, padahal justru bikin makin parah.**
+Penjelasannya harus di luar dugaan penonton (tidak bisa ditebak dari judul). Topik "pengetahuan umum" (kenapa kopi bikin kuning, kenapa ngilu) tanpa kebiasaan yang dibalik = DITOLAK. Data 28 Nov: #05 61,9 rb vs #06–#10 0,9–2,3 rb; yang turun adalah simpan & bagikan, bukan durasi tonton.
+Format ikut: teks hook besar di layar 0–2 dtk (gejala/kebiasaan langsung terlihat), ±45 dtk, ajakan bagikan ("kirim ke yang masih begini"), maks 5 hashtag.
+
 ### 3a. FORMULA PEMENANG (#05 Gusi berdarah, 56,7 rb views) — WAJIB jadi pola naskah [Pak Dir 23 Nov: "tetap pakai gaya konten yang tembus 50 rb"]
 Urutan narasi (target ≤75 dtk; retensi #05 34%, jangan lebih panjang):
 1. **Hook kontra/relatable (0–4 dtk):** satu kalimat yang membalik anggapan ("Justru…") atau momen yang penonton kenal sendiri ("…lidah sibuk ngorek-ngorek?"). Visual sudah bergerak di frame 1.
@@ -205,6 +212,7 @@ Isi dari komentar "mau dibahas apa lagi?". Topik dengan peminta terbanyak diprio
 | 08 | v2 jadi 23 Nov (dikirim ke Pak Dir; v1 diganti) | `dalamgigi-08-makanan-nyangkut-v2.mp4` (88 dtk, QC lulus; formula pemenang, irisan gigi, resleting) | `cover-makanan-nyangkut.png` | Caption `output/dalamgigi-08-caption.md` (format lengkap). Adegan `celah.html` (lengkung rahang diperbaiki). Request keluhan penonton #05 |
 | 09 | v1 jadi 25 Nov (dikirim ke Pak Dir) | `dalamgigi-09-sikat-keras-v1.mp4` (73,8 dtk) | `cover-sikat-keras.png` | Caption `output/dalamgigi-09-caption.md`. Adegan `sikat.html`: sikat berbulu (tuft, mekar saat ditekan), resesi gusi + pita leher gigi kuning, panci + sabut kawat (lapisan terkelupas), irisan mikro SVG (saluran → saraf merah berkedip) |
 | 10 | v1 jadi 27 Nov (dikirim ke Pak Dir) | `dalamgigi-10-kopi-v1.mp4` (59,5 dtk, ≤60 dtk pertama; narasi atempo 1,07) | `cover-kopi.png` | Caption `output/dalamgigi-10-caption.md` (teks polos 1. 2. 3.). Adegan `kopi.html`: gigi seri bawah rapat + noda leher gigi, irisan permukaan SVG (selaput → zat warna → pori → lapisan), cangkir putih bercincin, es kopi + sedotan. Papan diaudit 2× sendiri sebelum dikirim |
+| 11 | v1 jadi 28 Nov, tayang 29 Nov | `dalamgigi-11-kumur-v1.mp4` (53 dtk; narasi atempo 1,1) | `cover-kumur.png` | Topik kebiasaan terbalik pertama (kumur setelah sikat). Adegan `kumur.html`: satu mulut penuh, rahang atas dibangun terpisah (koreksi anatomi Pak Dir), kilau fluoride, irisan cekungan asam ditambal, tembok dicat disiram, CTA ajakan kirim. Caption 5 hashtag |
 
 | 08 | 23 Nov 2026 (diunggah manual Pak Dir) | `dalamgigi-08-makanan-nyangkut-v2.mp4` (88 dtk) | `cover-makanan-nyangkut.png` | Dari keluhan @mwiwaiii (#05); pengeluh sudah dibalas 23 Nov. Windsor baca data terhenti 23 Nov (paket Free, 3 akun tersambung) |
 
@@ -313,6 +321,7 @@ Akun IG @dalamgigi terhubung ke Claude lewat konektor **Windsor.ai for Social Me
 - [ ] Daftar bernomor rapi (`1. ` dengan spasi), tiap anjuran ada caranya
 - [ ] Pertanyaan komentar sama dengan di video + "Pertanyaan terbanyak kita jadikan video berikutnya"
 - [ ] Ajakan **simpan + follow @dalamgigi** ada
+- [ ] **MAKSIMAL 5 hashtag**, urutan baku `#dalamgigi #faktagigi #makassar` + 2 topik (temuan Audit 27 Nov: hashtag ke-6 dst. selalu kehilangan # saat diunggah, terjadi di #01, #02, #08, #10)
 - [ ] Semua hashtag pakai `#` (pelajaran #01/#02: `scaling makassar` tanpa #), **#makassar wajib**
 - [ ] **Maksimal 5 hashtag, #makassar di antara 5 itu** (temuan 27 Nov: di #01, #02, #08, #10 yang diunggah manual, hashtag ke-6 dst. selalu kehilangan tanda #. Pola konsisten → batas 5 hashtag per postingan di Instagram). Urutan baku: #dalamgigi #faktagigi #makassar + 2 topik.
 - [ ] Tanpa harga, promo, "chat admin", ajakan ke klinik
