@@ -1,0 +1,85 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Lapisan Teks Sakit Sebulan</title><style>
+/* Sakit gigi sebulan, drg. Ainun (Rancangan V2, ACC Dwi 30 Nov 2026). Diadaptasi dari ovk10.html: logo pojok standar, teks y>=360,
+   subtitle 2-4 kata (kata kunci blok Turquoise), label langkah n/4, kartu daftar bertambah, penutup standar inline. Montserrat. */
+@font-face{font-family:M;src:url(montserrat-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:M;src:url(montserrat-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:M;src:url(montserrat-latin-700-normal.woff2);font-weight:700}
+:root{--deep:#354B49;--turq:#28CDBD;--mint:#E8F8F6}
+*{box-sizing:border-box;margin:0}
+html,body{background:transparent}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:M,sans-serif;color:var(--deep)}
+.o{position:absolute}
+.lp{position:absolute;left:72px;top:262px}
+.lp img{height:72px;display:block;filter:drop-shadow(0 0 2px rgba(255,255,255,.9)) drop-shadow(0 2px 8px rgba(0,0,0,.45))}
+.ttl{left:72px;right:140px;top:380px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;transform-origin:left center}
+.ttl span{font:700 62px/1.12 M;white-space:nowrap;background:#fff;padding:10px 22px 12px;border-radius:12px}
+.ttl span.k{background:var(--turq)}
+.sub{left:90px;right:140px;top:1380px;display:flex;justify-content:center}
+.sub p{font:700 50px/1.3 M;background:rgba(255,255,255,.94);padding:12px 26px 14px;border-radius:18px;text-align:center}
+.sub .k{background:var(--turq);padding:0 10px;border-radius:8px;white-space:nowrap}
+.step{left:72px;top:380px;display:flex;align-items:center;gap:14px;transform-origin:left center}
+.step b{font:700 34px/1 M;background:var(--turq);padding:14px 18px;border-radius:12px}
+.step span{font:700 42px/1 M;background:#fff;padding:14px 22px;border-radius:12px}
+.nm{left:72px;top:478px;font:600 34px/1 M;background:rgba(255,255,255,.94);padding:12px 18px;border-radius:12px}
+.chip{left:0;right:0;top:1290px;display:flex;justify-content:center}
+.chip span{font:700 34px/1 M;background:var(--turq);padding:12px 18px;border-radius:12px}
+.lst{left:440px;right:40px;top:560px;background:rgba(255,255,255,.95);border-radius:22px;padding:20px 20px 12px;box-shadow:0 10px 30px rgba(53,75,73,.16)}
+.lst h4{font:700 28px/1.2 M;margin:0 0 12px 6px;color:#5E6B67}
+.lst .it{display:flex;align-items:center;gap:14px;padding:10px 12px;border-radius:14px;margin-bottom:8px;font:600 32px/1.2 M;transform-origin:left center}
+.lst .it i{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 26px/1 M;font-style:normal;background:#E8F8F6;color:#354B49}
+.lst .it.on{background:#28CDBD;font-weight:700}
+.lst .it.on i{background:#fff}
+.lst .it.dim{opacity:.6}
+.pen{left:0;top:0;width:1080px;height:1920px;background:var(--mint)}
+.pen .wrap{position:absolute;left:90px;right:150px;top:330px;bottom:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px}
+.pen .pesan{font:700 54px/1.25 M;text-align:center}
+.pen .logo{width:500px}
+.pen .tag{font:600 32px/1.3 M;color:#5E6B67;text-align:center;margin-top:-10px}
+.pen .kontak{display:flex;flex-direction:column;gap:18px;margin-top:18px;width:100%;max-width:760px}
+.pen .row{display:flex;align-items:center;gap:20px;background:#fff;border-radius:18px;padding:18px 22px}
+.pen .row b{flex:none;font:700 26px/1 M;background:var(--turq);padding:12px 14px;border-radius:10px;min-width:150px;text-align:center}
+.pen .row span{font:600 34px/1.25 M}
+</style></head><body><div id="r"></div><script>
+const S=(a,b,h)=>[a,b,`<div class="o sub pp"><p>${h}</p></div>`];
+const K=t=>`<span class=k>${t}</span>`;
+const st=(a,b,n,t)=>[a,b,`<div class="o step pp"><b>${n}/4</b><span>${t}</span></div>`];
+const H4='<h4>Karang gigi pasien</h4>';
+const I1='Sisi kiri jarang dipakai mengunyah: lebih tebal', I2='Sisi yang dipakai mengunyah: tidak setebal', I3='Karena sakit, tidak dipakai mengunyah';
+const E=[
+ // hook
+ [0.10,2.93,`<div class="o ttl pp"><span>Sakit gigi sebulan,</span><span class=k>sampai minum obat</span></div>`],
+ S(0.15,1.30,`Dari kapan kita ${K('rasa sakit?')}`), S(1.40,1.95,K('Satu bulan,')), S(1.95,2.93,`sampai ${K('minum obat.')}`),
+ // 1/4 keluhan
+ st(2.93,9.73,1,'Keluhan'), [3.00,6.40,`<div class="o nm el">drg. Ainun</div>`],
+ S(2.98,3.60,`Kenapa ${K('giginya?')}`), S(3.70,4.50,K('Berlubang.')), S(4.85,6.50,`Berlubang yang di ${K('sebelah mana?')}`), S(7.50,8.20,K('Kiri bawah.')),
+ [8.27,9.73,`<div class="o chip el"><span>Scaling pertama</span></div>`], S(8.35,9.73,`Baru ${K('pertama kali')} ini.`),
+ // 2/4 pemeriksaan
+ st(9.73,20.30,2,'Pemeriksaan'),
+ S(9.75,10.75,`Kalau ${K('disikat gigi,')}`), S(10.75,12.05,`sering ${K('berdarah?')}`), S(12.05,12.42,'Iya.'), S(12.42,13.95,K('Selalu?')),
+ S(14.05,15.45,`Nggak, ${K('jarang sih.')}`), S(15.50,16.83,`Tapi ${K('sekali-sekali')} berdarah.`),
+ S(16.90,18.20,'Oh, ini yang lagi'), S(18.20,19.65,K('ditambal sementara?')), S(19.70,20.30,`Yang ${K('sakit?')}`),
+ // 3/4 penjelasan
+ st(20.30,34.50,3,'Kenapa kiri lebih tebal?'),
+ S(20.45,21.75,'Kita lihat'), S(21.75,22.75,K('lebih tebal')), S(22.75,23.85,'karang gigi di sisi'), S(23.85,25.10,`yang ${K('jarang')} kita pakai mengunyah.`),
+ S(25.18,26.90,`Ini yang kita ${K('pakai mengunyah,')}`), S(26.90,28.85,`ada juga ${K('karang giginya,')}`), S(28.85,29.88,`tapi ${K('tidak setebal')}`), S(29.88,31.03,`seperti di ${K('sebelah kiri.')}`),
+ S(31.12,32.35,'Bisa jadi, tapi'), S(32.35,33.50,`karena ${K('sakit,')}`), S(33.50,34.50,`itu kita ${K('tidak pakai')} mengunyah.`),
+ [23.85,28.85,`<div class="o lst">${H4}<div class="it on pp"><i>1</i>${I1}</div></div>`],
+ [28.85,32.35,`<div data-nf><div class="o lst">${H4}<div class="it dim"><i>1</i>${I1}</div><div class="it on pp"><i>2</i>${I2}</div></div></div>`],
+ [32.35,34.50,`<div data-nf><div class="o lst">${H4}<div class="it dim"><i>1</i>${I1}</div><div class="it dim"><i>2</i>${I2}</div><div class="it on pp"><i>3</i>${I3}</div></div></div>`],
+ // 3/4 scaling
+ st(34.50,42.57,3,'Scaling'),
+ S(34.60,35.75,`Kalau memang ${K('sakit,')}`), S(35.75,36.83,`nggak tahan, ${K('angkat tangan.')}`), S(36.92,37.60,K('Rileks,')), S(37.60,38.77,`napas lewat ${K('hidung.')}`),
+ // 4/4 pesan
+ st(42.57,53.50,4,'Pesan dokter'),
+ S(42.60,44.00,`Terus ${K('sampai selesai,')}`), S(44.00,44.95,`sampai ${K('tambal permanen.')}`), S(44.95,46.38,'Jangan kalau misalnya'), S(46.38,47.28,K('tambal sementara')),
+ S(47.28,48.25,'terus nggak sakit,'), S(48.25,50.60,`terus ${K('berhenti')} perawatan, ya.`), S(51.15,53.50,`Harus sampai ${K('tambal permanen.')}`),
+ [0,53.50,`<div class=lp><img src="logo.png" alt="Ruma Dental"></div>`],
+ [53.55,57.50,`<div class="o pen"><div class=wrap><p class="pesan el">Lanjutkan perawatan<br>sampai selesai.</p><img class="logo el" src="logo.png" alt="Ruma Dental"><p class="tag el">Tempat Nyaman untuk Kembali Tersenyum</p><div class=kontak><div class="row el"><b>Instagram</b><span>@rumadentalmks</span></div><div class="row el"><b>WhatsApp</b><span>0898-7735-463</span></div><div class="row el"><b>Alamat</b><span>Jl. Rusa No. 65, Maricaya, Makassar</span></div></div></div></div>`]];
+window.go=t=>{const r=document.getElementById('r');let h='';
+ E.forEach(([a,b,x])=>{if(t>=a&&t<b){const op=x.includes('data-nf')?1:Math.min(1,(t-a)/0.18);h+=`<div style="opacity:${op.toFixed(3)}" data-a="${a}">${x}</div>`}});
+ r.innerHTML=h;
+ r.querySelectorAll('[data-a]').forEach(w=>{const a=+w.dataset.a;const p=Math.min(1,(t-a)/0.16);
+   const sc=p<1?(0.86+0.18*p):(1.04-0.04*Math.min(1,(t-a-0.16)/0.1));
+   w.querySelectorAll('.pp').forEach(e=>{e.style.transform=`scale(${sc})`});
+   w.querySelectorAll('.el').forEach((e,i)=>{const q=Math.max(0,Math.min(1,(t-a-0.1-0.22*i)/0.25));e.style.opacity=q;e.style.transform=`translateY(${(1-q)*14}px)`});});};
+</script></body></html>
