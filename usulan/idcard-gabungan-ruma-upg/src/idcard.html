@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<!-- USULAN dari Tika, belum disetujui Dir. Tanda pengenal karyawan gabungan Ruma Dental + UPG Dental Care Hertasning, ukuran kartu 54 x 85,6 mm.
+     Struktur dari contoh Tika (nama besar, jabatan, foto potong di bawah). Antislop: tanpa lingkaran/blob dekoratif dan tanpa kapsul "Hello, I'm";
+     perpaduan dua brand hanya lewat: dua logo resmi berdampingan + latar lengkung gradasi Mint Ruma ke krem UPG + dua garis kecil turquoise/oranye di bawah jabatan.
+     Font: Montserrat (satu keluarga; Nunito UPG tidak dipakai agar tidak dua font) -> perlu keputusan Dir. -->
+<style>
+@font-face{font-family:M;src:url(montserrat-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:M;src:url(montserrat-latin-700-normal.woff2);font-weight:700}
+@page{size:54mm 85.6mm;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:54mm;height:85.6mm;background:#fff;font-family:M,sans-serif;color:#2A2A2A;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.k{position:relative;width:54mm;height:85.6mm;overflow:hidden;background:#fff}
+.lubang{position:absolute;left:50%;top:3mm;width:11mm;height:2.4mm;transform:translateX(-50%);border-radius:1.2mm;background:#E4E2DE}
+.logos{position:absolute;left:0;right:0;top:8mm;display:flex;align-items:center;justify-content:center;gap:2.6mm}
+.logos .r{height:5.6mm}.logos .u{height:4.4mm}.logos i{width:.25mm;height:5mm;background:#CFCBC5}
+.halo{position:absolute;left:5mm;top:18.4mm;font-weight:500;font-size:2.9mm;color:#5E5046}
+.nama{position:absolute;left:4.4mm;top:20.6mm;font-weight:700;font-size:15.5mm;line-height:1;letter-spacing:-.3mm}
+.jab{position:absolute;left:5mm;top:36.2mm;font-weight:700;font-size:3.4mm;color:#354B49}
+.dua{position:absolute;left:5mm;top:41.4mm;display:flex;gap:.8mm}.dua i{width:5mm;height:.9mm;border-radius:.45mm}
+.lengkung{position:absolute;left:5mm;right:5mm;top:47mm;bottom:5mm;border-radius:22mm 22mm 0 0;background:linear-gradient(100deg,#D2F2EC 0%,#EFF3EC 50%,#FFE6CC 100%)}
+.foto{position:absolute;left:50%;transform:translateX(-50%);bottom:5mm;width:37mm}
+.kaki{position:absolute;left:0;right:0;bottom:0;height:5mm;background:#2A2A2A;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:500;font-size:2mm;letter-spacing:0}
+</style></head>
+<body><div class="k">
+  <div class="lubang"></div>
+  <div class="logos"><img class="r" src="logo-ruma.png" alt="Ruma Dental"><i></i><img class="u" src="logo-upg.png" alt="UPG Dental Care"></div>
+  <div class="halo">Halo, saya</div>
+  <div class="nama">TIKA</div>
+  <div class="jab">Creative Officer</div>
+  <div class="dua"><i style="background:#28CDBD"></i><i style="background:#FA7209"></i></div>
+  <div class="lengkung"></div>
+  <img class="foto" src="tika-bust.png" alt="Foto Tika">
+  <div class="kaki">Ruma Dental · UPG Dental Care Hertasning</div>
+</div></body></html>
