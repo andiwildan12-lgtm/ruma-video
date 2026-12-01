@@ -96,6 +96,8 @@ Topik hanya dipilih bila memenuhi salah satu:
 Penjelasannya harus di luar dugaan penonton (tidak bisa ditebak dari judul). Topik "pengetahuan umum" (kenapa kopi bikin kuning, kenapa ngilu) tanpa kebiasaan yang dibalik = DITOLAK. Data 28 Nov: #05 61,9 rb vs #06–#10 0,9–2,3 rb; yang turun adalah simpan & bagikan, bukan durasi tonton.
 Format ikut: teks hook besar di layar 0–2 dtk (gejala/kebiasaan langsung terlihat), ±45 dtk, ajakan bagikan ("kirim ke yang masih begini"), maks 5 hashtag.
 
+**Gaya tutur [Pak Dir 1 Des 2026]:** label "Tahap satu/dua/tiga" dan "Satu, dua, tiga" di narasi terasa template. Alur formula tetap (hook kontra → follow → penyebab berurutan → analogi → masalahnya → cara → ingat → CTA), tapi diucapkan sebagai cerita mengalir ("Ceritanya begini…", "Kenapa nggak kerasa? Karena…", "Jadi…"). Angka besar di layar boleh tetap sebagai penanda visual.
+
 ### 3a. FORMULA PEMENANG (#05 Gusi berdarah, 56,7 rb views) — WAJIB jadi pola naskah [Pak Dir 23 Nov: "tetap pakai gaya konten yang tembus 50 rb"]
 Urutan narasi (target ≤75 dtk; retensi #05 34%, jangan lebih panjang):
 1. **Hook kontra/relatable (0–4 dtk):** satu kalimat yang membalik anggapan ("Justru…") atau momen yang penonton kenal sendiri ("…lidah sibuk ngorek-ngorek?"). Visual sudah bergerak di frame 1.
