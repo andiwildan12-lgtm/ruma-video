@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<!-- V2: mengikuti name tag fisik Ruma yang sudah dipakai (contoh "TARI" dari Tika): logo kiri + tagline resmi, bingkai sudut membulat turquoise berisi NAMA kapital,
+     bilah turquoise di bawah bingkai berisi jabatan. Logo = file resmi logo.jpg (dipotong, tidak digambar ulang).
+     Teks nama Deep Teal (turquoise bukan warna teks, panduan Ruma); teks di bilah turquoise Deep Teal (4,7:1). Ukuran 76 x 19 mm. -->
+<style>
+@font-face{font-family:M;src:url(montserrat-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:M;src:url(montserrat-latin-700-normal.woff2);font-weight:700}
+@page{size:76mm 19mm;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:76mm;height:19mm;background:#fff;font-family:M,sans-serif;color:#354B49;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.tag{position:relative;width:76mm;height:19mm}
+.logo{position:absolute;left:4.6mm;top:4.7mm;height:9.4mm} /* V3: logo diperkecil (permintaan Tika) */
+.bingkai{position:absolute;left:30mm;right:2.6mm;top:2.4mm;height:11.4mm;border:.7mm solid #28CDBD;border-radius:2.6mm;display:flex;align-items:center;justify-content:center}
+.nama{font-weight:700;font-size:6.6mm;letter-spacing:.5mm;line-height:1;margin-top:-1.4mm}
+.bilah{position:absolute;left:39mm;right:11.6mm;top:11.8mm;height:4.6mm;background:#28CDBD;border:.6mm solid #fff;border-radius:1.4mm;
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:2.5mm;letter-spacing:.15mm}
+</style></head>
+<body><div class="tag">
+  <img class="logo" src="logo-tagline.png" alt="Ruma Dental, Tempat Nyaman untuk Kembali Tersenyum">
+  <div class="bingkai"><div class="nama">TIKA</div></div>
+  <div class="bilah">Creative Officer</div>
+</div></body></html>
