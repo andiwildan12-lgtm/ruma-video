@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<!-- USULAN dari Tika, belum disetujui Dir. Lanyard gabungan Ruma Dental + UPG Dental Care Hertasning, tali 20 x 900 mm.
+     Kedua logo dipakai apa adanya (file resmi, warna asli, tanpa diubah), di atas latar putih netral supaya tidak ada palet brand yang mendominasi.
+     Pola berulang: logo Ruma, titik abu, logo UPG, titik abu. Tinggi optis disamakan (UPG lebih lebar, jadi tingginya dikurangi). -->
+<style>
+@page{size:900mm 20mm;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:900mm;height:20mm;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.tali{width:900mm;height:20mm;display:flex;align-items:center;justify-content:space-evenly}
+.ruma{height:11.5mm}.upg{height:9.2mm}
+.dot{width:1.6mm;height:1.6mm;border-radius:50%;background:#B9BFBC}
+</style></head>
+<body><div class="tali" id="t"></div>
+<script>
+const t=document.getElementById('t');
+for(let i=0;i<7;i++){t.insertAdjacentHTML('beforeend','<img class="ruma" src="logo-ruma.png" alt="Ruma Dental"><i class="dot"></i><img class="upg" src="logo-upg.png" alt="UPG Dental Care"><i class="dot"></i>');}
+t.lastChild.remove();
+</script></body></html>
