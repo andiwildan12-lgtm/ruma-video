@@ -6,6 +6,9 @@
    - baris 1 putih; baris 2 Deep Teal di atas blok Turquoise (TIDAK huruf kapital semua: panduan Ruma)
    - logo kecil kiri atas TANPA latar putih (koreksi Pak Dir), bayangan halus
    - semua teks di zona crop grid 3:4 (y 240-1680)
+   - REVISI 2 Des 2026 (Pak Dir): judul dikunci dari BAWAH (bottom 330 = batas y 1590), bukan dari atas,
+     supaya baris Turquoise tidak terpotong di grid profil walau baris 1 jadi 2 baris. Berlaku untuk konten berikutnya;
+     thumbnail yang sudah jadi tidak dibuat ulang.
    Parameter URL: ?img=..&l1=..&l2=..&pos=50%25%2030%25 */
 @font-face{font-family:M;src:url(montserrat-latin-600-normal.woff2);font-weight:600}
 @font-face{font-family:M;src:url(montserrat-latin-700-normal.woff2);font-weight:700}
@@ -15,7 +18,7 @@ body{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:M,
 .gr{position:absolute;left:0;right:0;bottom:0;height:62%;background:linear-gradient(to bottom,rgba(29,44,42,0) 0%,rgba(29,44,42,.55) 35%,rgba(29,44,42,.92) 75%,#1d2c2a 100%)}
 .lp{position:absolute;left:72px;top:262px}
 .lp img{height:80px;display:block;filter:drop-shadow(0 0 2px rgba(255,255,255,.9)) drop-shadow(0 2px 8px rgba(0,0,0,.45))}
-.t{position:absolute;left:70px;right:70px;top:1390px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.t{position:absolute;left:70px;right:70px;bottom:330px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
 .t .a{font:700 76px/1.12 M;color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.35)}
 .t .b{font:700 84px/1.1 M;color:#354B49;background:#28CDBD;padding:10px 30px 16px;border-radius:18px}
 </style></head><body>
