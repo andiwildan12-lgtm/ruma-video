@@ -1,6 +1,6 @@
 ---
 name: dalamgigi
-description: Semua tentang akun TOFU @dalamgigi (Instagram + TikTok) milik Klinik Gigi Ruma Dental, Makassar. Gunakan SETIAP KALI Pak Dir menyebut Dalam Gigi, @dalamgigi, konten TOFU Ruma, konten edukasi gigi 3D, video "Kenapa/Gimana/Bayangin", sampul/caption/jadwal unggah akun ini, atau meminta konten berikutnya (#02, #03, …). Berisi identitas akun, aturan isi, formula video, gaya visual, sampul, caption, alur kerja, rencana 9 konten, log unggahan, SOP unggah otomatis IG via Windsor.ai, serta evaluasi & target performa, supaya konten baru bisa langsung dikerjakan tanpa mengulang diskusi.
+description: Semua tentang akun TOFU @dalamgigi (Instagram + TikTok) milik Klinik Gigi Ruma Dental, Makassar. Gunakan SETIAP KALI Pak Dir atau staf menyebut Dalam Gigi, @dalamgigi, konten TOFU Ruma, konten edukasi gigi 3D, video "Kenapa/Gimana/Bayangin", sampul/caption/jadwal unggah akun ini, atau meminta konten berikutnya (#02, #03, …). Berisi identitas akun, aturan isi, formula video, gaya visual, sampul, caption, alur kerja, rencana 9 konten, log unggahan, arsip SOP unggah otomatis (tidak dipakai sejak 20 Nov 2026: Claude tidak mengunggah, video dikirim di chat), serta evaluasi & target performa, supaya konten baru bisa langsung dikerjakan tanpa mengulang diskusi.
 ---
 
 # Akun @dalamgigi
@@ -16,7 +16,7 @@ Strategi besar akun (tujuan, kanal, cara menang, fase): **`references/social-str
 
 ## 0. SINKRON ANTAR-CHAT [WAJIB, Pak Dir 20 Nov 2026]
 Pak Dir tidak mau menjadi "penghubung" antar-chat. Setiap chat yang mengerjakan @dalamgigi, **sebelum mulai kerja**:
-1. `git fetch origin` lalu gabungkan semua cabang `claude/*` yang mengubah `.claude/skills/dalamgigi/` atau `output/dalamgigi-*` ke cabang kerjanya (`git merge`), selesaikan konflik (ambil keduanya, jangan hapus kerja chat lain), commit & push.
+1. `git pull origin main` dulu supaya memakai versi skill terbaru. **Jangan menggabungkan cabang lain** (cabang `claude/*` dan `usulan/*` bisa milik staf; usulan staf hanya masuk lewat tinjauan Dir).
 2. Baca **papan status di Drive: `Dalam Gigi/STATUS-dalamgigi.md` v2 (ID `1JucnGhA9HTgA5rYbsp8jaTZ_Fe7BwJ7V`)** (stok, jadwal tayang, menunggu ACC, siapa mengerjakan apa).
 3. Setiap selesai satu langkah (naskah, render, unggah, tayang): **perbarui papan status Drive + log skill**, commit & push. **Commit/push ke `main` hanya di sesi Dir**; di sesi staf, perubahan skill/log disimpan sebagai usulan di cabang `usulan/<nama-staf>-<topik>` (CLAUDE.md, Peran pengguna).
 4. Jangan menggarap topik/nomor yang di papan status sudah dipegang chat lain.
@@ -144,7 +144,7 @@ Unggah: sampul dari rol kamera, atur crop grid, tanpa musik, lokasi Makassar, ja
 5. **Gerbang Audit 4 Lapis** (naskah/fakta → frame probe → sinkron teknis → setelah encode: `qc.sh` harus LULUS), tanpa saran baru; perbaiki sendiri. Tampilkan ke Pak Dir tabel "sebelum → sesudah" bila naskah diubah.
 6. Render penuh di latar → lembar kontak render penuh → mix SFX → encode tanpa `-shortest` → `qc.sh` → sampul.
 7. **Paket kirim**: video `dalamgigi-NN-topik-vN.mp4`, sampul, caption IG, caption TikTok, komentar pertama (file `output/dalamgigi-NN-caption.md`). Caption wajib lolos **Checklist Caption** (bagian 12d).
-8. **Unggah otomatis**: Claude sendiri mengunggah MP4 + sampul ke Google Drive (konektor Drive, folder `Dalam Gigi/Siap Tayang`, link publik) → posting IG via Windsor pada jadwal (bagian 12 & 15). Pak Dir tidak perlu kirim link. TikTok tetap manual.
+8. **Kirim di chat**: video + sampul + caption dikirim ke Pak Dir; **Pak Dir mengunggah sendiri** (bagian 00). Bagian 12 dan 15 adalah arsip.
 9. **Kelola**: +1 jam cek & balas komentar (bagian 12b); +24 jam dan +72 jam tarik data, isi log (bagian 9) dan tabel evaluasi (bagian 13).
 10. Setelah terbit: perbarui **log unggahan** (bagian 9) dan status di tabel rencana. Pelajaran baru → bagian 11.
 
@@ -195,7 +195,7 @@ Cek 48–72 jam setelah terbit: bertahan lewat 3 detik, rata-rata waktu tonton, 
 
 ## 11. Pelajaran yang Tidak Boleh Diulang
 
-- **20 Nov: konsep serial interaktif/voting A-B ("Jelajah Mulut") ditolak Pak Dir** ("gak usah alur-alur"). Tetap format tunggal + CTA "Mau dibahas apa lagi?". Draf disimpan di `references/serial-jelajah-mulut-eps01.md` sebagai arsip.
+- **20 Nov: konsep serial interaktif/voting A-B ("Jelajah Mulut") ditolak Pak Dir** ("gak usah alur-alur"). Tetap format tunggal + CTA "Mau dibahas apa lagi?". Draf arsipnya dihapus 2 Des 2026 (ada di riwayat git).
 
 - **#05: Pak Dir minta proses plak/karang/gusi ditunjukkan di gigi geraham** (lebih jelas & paling sering terjadi di sana). Default untuk topik gusi/karang/lubang: tampak samping geraham bawah, gigi sisi seberang disembunyikan.
 - **#05: Pak Dir minta bentuk geraham dibuat betul-betul seperti asli.** Pakai fungsi `sculpt()` di `gusi.html` (mahkota menggembung, leher menyempit, 4–5 cusp menyatu + fisur; premolar 2 cusp). Plak/karang = salinan geometri gigi yang diperbesar sedikit dan dipotong (clipping) di tepi gusi, bukan kotak.
@@ -218,7 +218,7 @@ Cek 48–72 jam setelah terbit: bertahan lewat 3 detik, rata-rata waktu tonton, 
 - v1 #01: hook lemah (layar kosong 4 detik), "benang gigi" tanpa cara, "scaling" tanpa penjelasan, "1 jam setahun" membingungkan, visual monoton (kotak-kotak, satu sudut kamera).
 - Narasi dipotong per kalimat + jeda panjang = kaku dan patah-patah (pelajaran iklan bleaching v1).
 
-## 12. SOP Unggah & Kelola Otomatis (Windsor.ai) [DISEPAKATI 18 Nov 2026]
+## 12. SOP Unggah & Kelola Otomatis (Windsor.ai) [ARSIP: tidak dipakai sejak 20 Nov 2026, Claude tidak mengunggah; Checklist Caption 12d tetap berlaku]
 
 **Hak unggah tetap [DISEPAKATI Pak Dir 19 Nov 2026]:** setiap video @dalamgigi yang sudah lolos QC & naskahnya di-OK Pak Dir **langsung diunggah ke Drive dan diposting sesuai jadwal tanpa menunggu perintah lagi**. Pak Dir tidak memasukkan file ke Drive sendiri. Mulai #06, produksi **dan** posting dikerjakan di sesi "Audit akun dan upload otomatis" (punya Windsor, Drive, ElevenLabs, repo); sesi "Konten Dalam Gigi #02" hanya menyerahkan #05 lewat Drive.
 
@@ -368,7 +368,7 @@ Semua format tetap lolos Uji Value (1b), aturan isi (2), dan validasi fakta Pak 
 - **Senin 07.35 WITA: laporan mingguan** [AKTIF, jadwal otomatis `trig_015b45txWH6yDG6PUv3nFFNR`, masuk ke sesi "Audit akun dan upload otomatis"] (views, like, follow vs target, 3 video terbaik/terburuk + penyebab, keputusan minggu ini).
 - Akhir 30 hari: evaluasi apakah ritme harian dipertahankan (kualitas > kuantitas bila median views turun >30%).
 
-## 15. Mesin Produksi Mingguan Otomatis [DISEPAKATI 19 Nov 2026]
+## 15. Mesin Produksi Mingguan Otomatis [ARSIP: dimatikan 20 Nov 2026, lihat bagian 00]
 
 Tujuan: Pak Dir cukup **1 kali persetujuan per minggu**; sisanya (produksi, unggah, posting, balas komentar ringan, laporan) jalan sendiri.
 

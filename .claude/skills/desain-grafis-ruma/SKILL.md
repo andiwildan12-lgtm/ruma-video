@@ -1,6 +1,6 @@
 ---
 name: desain-grafis-ruma
-description: Desain grafis statis Klinik Gigi Ruma Dental (poster/iklan feed 4:5, story 9:16, carousel) mengikuti panduan visual resmi Ruma dari Canva (Neue Montreal + Montserrat, Deep Teal #354B49, Turquoise #28CDBD, putih + Mint White). Gunakan setiap kali Pak Dir minta poster, desain feed/story, materi iklan statis, atau grafis pendamping video untuk Ruma Dental. Pakai bersama skill ruma-dental-video untuk data resmi dan aturan orang di visual.
+description: Desain grafis statis Klinik Gigi Ruma Dental (poster/iklan feed 4:5, story 9:16, carousel) mengikuti panduan visual resmi Ruma dari Canva (Neue Montreal + Montserrat, Deep Teal #354B49, Turquoise #28CDBD, putih + Mint White). Gunakan setiap kali Dir atau staf meminta poster, desain feed/story, materi iklan statis, atau grafis pendamping video untuk Ruma Dental. Pakai bersama skill ruma-dental-video untuk data resmi dan aturan orang di visual.
 ---
 
 # Desain Grafis Ruma Dental
@@ -10,12 +10,13 @@ Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir"
 ## 1. Aturan Visual [RESMI]
 - Font grafis **dan** video: **Neue Montreal** (judul Bold, subjudul Regular) + **Montserrat** (isi). Berlaku sejak 20 Nov 2026; Poppins + Open Sans **tidak dipakai lagi**.
 - File Neue Montreal belum ada (font berbayar). Sampai file berlisensi tersedia: render lokal pakai **Montserrat** untuk judul dan isi; desain yang wajib Neue Montreal dikerjakan di Canva.
-- Template `templates/behel/gfx.html` **sudah Montserrat** (20 Nov 2026, font di `templates/behel/fonts/`; ganti src keluarga `P` saja saat Neue Montreal tersedia). Template draf `poster-*.html` masih Poppins + Open Sans: jangan dipakai sebelum dimigrasikan.
+- Template `templates/behel/gfx.html` **sudah Montserrat** (20 Nov 2026, font di `templates/behel/fonts/`; ganti src keluarga `P` saja saat Neue Montreal tersedia). Template draf lama `poster-*.html` (Poppins + Open Sans) **dihapus 2 Des 2026**.
 - Silver Grey resmi **#54665D** (bukan #B3B3B3) untuk garis/elemen pendukung.
 - Warna: teks **Deep Teal #354B49**; **Turquoise #28CDBD** hanya untuk blok/chip/ikon (teks di atasnya Deep Teal, **jangan** Turquoise sebagai warna teks); latar putih dominan + **Mint White #E8F8F6**. Tanpa oranye (warna UPG #FA7209). Konten Ruma tidak di-mirror ke akun GrowWith.
 - Maks. 2 keluarga font, hindari HURUF KAPITAL SEMUA, hierarki ukuran sesuai panduan (headline 64–90 px pada 1080×1350).
 - Logo asli (`../ruma-dental-video/assets` / `card_logo.png`), tanpa ubah proporsi.
 - Bingkai foto bentuk **atap** (clip-path) khas Ruma.
+- **Desain Ruma tidak memakai gaya baku UPG** (kertas sobek, selotip, stabilo oranye, Courier/Nunito).
 
 ## 2. Aturan Isi [DISEPAKATI 18 Nov 2026]
 - Foto dari footage asli Ruma; **wajah dokter tidak ditampilkan** (dari belakang/bahu, tangan bekerja, close-up gigi berbehel). MOFU menonjolkan dokter **sedang bekerja/konsul**, bukan wajah pasien saja.
@@ -27,7 +28,7 @@ Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir"
 
 ## 3. Template
 - **`templates/behel/gfx.html` + `shot.js`** (terbukti, 18 Nov 2026): varian B (admin + kotak "Balas komentar" + kartu harga), C (foto perawatan + kartu harga), M (MOFU 3 langkah, tanpa harga), format feed & story. Ganti foto/teks per layanan di objek `V`.
-- Template lama `poster-*.html`, `ruma.css` (krem + Outfit) = **draf, jangan dipakai** sebelum disesuaikan ke palet/font resmi.
+- Template lama `poster-*.html`, `ruma.css` (krem + Outfit) dan `scripts/render.js` **dihapus 2 Des 2026** (tidak sesuai palet/font resmi). Carousel Ruma belum punya template resmi: susun dari pola `templates/scaling/promo.html` (palet & font resmi) dan minta ACC; template yang di-ACC dijadikan resmi.
 
 - **`templates/scaling/gfx.html` + `shot.js`** (21 Nov 2026): poster iklan scaling (varian S, feed + story). Isi sama dengan video iklan scaling v1: hook "Rajin sikat gigi, belum tentu bebas karang.", harga ~~Rp250.000–350.000~~ Rp200.000 khusus bulan ini, kuota terbatas, 3 tanda perlu scaling, foto close-up scaling 9740 (tanpa wajah dokter), footer WA + IG @rumadentalmks + alamat.
 - **`templates/scaling/promo.html` + `shot_promo.js` (poster promo v2, DIPAKAI)**: koreksi Pak Dir atas v1 ("gambarnya kurang cocok, bikin model desain yang menjual dan menarik tapi tidak menghilangkan value desain Ruma"). Pola: **satu fokus = kartu harga besar** menimpa tepi bawah foto berbingkai atap; **foto manusia tersenyum** (resepsionis 9650 depan papan logo) bukan close-up klinis; judul 2 baris + 3 chip nilai (dicek · dijelaskan · dikerjakan dokter gigi); CTA Deep Teal. K1 (pasien menunduk, crop sempit) ditolak sendiri: kurang menarik.
@@ -36,11 +37,11 @@ Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir"
 
 ## 4. Alur
 Filter **antislop** (mode during, lihat CLAUDE.md) berlaku untuk setiap desain: kontras WCAG, tanpa klaim/angka karangan, alasan tertulis per keputusan visual, laporan PASS/FAIL saat kirim. Identitas Ruma tetap menang bila bentrok.
-Teks/konsep OK Pak Dir → render → audit (zona aman, wajah utuh, blur, kontras, data resmi) → kirim feed + story → simpan ke `ruma-dental-video/desain-<layanan>/` dan catat revisi di `CATATAN-DRAF.md`.
+Brief + cek Brand/Bukan-AI/Data (`panduan-visual-terpadu/references/gerbang-mutu.md`, aturan `ruma-dental-video/references/aturan-berlaku.md`) → teks/konsep OK pembuat konten → render → audit (zona aman, wajah utuh, blur, kontras, data resmi) → kirim feed + story → simpan ke `ruma-dental-video/desain-<layanan>-<tanggal>/` (folder proyek desain) dan catat penyebab revisi di `ruma-dental-video/references/catatan-pembelajaran.md`.
 
 ## 5. Contoh terbit
-`desain-scaling/`: **scaling-promo-v2-feed-4x5, scaling-promo-v2-story-9x16** (dipakai); v1 (close-up) diganti (21 Nov 2026).
-`desain-behel/`: spil-harga-admin, spil-harga-klinik, mofu-3-langkah (feed 4:5 + story 9:16), 18 Nov 2026. Dibuat dengan panduan versi 17 Nov (Poppins + Open Sans). **Keputusan Pak Dir 20 Nov 2026: tetap dipakai, tidak dirender ulang.**
+Hasil akhir lama sudah diarsipkan di Drive (file tidak lagi di repo). Polanya: scaling promo v2 feed 4:5 + story 9:16 (dipakai; v1 close-up diganti, 21 Nov 2026).
+Behel: spil-harga-admin, spil-harga-klinik, mofu-3-langkah (feed 4:5 + story 9:16), 18 Nov 2026. Dibuat dengan panduan versi 17 Nov (Poppins + Open Sans). **Keputusan Pak Dir 20 Nov 2026: tetap dipakai, tidak dirender ulang.**
 
 ## 6. Pelajaran [TERBUKTI 20 Nov 2026]
 1. **Panduan Canva bisa berubah tanpa pemberitahuan.** Font grafis berubah dari Poppins + Open Sans ke Neue Montreal + Montserrat dalam 3 hari (17 → 20 Nov). Sebelum mulai desain atau video Ruma, cek tanggal versi di `references/panduan-visual-ruma.md` §15. Kalau Pak Dir mengirim link Canva baru, baca seluruhnya dulu dan catat perbedaannya di tabel versi.

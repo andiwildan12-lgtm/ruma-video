@@ -22,6 +22,8 @@
 
 - **Skill dipicu sendiri oleh Claude (keputusan Dir 29 Nov 2026):** setiap kali Dir atau staf meminta/membahas konten, Claude langsung membuka `.claude/skills/panduan-visual-terpadu/references/peta-skill.md` dan memuat semua skill yang cocok (skill brand dulu, lalu skill tugas, terakhir antislop + verifikasi). Pengguna **tidak perlu menyebut nama skill**, dan Claude **tidak perlu melaporkan** skill yang dipakai.
 
+- **Tiga prinsip kerja (keputusan Dir 2 Des 2026): tidak terasa buatan AI, sedikit revisi, sesuai brief & style guide.** Untuk setiap konten: (1) isi **brief 9 hal** (asumsi disebut), (2) baca **aturan berlaku brand** (Ruma `.claude/skills/ruma-dental-video/references/aturan-berlaku.md`; file ini menang bila ada file lain yang bertentangan), (3) jalankan **cek Brand/Bukan-AI/Data** sebelum draf pertama ditunjukkan, (4) penyebab revisi yang muncul 2× dijadikan aturan. Detail: `.claude/skills/panduan-visual-terpadu/references/gerbang-mutu.md`.
+
 - Bahasa Indonesia yang jelas, praktis, dan tidak bertele-tele. Sapaan mengikuti **Peran pengguna** di atas.
 - Konten Ruma Dental → skill `ruma-dental-video` + `produksi-video-klinik`; grafis statis → `desain-grafis-ruma`; akun TOFU @dalamgigi → `dalamgigi`.
 - **Pembagian repo (keputusan Pak Dir, 20 Nov 2026):** `upg-video` = UPG (umum, Antang, Hertasning) + GrowWith. `ruma-video` = Ruma Dental + @dalamgigi. Skill identitas hanya di repo brand-nya.

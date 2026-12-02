@@ -1,6 +1,6 @@
 # Desain Grafis Ruma Dental — DRAF (belum di-ACC)
 
-Status: kerangka uji coba, 17 Nov 2026. **Belum ada SKILL.md**, jadi skill belum aktif.
+Status: **arsip catatan draf 17–21 Nov 2026**. Skill sudah aktif (lihat SKILL.md); catatan baru masuk `ruma-dental-video/references/catatan-pembelajaran.md`.
 Menunggu diskusi dengan Pak Dir: alur kerja, prioritas jenis desain, akun tujuan,
 visual pendukung (foto/3D), referensi gaya, dan data yang masih kosong.
 
