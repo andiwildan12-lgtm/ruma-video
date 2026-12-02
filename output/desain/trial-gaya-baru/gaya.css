@@ -1,0 +1,35 @@
+/* TRIAL gaya baru Ruma (2 Des 2026), adaptasi referensi grid kafe "objek + ruang". Belum resmi.
+   Palet resmi Ruma; font Montserrat (pengganti sementara Neue Montreal). Ukuran feed 3:4 = 1080x1440.
+   Ciri khas Ruma (pengganti lingkaran/kurung referensi):
+   1) bentuk ATAP Turquoise mengintip dari tepi (dari logo)
+   2) foto dalam bingkai berujung atap
+   3) harga dalam label berujung atap
+   4) logo kecil di tengah atas, selalu sama posisinya
+   Pojok kanan atas dibiarkan kosong (ikon carousel Instagram). */
+@font-face{font-family:M;font-weight:400;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-400-normal.woff2)}
+@font-face{font-family:M;font-weight:500;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:M;font-weight:600;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-700-normal.woff2)}
+:root{--deep:#354B49;--turq:#28CDBD;--mint:#E8F8F6;--muted:#54665D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#bbb;font-family:M,sans-serif;color:var(--deep)}
+.s{position:relative;width:1080px;height:1440px;overflow:hidden;background:var(--mint);margin:0 0 20px}
+.s.putih{background:#fff}
+.logo{position:absolute;top:60px;left:50%;transform:translateX(-50%);height:86px;z-index:6}
+.s.foto .logo{filter:brightness(0) invert(1)}
+.atap{position:absolute;width:560px;height:330px;z-index:1}
+.atap::before{content:"";position:absolute;inset:0;background:var(--turq);clip-path:polygon(50% 0,100% 62%,100% 100%,0 100%,0 62%);border-radius:40px}
+h1{font-weight:700;font-size:98px;line-height:1.03;letter-spacing:-2.5px}
+h2{font-weight:700;font-size:82px;line-height:1.05;letter-spacing:-1.8px}
+p{font-size:34px;line-height:1.45}
+.kecil{font-size:26px;line-height:1.4;color:var(--muted)}
+.label{font-weight:600;font-size:30px;color:var(--muted)}
+.bingkai{position:absolute;overflow:hidden;clip-path:polygon(50% 0,100% 16%,100% 100%,0 100%,0 16%);z-index:2}
+.bingkai img{width:100%;height:100%;object-fit:cover}
+.harga{position:absolute;z-index:4;background:var(--turq);color:var(--deep);text-align:center;padding:62px 46px 30px;
+  clip-path:polygon(50% 0,100% 30%,100% 100%,0 100%,0 30%)}
+.foto img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto .redup{position:absolute;inset:0}
+.foto h1,.foto h2,.foto p,.foto .kecil,.foto .no,.foto .geser{color:#fff}
+.no{position:absolute;bottom:64px;left:80px;font-weight:500;font-size:26px;color:var(--muted);z-index:6}
+.geser{position:absolute;bottom:64px;right:80px;font-weight:600;font-size:28px;z-index:6}
