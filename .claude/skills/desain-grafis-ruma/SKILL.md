@@ -7,6 +7,35 @@ description: Desain grafis statis Klinik Gigi Ruma Dental (poster/iklan feed 4:5
 
 Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir", staf disapa dengan namanya; "Pak Dir" di skill ini = pemilik). Panduan resmi: `references/panduan-visual-ruma.md` (**wajib**; sumber Canva `DAHbTZUHi_Q`, versi 20 Nov 2026). Data resmi (harga, alamat, WA, SOP) diambil dari skill `ruma-dental-video` bagian 4.
 
+## 0. GAYA BAKU v2 [DISETUJUI Pak Dir 2 Des 2026: "ikuti saranmu"] (berlaku untuk desain baru)
+
+Semua feed, carousel, before-after, dan info Instagram Ruma memakai gaya ini. Template lama di bagian 3 = **arsip** (hanya untuk merevisi desain yang sudah terbit).
+
+**File:** `templates/v2/ruma-v2.css` (semua aturan + alasan), contoh: `templates/v2/carousel-scaling.html`, `feed-info-persiapan.html`, `beforeafter-bleaching.html`. Proyek baru: `output/desain/<slug>/` berisi HTML yang menautkan `../../../.claude/skills/desain-grafis-ruma/templates/v2/ruma-v2.css`, foto di `<slug>/foto/` (tidak masuk repo, catat sumber di `FOTO.md`), hasil di `<slug>/out/`.
+
+| Unsur | Aturan | Alasan (R-31) |
+|---|---|---|
+| Ukuran | Feed & carousel **3:4 (1080×1440)**; story 1080×1920 bila diminta | Tampil utuh di grid profil |
+| Latar | **Mint #E8F8F6** | Warna resmi Ruma; beda dari latar putih UPG di grid |
+| Benda khas | **Kartu kertas** krem #FFFDF8 (kartu klinik) + **foto cetak** berbingkai putih | Kesan dibuat tangan, padanan kalem kertas+selotip UPG |
+| Fokus | **Satu benda utama per slide** (`.utama`: bayangan + miring 1–3°); benda lain `.datar` (tanpa bayangan) | Satu titik fokus, tidak "semua melayang" |
+| Aksen | **Garis atap Turquoise** di bawah 1 kata/frasa kunci (`.kunci`) | Dari bentuk atap logo; bukan stabilo agar tidak mirip UPG |
+| Motif | **Daun mural asli** `motif-daun-mural.png` (jiplak dinding Ruma IMG_19), tipis di tepi, tidak menimpa teks/nomor | Motif milik Ruma, bukan hiasan karangan |
+| Logo | **Kiri atas** selalu; di atas foto gelap logo putih | Searah thumbnail Reels yang di-ACC |
+| Huruf | Montserrat (pengganti Neue Montreal, keputusan Pak Dir 2 Des 2026) | Pasangan font resmi |
+| Teks | Judul 84–104 px maks. ±6 kata; isi ≥34 px; **tidak ada teks < 24 px** | Terbaca di HP |
+| Panjang | **Carousel maks. ±4 slide**, satu ide per slide, tanpa slide pengisi | Keputusan Pak Dir 2 Des 2026 |
+| Komposisi | Bergantian antar slide: **A** judul + foto cetak utama; **B** judul + kartu utama (+ motif daun); **C** foto rata penuh di atas + kartu utama menimpa | RHYTHM 2: konsisten tapi tidak satu template |
+| Dilarang | Lingkaran hiasan, strip foto bergradasi + tombol CTA, ikon/emoji, daftar bernomor generik, tanda pisah panjang | Pola desain AI (audit antislop 001) |
+| Ajakan | Kalimat tenang di bawah ("Simpan untuk nanti, atau tanya dulu lewat DM."), bukan tombol | Nada Ruma |
+| Isi klinis | Belum di-OK dokter → beri komentar `[VALIDASI DOKTER]` di HTML; jangan tayang sebelum OK | Kejujuran (R-38) |
+| Before-after | Organik saja, izin tertulis, tanpa filter; foto **sesudah** = benda utama; lingkaran penanda hanya bila satu gigi dirawat; catatan "Hasil tiap orang bisa berbeda-beda." | Aturan Pak Dir |
+
+**Grid profil (keputusan Pak Dir 2 Des 2026):** pola **2 Reels + 1 feed per baris**, feed di kolom kanan. Reels = thumbnail gelap (template `ruma-dental-video/assets/thumbnail/thumb.html`, judul ≤ y 1590); feed = Mint terang gaya v2. Simulasi: `output/desain/arsip/trial-gaya-baru/profil-ig-v2.html`.
+**Motion:** 2.5D (lapisan foto + teks bergerak), bukan 3D.
+**Dial antislop:** ENERGY 1 / RHYTHM 2 / MOTION 1.
+**Render:** buka HTML di Playwright 1080×1440, `document.fonts.ready`, screenshot tiap `section.k`. Cek: tidak ada gambar rusak, tidak ada teks < 24 px, logo/teks tidak tertimpa motif atau foto.
+
 ## 1. Aturan Visual [RESMI]
 - Font grafis **dan** video: **Neue Montreal** (judul Bold, subjudul Regular) + **Montserrat** (isi). Berlaku sejak 20 Nov 2026; Poppins + Open Sans **tidak dipakai lagi**.
 - File Neue Montreal belum ada (font berbayar). Sampai file berlisensi tersedia: render lokal pakai **Montserrat** untuk judul dan isi; desain yang wajib Neue Montreal dikerjakan di Canva.
@@ -25,7 +54,7 @@ Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir"
 - Klaim mengikuti aturan iklan kesehatan (tanpa janji hasil, tanpa before/after, hook bukan pertanyaan pribadi).
 - Story 9:16: semua teks penting di **y 270–1620** (zona aman); isi panjang diringkas satu baris. Feed 4:5: tombol & kartu tidak bertumpuk.
 
-## 3. Template
+## 3. Template lama [ARSIP sejak 2 Des 2026; desain baru pakai bagian 0]
 - **`templates/behel/gfx.html` + `shot.js`** (terbukti, 18 Nov 2026): varian B (admin + kotak "Balas komentar" + kartu harga), C (foto perawatan + kartu harga), M (MOFU 3 langkah, tanpa harga), format feed & story. Ganti foto/teks per layanan di objek `V`.
 - Template lama `poster-*.html`, `ruma.css` (krem + Outfit) = **draf, jangan dipakai** sebelum disesuaikan ke palet/font resmi.
 
