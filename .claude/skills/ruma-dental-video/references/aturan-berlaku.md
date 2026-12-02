@@ -6,7 +6,7 @@ Baca bersama `panduan-visual-terpadu/references/gerbang-mutu.md` (brief → cek 
 ## 1. Identitas
 | Hal | Aturan berlaku | Menggantikan |
 |---|---|---|
-| Palet | **Turquoise #28CDBD** (blok, chip, ikon, wipe) · **Deep Teal #354B49** (judul & teks) · **putih** dominan + **Mint White #E8F8F6** · Silver Grey #54665D (garis). Turquoise bukan warna teks. Tanpa oranye | krem #F4EFE6/#FBF8F3, #2CCDBD, teal tua #0F4F4B/#06332F, Outfit (nilai lama 3D/iklan 16–18 Nov) |
+| Palet | **Turquoise #28CDBD** (blok, chip, ikon, wipe) · **Deep Teal #354B49** (judul & teks) · **putih** dominan + **Mint White #E8F8F6** · Silver Grey #54665D (garis, teks bantu). Turquoise bukan warna teks. Tanpa oranye. **Kecuali @dalamgigi** (dunia 3D krem, lihat §5) | krem #F4EFE6/#FBF8F3, #2CCDBD, teal tua #0F4F4B/#06332F, Outfit (nilai lama 3D/iklan 16–18 Nov; untuk akun Ruma) |
 | Huruf | **Neue Montreal** (judul) + **Montserrat** (isi). Selama file Neue Montreal belum ada: **Montserrat** untuk semua render lokal. Tanpa huruf kapital semua | Poppins + Open Sans, Outfit |
 | Logo video | **Logo pojok kiri atas sepanjang video** (`assets/penutup/logo-pojok.html`, 72 px, x 72 · y 262), **tanpa latar/kapsul putih**. Judul/label mulai y ≥ 360. Logo yang muncul alami di adegan (papan logo, mug 3D) boleh sebagai tambahan | "logo hanya alami di adegan, tidak ditempel" |
 | Rasa | Tenang, bersih, premium, terpercaya. Lebih banyak putih, teks lebih sedikit. Hindari "murah", "promo gila", "tanpa harus lunas", "free/gratis scaling" | Tetap |
@@ -21,7 +21,7 @@ Baca bersama `panduan-visual-terpadu/references/gerbang-mutu.md` (brief → cek 
 | Penutup | **Penutup seragam 4 dtk di semua video** (`assets/penutup/penutup.html`): logo → tagline → @rumadentalmks · WA 0898-7735-463 · Jl. Rusa No. 65, Maricaya, Makassar. Ini satu-satunya tempat WA & alamat di video organik; **harga tidak disebut di organik** kecuali diminta |
 | Tujuan bawaan | **Organik** (Reels/TikTok Ruma). Diperlakukan sebagai iklan Meta hanya bila disebut iklan |
 | Area aman | Video 1080×1920: teks penting y 250–1520 (logo pojok pengecualian). Story desain: y 270–1620. Thumbnail: zona grid 3:4 y 240–1680 |
-| Thumbnail | Template `assets/thumbnail/thumb.html` (ACC 25 Nov): frame bersih → gradasi Deep Teal bawah → judul 2 baris ≤ 6 kata (putih + blok Turquoise) → logo kiri atas tanpa latar putih. Dibuat otomatis begitu video final |
+| Thumbnail | Template `assets/thumbnail/thumb.html` (ACC 25 Nov): frame bersih → gradasi Deep Teal bawah → judul 2 baris ≤ 6 kata (putih + blok Turquoise) → logo kiri atas tanpa latar putih, dengan gradasi Deep Teal tipis di atas agar logo terbaca di frame terang (2 Des 2026). Dibuat otomatis begitu video final |
 | Gaya akun | Ruma IG kalem menjelaskan; Ruma TikTok pertanyaan relatable tingkat 1–2 (`alur-kerja-konten.md`). Pilar wajib dari `SKILL.md` §10e. Tidak memakai format/gaya UPG (kertas sobek, stabilo oranye, pill emoji, caption per kata oranye, mosaik) |
 
 ## 3. Desain grafis Ruma
@@ -40,6 +40,7 @@ Skill `desain-grafis-ruma`: feed/carousel **4:5 (1080×1350)**, story 9:16, pale
 
 ## 5. @dalamgigi (akun TOFU)
 - Identitas sendiri yang disepakati (skill `dalamgigi`): cover **Outfit** + baris 2 huruf besar mint adalah **pengecualian resmi untuk @dalamgigi saja**, bukan untuk akun Ruma.
+- **Palet dunia 3D krem** (#F4EFE6, aksen #2CCDBD, teks #0F4F4B, gusi #E3A49B; skill `dalamgigi` §4) juga **pengecualian resmi untuk @dalamgigi saja** (keputusan Pak Dir 2 Des 2026, audit antislop 001 no. 5), dipertahankan agar grid @dalamgigi konsisten. Akun utama Ruma tetap palet resmi §1.
 - **Organik saja**: tanpa promo, harga, ajakan ke klinik; tanpa kolaborasi dan tanpa retarget iklan (18 Nov; menggantikan rencana retarget 16 Nov).
 - **Claude tidak mengunggah.** Video dikirim di chat, Pak Dir mengunggah sendiri (20 Nov). Bagian unggah otomatis di skill `dalamgigi` adalah arsip.
 

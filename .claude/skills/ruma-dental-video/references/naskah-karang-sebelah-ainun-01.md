@@ -16,6 +16,6 @@
 | 7 | 25–35 | d0058 7,18–17,2 | "Nanti rutin pakai dental floss, benang gigi, supaya yang di sela-selanya … tidak terjangkau sama sikat gigi itu terbersihkan pakai benang gigi" | penanda: Lalu diajari |
 | 8 | 35–43 | d0060 0,0–4,1 + 7,04–10,8 | "Kayak begini, jadi kayak benang gigi, yang di sela-sela gigi kita itu kita bersihkan … masuk sampai ke bawah gusi, terus kita angkat-angkat sampai bersih" | penanda: Lalu diajari |
 | 9 | 43–45,5 | frame tenang (scaling/meja) | (suasana ruangan) | Karang tebal sebelah? / **Scaling, lalu rutin floss.** |
-| 10 | 45,5–49,5 | penutup standar | — | pesan "Karang tebal sebelah?\|Scaling, lalu rutin floss." |
+| 10 | 45,5–49,5 | penutup standar | - | pesan "Karang tebal sebelah?\|Scaling, lalu rutin floss." |
 
 Durasi ±49 dtk. Cek saat papan: wajah pasien (berbaring) blur semua adegan kursi; frame d0060 tanpa ponsel/nama pasien.

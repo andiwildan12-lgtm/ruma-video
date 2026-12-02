@@ -37,6 +37,8 @@ Kalau dihitung, cuma sekitar satu jam dalam setahun.
 [warmly] Satu jam, buat seratus enam puluh permukaan.
 ```
 
+Catatan 2 Des 2026 (audit antislop 001 no. 18): narasi di atas arsip video yang sudah dirender, tidak diubah. Untuk naskah baru jangan tiru "Kabar baiknya, solusinya sederhana."; langsung sebut caranya ("Caranya dua: benang gigi tiap hari dan scaling tiap enam bulan.").
+
 Kunci waktu (detik video) dan subtitle: `produksi-video-klinik/scripts/arch_cfg.json`. Adegan: `arch.html` (dua lengkung gigi dari atas seperti peta kota, 160 pelat permukaan, plak/karang di sela, sikat, benang, bar 8.760 jam, kartu logo).
 
 ## Adegan
@@ -45,20 +47,20 @@ Angka besar di pojok kanan atas (dengan label kecil di bawahnya) + subtitle per 
 
 | # | Narasi | Visual | Angka pojok |
 |---|---|---|---|
-| 1 | Bayangin semua permukaan gigimu dihitung | Lengkung gigi 3D dilihat dari atas seperti peta kota, kamera melayang turun | — |
+| 1 | Bayangin semua permukaan gigimu dihitung | Lengkung gigi 3D dilihat dari atas seperti peta kota, kamera melayang turun | - |
 | 2 | Tiga puluh dua gigi | Gigi bermunculan satu per satu sepanjang lengkung (atas dan bawah) | **32** gigi |
 | 3 | Tiap gigi punya lima sisi | Zoom ke satu geraham: depan, belakang, atas, dan dua sisi samping menyala bergantian | **5** sisi |
 | 4 | Jadi ada 160 permukaan | Kamera mundur, semua sisi menyala | **160** permukaan |
-| 5 | Waktu sikat gigi… depan, belakang, atas | Sikat 3D menyapu; sisi-sisi itu menjadi putih bersih | — |
+| 5 | Waktu sikat gigi… depan, belakang, atas | Sikat 3D menyapu; sisi-sisi itu menjadi putih bersih | - |
 | 6 | Sisanya? Sisi samping di sela gigi | Sela gigi tetap gelap, lalu menyala teal | **sisanya?** |
 | 7 | 64 permukaan, hampir 40% | Penghitung naik ke 64 | **64** · **±40%** |
-| 8 | Plak paling betah… mengeras jadi karang | Partikel kuning menumpuk di sela, berubah abu-abu keras | — |
-| 9 | Karang nggak bisa hilang cuma disikat | Sikat menyapu, karang tetap | — |
+| 8 | Plak paling betah… mengeras jadi karang | Partikel kuning menumpuk di sela, berubah abu-abu keras | - |
+| 9 | Karang nggak bisa hilang cuma disikat | Sikat menyapu, karang tetap | - |
 | 10 | Kabar baiknya… benang gigi | Benang menyusup ke sela, plak terangkat | **1×** sehari |
 | 11 | Scaling dua kali setahun | Karang terangkat bersih (alat scaler 3D sederhana) | **2×** setahun |
 | 12 | Cuma sekitar satu jam setahun | Bar 8.760 jam, sepotong kecil menyala teal | **1 jam** / 8.760 jam |
 | 13 | Satu jam, buat 160 permukaan | Lengkung gigi bersih, kamera naik | **160** |
-| 14 | (tanpa narasi) | Kartu logo Ruma + tagline, tanpa ajakan | — |
+| 14 | (tanpa narasi) | Kartu logo Ruma + tagline, tanpa ajakan | - |
 
 ## Validasi Medis dan Layanan (Pak Dir)
 

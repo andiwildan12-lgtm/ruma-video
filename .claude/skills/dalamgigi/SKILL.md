@@ -9,7 +9,7 @@ Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir"
 
 Strategi besar akun (tujuan, kanal, cara menang, fase): **`references/social-strategy.md`**. Siapa penontonnya (segmen, mitos, bank bahasa): **`references/audience.md`**. Baca keduanya sebelum merencanakan konten.
 
-## 00. ALUR BERLAKU SEKARANG [DISEPAKATI Pak Dir 20 Nov 2026 — menggantikan alur otomatis di bagian 12, 14b, 15 bila bertentangan]
+## 00. ALUR BERLAKU SEKARANG [DISEPAKATI Pak Dir 20 Nov 2026: menggantikan alur otomatis di bagian 12, 14b, 15 bila bertentangan]
 1. **Konten dibuat di HARI tayang** (tanggal ganjil, tayang 19.00 WITA; video jadi paling lambat 12.00 WITA) oleh chat produksi. Ada request topik di komentar → itu yang dibuat; tidak ada → topik cadangan (urutan: behel → mitos sikat keras → gigi kuning → tebak geraham → ngilu; draf di `references/paket-naskah-dalamgigi-21-29nov.md` & `naskah-behel-07.md`).
 2. **Video tidak lewat Google Drive.** Dikirim ke Pak Dir di chat; **Pak Dir mengunggah sendiri ke Instagram.** Claude TIDAK memposting Reel.
 3. Jadwal otomatis yang **masih aktif** (chat "Audit akun dan upload otomatis"): balas komentar tgl ganjil 20.22 (`trig_01TnPm9nDRoJYfowrQurgcZY`; request topik → papan status Drive) dan laporan mingguan Senin 07.35 (`trig_015b45txWH6yDG6PUv3nFFNR`). **Dimatikan 20 Nov:** posting otomatis (`trig_01Y5Drz2z5yXBaVX7W2Rx12a`) dan paket naskah mingguan (`trig_01RVnpTZLs6KoojaJQKqn7UA`). Chat produksi punya pengingat pagi 08.33 WITA tgl ganjil.
@@ -95,13 +95,13 @@ Struktur baku ±60 detik:
 1. Hook fakta mengejutkan + angka besar (0–7 dtk)
 2. "Kok bisa?" → rantai angka / proses (7–24 dtk)
 3. Masalahnya (24–30 dtk), suasana sedikit redup
-4. "Jadi butuh…" / "Kabar baiknya…" → solusi **dengan cara** (30–55 dtk), suasana lebih terang
+4. Solusi **dengan cara**, langsung disebut ("Caranya dua: …", "Jadi butuh …") (30–55 dtk), suasana lebih terang. Jangan membuka dengan "Kabar baiknya…" (rumus AI, audit antislop 001 no. 18, 2 Des 2026)
 5. Penutup ringkas yang mudah diingat (55–62 dtk)
 6. Kartu logo Ruma + tagline, tanpa ajakan (3–4 dtk)
 
 ## 4. Gaya Visual dan Audio
 
-- 3D bersih: latar krem hangat #F4EFE6, gigi putih matte, gusi #E3A49B, **satu aksen teal #2CCDBD**, teks gelap #0F4F4B.
+- 3D bersih: latar krem hangat #F4EFE6, gigi putih matte, gusi #E3A49B, **satu aksen teal #2CCDBD**, teks gelap #0F4F4B. Dunia 3D krem ini **pengecualian resmi khusus @dalamgigi** (keputusan Pak Dir 2 Des 2026, demi konsistensi grid; `ruma-dental-video/references/aturan-berlaku.md` §5). Akun utama Ruma tetap palet resmi.
 - Gigi berbentuk dikenali (seri pipih, taring runcing, premolar 2 tonjol, geraham 4 tonjol). Ilustrasi senyum/lengkung gigi, **tanpa wajah dan tanpa mata**.
 - **Anti-monoton**: kamera berganti tiap 2–4 detik (atas → menyusur rendah → mengitari → masuk lorong sela gigi → close-up → naik), blend 0,75 detik + bunyi whoosh. **Setiap shot wajib bergerak pelan (drift)**, tidak boleh diam ≥1,5 detik (QC akan menandai).
 - **Angka besar** di pojok kanan atas (Outfit 200) + **subtitle kinetik** di tengah (Outfit 700): kata muncul tepat saat diucapkan, kata kunci berlatar teal pop (`kinetic.js`, sejak #04). Label kecil (tag) menempel ke objek 3D.
@@ -131,7 +131,7 @@ Struktur baku ±60 detik:
 
 Pola: kalimat hook → isi singkat (2 baris) → solusi bernomor dengan cara → **pertanyaan komentar (sama dengan di video)** → ajakan simpan/kirim + follow → 5–7 hashtag.
 Hashtag dasar: `#dalamgigi #faktagigi #kesehatangigi #makassar` + 2–3 sesuai topik. TikTok: tambah `#edukasigigi #faktaunik`.
-Komentar pertama: satu pertanyaan ringan (contoh: "Jujur, kamu pernah pakai benang gigi nggak? 👇").
+Komentar pertama: satu pertanyaan ringan (contoh: "Jujur, kamu pernah pakai benang gigi nggak? 👇"). Emoji: paling banyak satu yang berfungsi (👇 untuk ajakan komentar); tanpa emoji hiasan (🦷, 🙏, 1️⃣) di caption dan balasan; nomor ditulis "1." biasa.
 Unggah: sampul dari rol kamera, atur crop grid, tanpa musik, lokasi Makassar, jam **19.00–21.00 WITA**.
 
 ## 7. Alur Kerja Konten Baru (cepat)
@@ -168,7 +168,7 @@ Unggah: sampul dari rol kamera, atur crop grid, tanpa musik, lokasi Makassar, ja
 
 ## 8b. Daftar Request Penonton [mulai #04]
 
-Isi dari komentar "mau dibahas apa lagi?". Topik dengan peminta terbanyak diprioritaskan, **tetap wajib lolos Uji Value + validasi Pak Dir**. Admin membalas "Siap, masuk daftar! 🙏"; saat video tayang, balas komentar pengusul "Sudah kami jawab di video terbaru 🙌". Nama akun pengusul **tidak** disebut di video (privasi kesehatan).
+Isi dari komentar "mau dibahas apa lagi?". Topik dengan peminta terbanyak diprioritaskan, **tetap wajib lolos Uji Value + validasi Pak Dir**. Admin membalas "Siap, masuk daftar. Makasih idenya."; saat video tayang, balas komentar pengusul "Sudah kami jawab di video terbaru, ya." Nama akun pengusul **tidak** disebut di video (privasi kesehatan).
 
 | Topik | Jumlah peminta | Sumber (video #) | Tanggal pertama | Status |
 |---|---|---|---|---|
@@ -181,7 +181,7 @@ Isi dari komentar "mau dibahas apa lagi?". Topik dengan peminta terbanyak diprio
 | 01 | 16 Nov 2026 | `dalamgigi-01-160-permukaan-v3.mp4` (66 dtk) | `cover-160-a.png` | v2 diarsipkan. Validasi: benang ±40 cm huruf C, scaling = pembersihan karang oleh dokter gigi pakai alat bergetar, scaling tiap 6 bulan |
 
 | 02 | ±17 Nov 2026 (terbit) | `dalamgigi-02-lubang-gua-v1.mp4` (72 dtk, QC lulus) | `cover-lubang-a.png` | Caption `output/dalamgigi-02-caption.md`. Validasi tambahan: "mulai ngilu saat sampai dentin" |
-| 03 | ⏭️ DILEWATI (keputusan Pak Dir 18 Nov: "kurang materinya") | `dalamgigi-03-efek-domino-v1.mp4` (69 dtk, QC lulus) | `cover-domino-a.png` | Caption `output/dalamgigi-03-caption.md`. Asumsi: definisi saluran akar, gigi pengganti tanpa sebut jenis |
+| 03 | ⏭️ DILEWATI (keputusan Pak Dir 18 Nov: "kurang materinya") | `dalamgigi-03-efek-domino-v1.mp4` (69 dtk, QC lulus) | `cover-domino-a.png` | Caption `output/dalamgigi-03-caption.md`. Asumsi: definisi saluran akar, gigi pengganti tanpa sebut jenis. Sampul `cover-domino-a.png`: **arsip, jangan dijadikan acuan gaya** (gigi tampil seperti kapsul, tidak dikenali; audit antislop 001 no. 11) |
 | 04 | 18 Nov 2026 (terbit 11.50 WITA, di luar jam utama) | `dalamgigi-04-sakit-hilang-v1.mp4` (75,5 dtk, QC lulus) | `cover-sakit-a.png` | Caption `output/dalamgigi-04-caption.md` (+ balasan admin). CTA request topik. Caption terbit tanpa #makassar & tanpa ajakan simpan/follow |
 | 05 | 19 Nov 2026 19.11 WITA (posting otomatis Windsor) | `dalamgigi-05-gusi-berdarah-v2.mp4` (74,6 dtk) | sampul: frame 1,5 dtk (`thumb_offset`), PNG tidak bisa dipakai | https://www.instagram.com/reel/Df68RvBDpuV/ · media_id 18042968876907330 · komentar pertama 18119640761114393. Video diunggah manual ke Drive oleh Pak Dir |
 | 06 | Jadwal Sab 21 Nov 19.07 WITA (menunggu video di Drive Siap Tayang; sampul sudah, ID `1MrzToT4yTMqBGAQnzlZ3VcpsKebOfRKd`) | `dalamgigi-06-bau-mulut-v1.mp4` (73,9 dtk, QC lulus) + `-drive.mp4` 9,5 MB | `cover-bau-mulut.png` | Caption `output/dalamgigi-06-caption.md` (+ balasan ke pengusul). Adegan `napas.html`: lidah 3D (papila + lapisan putih instanced), panel siluet kepala (tanpa wajah). Narasi take B |
@@ -253,7 +253,7 @@ Akun IG @dalamgigi terhubung ke Claude lewat konektor **Windsor.ai for Social Me
 
 1. **Tidak ada yang tayang tanpa "gas" Pak Dir** untuk paket final: video, sampul, caption persis, komentar pertama, jam tayang. Tampilkan semuanya sekali dalam satu pesan sebelum menjadwalkan.
 2. Persetujuan berlaku **per video**, bukan untuk seterusnya.
-3. Balasan komentar yang boleh langsung dikirim setelah video di-"gas": emoji/pujian ("Makasih! 🙏🦷"), usulan topik ("Siap, masuk daftar! 🙏"), pertanyaan umum yang jawabannya **sudah ada di video/caption**.
+3. Balasan komentar yang boleh langsung dikirim setelah video di-"gas": terima kasih/pujian ("Makasih, ya."), usulan topik ("Siap, masuk daftar."), pertanyaan umum yang jawabannya **sudah ada di video/caption**.
 4. Yang **ditahan dan dikirim ke Pak Dir dulu**: keluhan/kondisi kesehatan pribadi, pertanyaan medis di luar isi video, komentar negatif/kritik, pertanyaan harga/lokasi klinik (dijawab netral, tanpa promo; arahkan ke bio @rumadentalmks hanya bila ditanya).
 5. Spam/akun bodong/promosi orang lain → `hide_comment` (bukan hapus), laporkan di ringkasan.
 6. Dilarang: komentar palsu, like/komentar dari akun lain, menyebut harga/promo, membalas dengan diagnosis.
@@ -318,7 +318,7 @@ Total jangkauan ±17 ribu → hanya **18 follower** (0,1%). Masalah utama akun =
 
 **Tujuan akun:** awareness. Orang Makassar kenal & ingat "Dalam Gigi oleh Ruma Dental". **KPI utama: Views, Like, Follow.** Indikator pendukung (penyebab): skip <3 dtk, rata-rata tonton, simpan, bagikan, komentar.
 
-### 14a. KPI 30 hari (19 Nov – 18 Des 2026) — disesuaikan untuk ±15 Reel (selang 1 hari)
+### 14a. KPI 30 hari (19 Nov – 18 Des 2026): disesuaikan untuk ±15 Reel (selang 1 hari)
 Baseline: 3 video, ±19 rb views, rata-rata ±6 rb views/video 3D, 18 follower, like ±2,5% views.
 
 | KPI | Minimum | **Target** | Stretch |
@@ -332,7 +332,7 @@ Baseline: 3 video, ±19 rb views, rata-rata ±6 rb views/video 3D, 18 follower, 
 
 Mingguan (3–4 Reel): views ≥25 rb, follower +120. Catatan: API Windsor tidak memberi angka like langsung untuk reel → like = `media_reel_total_interactions` − simpan − bagikan − komentar (perkiraan); cocokkan dengan aplikasi bila selisih.
 
-### 14b. Format — FULL REELS motion 3D [DISEPAKATI 18 Nov 2026]
+### 14b. Format: FULL REELS motion 3D [DISEPAKATI 18 Nov 2026]
 Tanpa carousel/foto. Semua konten = Reel motion 3D gaya @dalamgigi (narasi Ricky, SFX, subtitle kinetik).
 
 **Jadwal selang 1 hari [DISEPAKATI 19 Nov 2026]:** urutan bergantian **Utama → Pendek → Utama → Pendek**. Tabel di bawah = menu format; hari diikuti tanggal tayang, bukan nama hari. Pendek dipilih bergilir: Mitos vs Fakta → Jawab Komentar → 1 Fakta 1 Visual → Tebak → Daur ulang.

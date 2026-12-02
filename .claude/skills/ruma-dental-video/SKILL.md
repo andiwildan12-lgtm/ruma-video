@@ -71,7 +71,7 @@ Persetujuan atas satu bagian hanya berlaku untuk bagian itu.
 | Instagram | **@rumadentalmks** |
 | Bleaching | Rp1.700.000, diskon 10% = **Rp1.530.000**, **sudah termasuk scaling**, tanpa batas waktu |
 | Tambal gigi | sewarna gigi, **mulai Rp250.000**, garansi setelah perawatan, dikerjakan dokter gigi |
-| Scaling | Normal **Rp250.000–350.000**; **promo Rp200.000, kuota terbatas** (Pak Dir, 21 Nov 2026; batas waktu/kuota belum disebut) |
+| Scaling | Normal **Rp250.000–350.000**; **promo Rp200.000, kuota terbatas** (Pak Dir, 21 Nov 2026). Teks baku: "Promo scaling Rp200.000, kuota terbatas"; tanpa batas waktu tertulis; jangan tulis 'khusus bulan ini' (keputusan 2 Des 2026) |
 | Behel | **mulai Rp6 jutaan untuk rahang atas & bawah**, **Rp3 jt per rahang**, **cicilan Rp2 jt/bln × 3, tanpa bunga** (dikonfirmasi 18 Nov 2026). Sudah termasuk: pemasangan atas & bawah, scaling, cetak gigi, foto intra & ekstra oral, konsultasi dokter gigi, ortho kit |
 | SOP kunjungan | Biaya **selalu dijelaskan sebelum tindakan**; pasien boleh pulang tanpa tindakan (dikonfirmasi 18 Nov 2026) |
 
@@ -213,7 +213,7 @@ Pilar resmi per funnel dari `panduan-visual-terpadu` §7 (terkunci). Setiap anal
 - **Platform utama: Instagram**, unggah ulang ke TikTok (dan YouTube Shorts bila sempat). (Rencana retarget iklan 16 Nov **dibatalkan 18 Nov**: @dalamgigi organik saja, lihat skill `dalamgigi`.)
 - **Niche tunggal:** "kenapa/gimana/bayangin" soal gigi dan mulut, dijelaskan dengan 3D bersih. Tidak ada promo, harga, atau ajakan ke klinik.
 - **Pola judul:** pertanyaan pendek ("Kenapa…?", "Gimana…?", "Bayangin…", "Gigimu punya…?").
-- **Nama akun [DISEPAKATI]: Dalam Gigi** — handle `@dalamgigi` (cadangan bila terpakai: `@dalamgigi.id`, `@dalam.gigi`). Makna: menjelaskan yang terjadi di dalam gigi dan yang tidak kelihatan dari luar.
+- **Nama akun [DISEPAKATI]: Dalam Gigi**, handle `@dalamgigi` (cadangan bila terpakai: `@dalamgigi.id`, `@dalam.gigi`). Makna: menjelaskan yang terjadi di dalam gigi dan yang tidak kelihatan dari luar.
 - **Akun sudah dibuat: `@dalamgigi`** (16 Nov 2026).
 - **Bio [DISEPAKATI, opsi 3]:**
   ```
