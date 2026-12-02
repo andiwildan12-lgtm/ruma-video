@@ -98,6 +98,8 @@ Format ikut: teks hook besar di layar 0–2 dtk (gejala/kebiasaan langsung terli
 
 **Gaya tutur [Pak Dir 1 Des 2026]:** label "Tahap satu/dua/tiga" dan "Satu, dua, tiga" di narasi terasa template. Alur formula tetap (hook kontra → follow → penyebab berurutan → analogi → masalahnya → cara → ingat → CTA), tapi diucapkan sebagai cerita mengalir ("Ceritanya begini…", "Kenapa nggak kerasa? Karena…", "Jadi…"). Angka besar di layar boleh tetap sebagai penanda visual.
 
+**Storytelling tanpa tokoh [Pak Dir 2 Des 2026]:** cerita boleh, tapi JANGAN pakai tokoh bernama (Rina, Pak Anto, dll.). Pakai sudut pandang "kamu" + garis waktu (hari ke-1, ke-3, ke-7 / jam 22.00, 22.05 …) atau perjalanan proses di dalam gigi. Suara pilihan saat ini: **Gunawan** (`Bg6KNp66MkNAZdWJECjU`, hangat-dalam).
+
 ### 3a. FORMULA PEMENANG (#05 Gusi berdarah, 56,7 rb views) — WAJIB jadi pola naskah [Pak Dir 23 Nov: "tetap pakai gaya konten yang tembus 50 rb"]
 Urutan narasi (target ≤75 dtk; retensi #05 34%, jangan lebih panjang):
 1. **Hook kontra/relatable (0–4 dtk):** satu kalimat yang membalik anggapan ("Justru…") atau momen yang penonton kenal sendiri ("…lidah sibuk ngorek-ngorek?"). Visual sudah bergerak di frame 1.
