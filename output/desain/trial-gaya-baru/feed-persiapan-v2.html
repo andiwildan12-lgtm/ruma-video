@@ -1,0 +1,60 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<!-- TES v2 "Ruma tenang tapi buatan tangan" (2 Des 2026), koreksi Pak Dir: v1 terasa seperti AI.
+     Benda fisik khas Ruma (padanan kertas+selotip+stabilo milik UPG, tapi versi kalem):
+     - KARTU kertas krem ala kartu janji temu klinik, sedikit miring, bayangan lembut, sudut membulat
+     - foto CETAK berbingkai putih terselip di belakang kartu (foto asli Ruma)
+     - GARIS DAUN dari mural dinding klinik Ruma (garis tipis, tidak diisi)
+     - centang ditulis seperti tinta pena, bukan ikon
+     Tanpa lingkaran hiasan, tanpa strip gradasi, tanpa tombol CTA. -->
+<style>
+@font-face{font-family:M;font-weight:400;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-400-normal.woff2)}
+@font-face{font-family:M;font-weight:500;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:M;font-weight:600;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-700-normal.woff2)}
+:root{--deep:#354B49;--turq:#28CDBD;--mint:#E8F8F6;--muted:#54665D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#999;font-family:M,sans-serif;color:var(--deep)}
+.k{position:relative;width:1080px;height:1440px;overflow:hidden;background:var(--mint)}
+.logo{position:absolute;top:70px;left:80px;height:76px;z-index:9}
+.daun{position:absolute;z-index:1;fill:none;stroke:var(--deep);stroke-width:3;stroke-linecap:round;opacity:.35}
+.foto{position:absolute;left:560px;top:250px;width:420px;height:520px;background:#fff;padding:16px 16px 70px;transform:rotate(5deg);
+  box-shadow:0 18px 40px rgba(53,75,73,.18);z-index:2}
+.foto img{width:100%;height:100%;object-fit:cover;object-position:50% 35%}
+.foto i{position:absolute;left:0;right:0;bottom:22px;text-align:center;font:500 22px M;color:var(--muted);font-style:normal}
+.kartu{position:absolute;left:80px;top:560px;width:820px;background:#FFFDF8;border-radius:22px;padding:56px 60px 50px;transform:rotate(-2deg);
+  box-shadow:0 24px 50px rgba(53,75,73,.20);z-index:3}
+.kartu .lbl{font:600 26px M;color:var(--muted)}
+.kartu h2{font:700 60px/1.05 M;letter-spacing:-1px;margin-top:10px}
+.kartu ul{list-style:none;margin-top:34px}
+.kartu li{display:flex;gap:26px;align-items:flex-start;padding:15px 0;border-top:2px dashed #DCE4E1;font:600 34px/1.25 M}
+.kartu li:first-child{border-top:0}
+.kartu li small{display:block;font:400 25px/1.35 M;color:var(--muted);margin-top:3px}
+.cek{flex:none;width:44px;height:44px;margin-top:-2px}
+.cek path{fill:none;stroke:var(--turq);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.t{position:absolute;left:80px;top:240px;font:700 96px/1.02 M;letter-spacing:-2.5px;z-index:4}
+.bawah{position:absolute;left:80px;bottom:56px;font:500 26px M;color:var(--muted);z-index:4}
+</style></head><body>
+<section class="k" id="f">
+  <svg class="daun" style="left:830px;top:900px;transform:scaleX(-1)" width="320" height="700" viewBox="0 0 320 700">
+    <path d="M60 690 C110 520 150 360 250 40"/>
+    <path d="M100 560 C40 520 20 470 30 420 C80 440 110 490 100 560Z"/>
+    <path d="M128 450 C190 430 230 390 240 340 C190 345 145 390 128 450Z"/>
+    <path d="M160 330 C110 300 90 250 100 205 C145 225 170 275 160 330Z"/>
+    <path d="M195 220 C245 200 275 160 280 120 C235 125 205 165 195 220Z"/>
+  </svg>
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="Ruma Dental">
+  <div class="t">Sebelum<br>ke Ruma.</div>
+  <div class="foto"><img src="foto/ruma-13.jpg"><i>Sampai ketemu di sini</i></div>
+  <div class="kartu">
+    <div class="lbl">Kartu persiapan</div>
+    <h2>Yang perlu kamu bawa</h2>
+    <ul>
+      <li><svg class="cek" viewBox="0 0 44 44"><path d="M7 24 C12 28 15 32 18 36 C24 24 31 14 39 7"/></svg><div>Atur jadwal lewat admin<small>Supaya tidak menunggu lama.</small></div></li>
+      <li><svg class="cek" viewBox="0 0 44 44"><path d="M7 23 C12 27 15 31 18 35 C25 23 31 15 38 8"/></svg><div>KTP atau identitas<small>Untuk pendaftaran pasien baru.</small></div></li>
+      <li><svg class="cek" viewBox="0 0 44 44"><path d="M8 24 C12 28 15 32 19 36 C24 24 30 15 38 7"/></svg><div>Cerita keluhanmu<small>Gigi mana yang terasa, sejak kapan.</small></div></li>
+      <li><svg class="cek" viewBox="0 0 44 44"><path d="M7 25 C11 28 15 31 18 35 C25 22 31 14 39 8"/></svg><div>Obat yang sedang diminum<small>Termasuk alergi atau riwayat penyakit.</small></div></li>
+    </ul>
+  </div>
+  <div class="bawah">Simpan dulu, biar tidak lupa.</div>
+</section>
+</body></html>
