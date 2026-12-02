@@ -61,4 +61,4 @@ Render final hanya setelah **rancangan berversi** (`rancangan-V{n}.md`, berisi *
 ## 8. Menunggu keputusan Pak Dir
 - Bunyi transisi "kertas dibalik": final atau ganti opsi lain.
 - File Neue Montreal berlisensi (sampai ada: Montserrat).
-- Template carousel resmi Ruma (belum ada).
+- Template desain Ruma (carousel dll.) **disusun tim marketing** (keputusan Pak Dir 2 Des 2026): staf membuat di proyeknya dengan palet/huruf resmi + cek gerbang mutu, lalu dikirim sebagai usulan; jadi resmi setelah ACC Pak Dir.
