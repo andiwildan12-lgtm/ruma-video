@@ -16,7 +16,8 @@ body{background:#bbb;font-family:M,sans-serif;color:var(--deep)}
 .s{position:relative;width:1080px;height:1440px;overflow:hidden;background:var(--mint);margin:0 0 20px}
 .s.putih{background:#fff}
 .logo{position:absolute;top:60px;left:50%;transform:translateX(-50%);height:86px;z-index:6}
-.s.foto .logo{filter:brightness(0) invert(1)}
+.foto .logo{filter:brightness(0) invert(1)}
+.foto.terang .logo{filter:none}
 .atap{position:absolute;width:560px;height:330px;z-index:1}
 .atap::before{content:"";position:absolute;inset:0;background:var(--turq);clip-path:polygon(50% 0,100% 62%,100% 100%,0 100%,0 62%);border-radius:40px}
 h1{font-weight:700;font-size:98px;line-height:1.03;letter-spacing:-2.5px}

@@ -1,0 +1,24 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><link rel="stylesheet" href="gaya.css">
+<!-- Contoh motion 2.5D TRIAL (bukan 3D): lapisan foto bergeser & membesar pelan (parallax),
+     bentuk atap masuk dari tepi, judul naik per baris, logo muncul halus. 1080x1920, dirender per frame (setT). -->
+<style>.r{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0d1b2a}
+.r .logo{top:300px}
+.l1,.l2,.l3{display:block}</style></head><body>
+<section class="r foto" id="m">
+  <img class="bg" id="bg" src="foto/ruma-12.jpg" style="object-position:50% 60%;transform-origin:55% 60%">
+  <div class="redup" style="background:linear-gradient(to bottom,rgba(16,30,48,.5),rgba(16,30,48,0) 30%,rgba(16,30,48,0) 50%,rgba(16,30,48,.8) 85%)"></div>
+  <div class="atap" id="atap" style="left:-260px;top:1000px;transform:rotate(90deg)"></div>
+  <img class="logo" id="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="">
+  <div style="position:absolute;left:80px;right:80px;top:1180px;z-index:3"><h1><span class="l1">Bleaching tanpa</span><span class="l2">scaling, aman</span><span class="l3">nggak?</span></h1></div>
+</section>
+<script>
+const E=x=>1-Math.pow(1-Math.min(1,Math.max(0,x)),3); // ease-out
+window.setT=t=>{ // t dalam detik, durasi 5
+  const bg=document.getElementById('bg');
+  bg.style.transform=`scale(${1.14-0.1*E(t/5)}) translate(${-14*E(t/5)}px,${10*E(t/5)}px)`;
+  const a=document.getElementById('atap');a.style.left=(-560+300*E((t-0.6)/0.9))+'px';
+  document.getElementById('logo').style.opacity=E((t-0.2)/0.6);
+  ['l1','l2','l3'].forEach((c,i)=>{const el=document.querySelector('.'+c);const k=E((t-1.0-i*0.18)/0.7);el.style.opacity=k;el.style.transform=`translateY(${(1-k)*60}px)`});
+};
+setT(0);
+</script></body></html>
