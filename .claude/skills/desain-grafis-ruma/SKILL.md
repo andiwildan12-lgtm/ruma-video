@@ -1,15 +1,56 @@
 ---
 name: desain-grafis-ruma
-description: Desain grafis statis Klinik Gigi Ruma Dental (poster/iklan feed 4:5, story 9:16, carousel) mengikuti panduan visual resmi Ruma dari Canva (Neue Montreal + Montserrat, Deep Teal #354B49, Turquoise #28CDBD, putih + Mint White). Gunakan setiap kali Pak Dir minta poster, desain feed/story, materi iklan statis, atau grafis pendamping video untuk Ruma Dental. Pakai bersama skill ruma-dental-video untuk data resmi dan aturan orang di visual.
+description: Desain grafis statis Klinik Gigi Ruma Dental (feed 3:4, story 9:16, sampul carousel, promo, before-after, pengumuman/info jadwal, tebak, polling, istilah). Semua desain dibuat dari template gaya rubrik di templates/rubrik/ (Mint untuk konten harian, Turquoise untuk promo/pengumuman, Deep Teal hanya huruf/logo, Montserrat, logo kiri atas, satu benda utama). Gunakan setiap kali Dir atau staf minta poster, desain feed/story, carousel, materi iklan statis, pengumuman, atau grafis pendamping video untuk Ruma Dental. Pakai bersama skill ruma-dental-video untuk data resmi.
 ---
 
 # Desain Grafis Ruma Dental
 
 Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir", staf disapa dengan namanya; "Pak Dir" di skill ini = pemilik). Panduan resmi: `references/panduan-visual-ruma.md` (**wajib**; sumber Canva `DAHbTZUHi_Q`, versi 20 Nov 2026). Data resmi (harga, alamat, WA, SOP) diambil dari skill `ruma-dental-video` bagian 4.
 
-## 0. GAYA BAKU v2 [DISETUJUI Pak Dir 2 Des 2026: "ikuti saranmu"] (berlaku untuk desain baru)
+## 0. GAYA BAKU RUBRIK [KEPUTUSAN Pak Dir 2 Des 2026: "masukkan semua di skill, tidak keluar dari skill ini"]
 
-Semua feed, carousel, before-after, dan info Instagram Ruma memakai gaya ini. Template lama di bagian 3 = **arsip** (hanya untuk merevisi desain yang sudah terbit).
+**Semua desain grafis Ruma (feed, sampul carousel, promo, before-after, pengumuman, story) dibuat dari template di `templates/rubrik/`.** Jangan membuat gaya baru di luar ini; kalau ada kebutuhan yang belum ada templatenya, turunkan dari template terdekat dengan aturan di bawah, lalu tunjukkan ke Pak Dir sebelum dipakai. Thumbnail Reels **tidak berubah** (tetap `ruma-dental-video/assets/thumbnail/thumb.html`, disukai Pak Dir).
+
+**Template siap pakai** (ukuran desain 540 px, hasil render 2x):
+| File | Rubrik | Warna | Hasil |
+|---|---|---|---|
+| `tebak-3-clue.html` | Tebak alat/benda dari 3 clue | Mint | 1080×1440 |
+| `kamu-tim-mana.html` | Polling A/B "kamu tim mana?" | Mint | 1080×1440 |
+| `istilah-dokter-gigi.html` | Sampul carousel edukasi (slide isi pakai gaya v2 di 0b) | Mint + lantai Turquoise | 1080×1440 |
+| `before-after.html` | Sebelum & sesudah | Mint + lantai Turquoise | 1080×1440 |
+| `promo.html` | Promo layanan | **Turquoise** | 1080×1440 |
+| `pengumuman-feed.html` | Pengumuman (contoh: perubahan jam layanan) | **Turquoise** | 1080×1440 |
+| `pengumuman-story.html` | Pengumuman versi story | **Turquoise** | 1080×1920 |
+
+**Cara pakai:** salin **satu file** template ke `output/desain/<slug>/` (file asli di skill tidak diubah), ganti teks (dan foto) sesuai komentar di kepala file, lalu jalankan `node .claude/skills/desain-grafis-ruma/templates/rubrik/render.js output/desain/<slug>/<file>.html --out output/desain/<slug>/out`. `rubrik.css`, `aset/`, `fonts/` otomatis diambil dari folder template, jadi jalurnya tidak perlu diubah. Skrip melaporkan gambar yang tidak ditemukan. Foto pasien ditaruh di `foto/` (diabaikan git, sumbernya dicatat di `FOTO.md`). Tunjukkan dulu di kanvas/PNG, **ACC dulu, baru render final**.
+
+**Aturan warna (keputusan Pak Dir 2 Des 2026: "pakai warna yang lebih muda; Deep Teal sebagai latar terlalu tua"):**
+| Warna | Tugas | Catatan |
+|---|---|---|
+| **Mint #E8F8F6** | Latar konten harian: edukasi, tebak, polling, istilah, before-after | Warna dominan grid |
+| **Turquoise #28CDBD** | Latar **momen**: promo, pengumuman, info jadwal. Juga "lantai" (blok bawah) di before-after dan istilah | Supaya promo/pengumuman langsung beda di grid. Teks di atasnya **Deep Teal** (≈4,6:1), **jangan putih** (≈2:1, gagal) |
+| **Deep Teal #354B49** | Hanya huruf, logo satu warna (`aset/logo-deep.png` di latar Turquoise), pil kecil/tombol WA | **Tidak dipakai sebagai latar atau blok besar** |
+| Kertas #FFFDF8 | Kartu dan bingkai foto cetak | |
+| Silver #54665D | Teks pendukung kecil di latar Mint/Kertas | |
+
+**Rumus rubrik (berlaku untuk semua template):**
+- **Logo kiri atas** (36 px desain). Di Mint: logo asli. Di Turquoise: `logo-deep.png`. Tanpa kotak putih di belakang logo.
+- **Judul dua suara:** baris 1 Montserrat **800** tegak, baris 2 Montserrat **300 miring**, ±46–56 px desain. Maks. ±6 kata. Label kecil 16–20 px di atas judul boleh (bukan pil).
+- **Satu benda utama yang miring dan berbayangan** per desain (shade guide, kartu jam, foto sesudah, foto cetak promo). Kartu/benda lain **datar tanpa bayangan**. Bayangan memakai warna Deep Teal transparan, bukan hitam.
+- **Benda asli Ruma** sebagai pemanis yang keluar dari bingkai (cutout shade guide, kursi, foto ruang tunggu, daun mural). Tidak memakai ikon, emoji, ilustrasi stok, atau lingkaran hiasan.
+- **Motif daun mural** (`aset/daun.png`) tipis (opacity 0,2–0,45) di tepi, tidak menimpa teks.
+- **Teks terkecil 13 px desain (= 26 px hasil)**; isi 15–20 px desain.
+- **Ajakan** berupa kalimat tenang di bawah ("Tulis tebakanmu di kolom komentar.", "Chat admin untuk atur ulang jadwal."), bukan tombol bergaya iklan. Pengecualian: pil WA Deep Teal di story pengumuman/promo.
+- **Nomor clue 01–03** hanya di rubrik tebak (fungsional, urutan clue), bukan untuk daftar biasa.
+- **Data** (harga, WA, alamat, kuota, jam) hanya dari `ruma-dental-video` bagian 4 atau dari Pak Dir di sesi itu. Yang belum pasti ditulis `[hari, tanggal]`, `[jam tutup]`, dan dilarang terbit sebelum diisi. Isi klinis (clue, polling kesehatan, istilah) diberi komentar `[VALIDASI DOKTER]` sampai di-OK dokter.
+- **Before-after:** organik saja, izin tertulis, tanpa filter; foto sesudah = benda utama; catatan "Hasil tiap orang bisa berbeda-beda." wajib.
+- **Grid profil:** 2 Reels (thumbnail gelap) + 1 feed rubrik per baris; feed bergantian Mint dan sesekali Turquoise (promo/pengumuman). Contoh hidup: kanvas desain "Gaya Feed Ruma" (artifact RnkuRNhw83L8cA5YsS86ze).
+- **Dial antislop:** ENERGY 2 / RHYTHM 2 / MOTION 1 (motion video: 2.5D).
+- **Cek sebelum kirim:** render tanpa "GAMBAR TIDAK ADA", tidak ada teks tertimpa benda/foto, teks ≥ 26 px hasil, kontras Deep Teal di atas Turquoise/Mint, tanpa tanda pisah panjang, placeholder `[...]` sudah terisi. Riwayat keputusan: `anti-slop/audit-002-2026-12-02.md`.
+
+## 0b. Gaya v2 kartu kertas [DISETUJUI Pak Dir 2 Des 2026] (dasar rubrik; dipakai untuk slide isi carousel)
+
+Dipakai untuk **slide isi carousel** dan info panjang (contoh `carousel-scaling.html`, `feed-info-persiapan.html`). Warna, logo, dan judul mengikuti bagian 0 bila berbeda. Template lama di bagian 3 = **arsip** (hanya untuk merevisi desain yang sudah terbit).
 
 **File:** `templates/v2/ruma-v2.css` (semua aturan + alasan), contoh: `templates/v2/carousel-scaling.html`, `feed-info-persiapan.html`, `beforeafter-bleaching.html`. Proyek baru: `output/desain/<slug>/` berisi HTML yang menautkan `../../../.claude/skills/desain-grafis-ruma/templates/v2/ruma-v2.css`, foto di `<slug>/foto/` (tidak masuk repo, catat sumber di `FOTO.md`), hasil di `<slug>/out/`.
 
@@ -41,7 +82,7 @@ Semua feed, carousel, before-after, dan info Instagram Ruma memakai gaya ini. Te
 - File Neue Montreal belum ada (font berbayar). Sampai file berlisensi tersedia: render lokal pakai **Montserrat** untuk judul dan isi; desain yang wajib Neue Montreal dikerjakan di Canva.
 - Template `templates/behel/gfx.html` **sudah Montserrat** (20 Nov 2026, font di `templates/behel/fonts/`; ganti src keluarga `P` saja saat Neue Montreal tersedia). Template draf `poster-*.html` masih Poppins + Open Sans: jangan dipakai sebelum dimigrasikan.
 - Silver Grey resmi **#54665D** (bukan #B3B3B3) untuk garis/elemen pendukung.
-- Warna: teks **Deep Teal #354B49**; **Turquoise #28CDBD** hanya untuk blok/chip/ikon (teks di atasnya Deep Teal, **jangan** Turquoise sebagai warna teks); latar putih dominan + **Mint White #E8F8F6**. Tanpa oranye (warna UPG #FA7209). Konten Ruma tidak di-mirror ke akun GrowWith.
+- Warna: teks **Deep Teal #354B49**; **Turquoise #28CDBD** untuk latar momen/blok/chip (teks di atasnya Deep Teal, **jangan** Turquoise sebagai warna teks); latar dominan **Mint White #E8F8F6** (pembagian tugas warna: bagian 0). Tanpa oranye (warna UPG #FA7209). Konten Ruma tidak di-mirror ke akun GrowWith.
 - Maks. 2 keluarga font, hindari HURUF KAPITAL SEMUA, hierarki ukuran sesuai panduan (headline 64–90 px pada 1080×1350).
 - Logo asli (`../ruma-dental-video/assets` / `card_logo.png`), tanpa ubah proporsi.
 - Bingkai foto bentuk **atap** (clip-path) khas Ruma.

@@ -105,6 +105,7 @@ Bahasa harga Ruma: tenang dan jelas ("Behel dengan tenang, cicilan tanpa bunga")
 
 ## 7. Teks Layar [DISEPAKATI]
 
+- **Grafis statis** (feed, sampul carousel, promo, pengumuman, before-after, story): wajib dari template gaya rubrik `desain-grafis-ruma/templates/rubrik/` (aturan di `desain-grafis-ruma` bagian 0, keputusan Pak Dir 2 Des 2026). Thumbnail Reels tetap `assets/thumbnail/thumb.html`.
 - Ikuti [panduan tipografi resmi Ruma](../desain-grafis-ruma/references/panduan-visual-ruma.md#4-tipografi-resmi): **Neue Montreal Bold** untuk judul dan angka harga utama, **Neue Montreal Regular** untuk subjudul, dan **Montserrat** untuk isi, subtitle, dan label pendukung. Selama file Neue Montreal berlisensi belum tersedia, pakai Montserrat untuk semua teks render lokal.
 - **Teks dua tingkat** di kiri atas (±20–30% dari atas layar):
   - Baris 1: label kecil, kotak teal tua, teks putih (Montserrat 500, ±58 px pada 1080 lebar).
