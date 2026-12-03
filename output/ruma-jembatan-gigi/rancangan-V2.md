@@ -23,6 +23,9 @@ Revisi dari V1 atas arahan Pak Dir (3 Des 2026): *"kasih rapat giginya supaya ke
 | 8 | Model gigi 3D, logo resmi, Montserrat, palet resmi |
 | 9 | ACC: Pak Dir |
 
+## Naskah narasi
+Tidak ada suara narasi (lihat poin 4 di atas). Naskah = teks layar di storyboard berikut, dibaca pasien tanpa suara.
+
 ## Storyboard (teks layar)
 | Detik | Visual 3D | Teks layar |
 |---|---|---|
