@@ -1,8 +1,8 @@
 // node render.js all | p t1 t2 ...   (server lokal di PORT, default 8771)
 const {chromium}=require('playwright');const fs=require('fs');
-const [mode,...rest]=process.argv.slice(2);const PORT=process.env.PORT||8771;const TOTAL=36.15;
+const [mode,...rest]=process.argv.slice(2);const PORT=process.env.PORT||8771;const J=process.env.JENIS||'akrilik';
 // waktu video (mengikuti narasi Ricky, mulai 0,3 dtk) -> waktu animasi asli
-const MAP=require("./timing.json");
+const MAP=require('./timing-'+J+'.json');const TOTAL=MAP[0][MAP[0].length-1];
 const warp=t=>{const [A,B]=MAP;let i=0;while(i<A.length-2&&t>=A[i+1])i++;return B[i]+(t-A[i])*(B[i+1]-B[i])/(A[i+1]-A[i]);};
 (async()=>{const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
  const p=await b.newPage({viewport:{width:1080,height:1920},deviceScaleFactor:1});
