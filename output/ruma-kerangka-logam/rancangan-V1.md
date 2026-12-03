@@ -22,7 +22,7 @@ Asumsi: "kerangka logam" = **gigi tiruan sebagian lepasan kerangka logam**; form
 > Kalau gigi yang hilang lebih dari satu, apa pilihannya?
 > Salah satunya adalah gigi tiruan kerangka logam.
 > Rangkanya dari logam yang tipis tapi kuat, jadi lebih ringan dan tidak mudah patah dibanding gigi tiruan plastik biasa.
-> Cengkeram logamnya memeluk gigi asli, sehingga lebih stabil saat dipakai makan dan berbicara.
+> Cengkeram logamnya memeluk gigi asli di kedua sisi rahang, sehingga lebih stabil saat dipakai makan dan berbicara.
 > Gigi asli di sebelahnya juga tidak perlu diasah banyak.
 > Dan tetap bisa dilepas, untuk dibersihkan setiap hari.
 > Cocok atau tidaknya, dokter yang menentukan setelah pemeriksaan.
@@ -30,14 +30,17 @@ Asumsi: "kerangka logam" = **gigi tiruan sebagian lepasan kerangka logam**; form
 ## Storyboard (kamera satu gerakan menerus, gambar mengikuti suara)
 | Kalimat | Visual 3D | Teks layar |
 |---|---|---|
-| 1 | Rahang bawah, dua geraham hilang, dua cincin Turquoise | Gigi yang hilang **lebih dari satu**? |
+| 1 | Lengkung rahang bawah lengkap dilihat dari atas-depan; P2 + M1 kanan hilang, dua cincin Turquoise | Gigi yang hilang **lebih dari satu**? |
 | 2 | Gigi tiruan kerangka logam muncul melayang, berputar pelan; label kerangka logam · cengkeram · gigi tiruan | Salah satu pilihannya: gigi tiruan **kerangka logam** |
 | 3 | Bagian logam menyala Turquoise | Logamnya **tipis** tapi kuat, lebih ringan, tidak mudah patah |
-| 4 | Gigi tiruan turun dan terpasang (bunyi klik), cengkeram menyala; label cengkeram | Cengkeram memeluk gigi asli, jadi lebih **stabil** |
+| 4 | Gigi tiruan turun dan terpasang (bunyi klik), cengkeram menyala; label cengkeram di kedua sisi | Cengkeram di **kedua sisi** rahang memeluk gigi asli, jadi lebih stabil |
 | 5 | Dua gigi asli penyangga disorot halus | Gigi asli **tidak perlu** diasah banyak |
 | 6 | Gigi tiruan diangkat keluar lalu dipasang lagi | Tetap bisa **dilepas** untuk dibersihkan |
 | 7 | Hasil terpasang, kamera terus mengitari | Cocok atau tidaknya, **dokter** yang menentukan setelah pemeriksaan |
 | Penutup | Penutup seragam Ruma 4 dtk | |
+
+## Koreksi Pak Dir (3 Des 2026)
+*"Itu setauku kerangka logam, dia itu full ada pegangannya juga di gigi regio sebelahnya"* → model diganti lengkung rahang penuh: batang lingual menyeberang di belakang gigi depan ke sisi seberang, cengkeram di 4 gigi (P1 & M2 kanan di sisi ompong, P2 & M1 kiri di sisi seberang).
 
 ## Catatan
 - **"Paling bagus" tidak dipakai di video.** Klaim superlatif dilarang untuk fasilitas kesehatan; keunggulan ditulis sebagai perbandingan dengan gigi tiruan plastik (akrilik) biasa.
