@@ -1,4 +1,4 @@
-"""Iklan Cabut Gigi Ruma "Pertama kali mau cabut gigi?" (Rancangan V2, ACC Dwi 3 Des 2026). Diadaptasi dari build-v5.py iklan gigi palsu.
+"""Iklan Cabut Gigi Ruma "Pertama kali mau cabut gigi?" (Rancangan V3, ACC Dwi 3 Des 2026). Diadaptasi dari build-v5.py iklan gigi palsu.
 Pakai: python3 build.py <folder klip> <out.mp4>"""
 import subprocess, numpy as np, cv2, sys, json
 D, OUT = sys.argv[1], sys.argv[2]
@@ -32,8 +32,8 @@ def reader(clip,t0,n):
             if k<n: yield last; k+=1
     p.kill()
 # (klip, t0, durasi, zoom awal, zoom akhir, pusat zoom)
-SEG=[('c3010',0.00,2.40,1.00,1.05,(540,800)),   # hook: pasien di lobi Ruma
-     ('c0151',1.00,2.80,1.00,1.06,(540,500)),   # gigi tampil di layar kamera mulut
+SEG=[('c0147',0.00,3.00,1.00,1.06,(540,700)),   # V3: hook tindakan, dokter dengan kaca pembesar
+     ('c0143b',6.50,2.20,1.00,1.05,(540,800)),  # dokter & asisten di mulut pasien
      ('c0154',0.00,2.00,1.00,1.04,None),        # datang: jalan menuju klinik (spanduk harga belum tampil)
      ('c3010',2.20,1.90,1.04,1.08,(540,800)),
      ('c0158',0.50,1.50,1.00,1.05,None),        # ruang tunggu
@@ -44,7 +44,7 @@ SEG=[('c3010',0.00,2.40,1.00,1.05,(540,800)),   # hook: pasien di lobi Ruma
      ('c0152',1.00,2.10,1.00,1.05,(540,600)),   # kamera mulut
      ('c0151',5.00,2.20,1.00,1.05,(540,500)),
      ('c0153',0.50,3.50,1.00,1.05,(540,800)),   # dijelaskan
-     ('c0150',0.50,3.40,1.00,1.05,(540,800)),
+     ('c0152',5.00,3.40,1.00,1.05,(540,700)),   # V3: ganti 0150 (anestesi)
      ('c0148',0.00,1.20,1.00,1.04,(540,700)),   # mau dicek juga?
      ('c0141',1.00,1.40,1.00,1.05,(540,900)),   # belum siap?
      ('c0149',2.00,1.40,1.00,1.04,(540,700)),

@@ -1,4 +1,4 @@
-"""Audio Iklan Cabut Gigi Ruma (Rancangan V2, ACC Dwi 3 Des 2026). Diadaptasi dari mix-v5.py iklan gigi palsu:
+"""Audio Iklan Cabut Gigi Ruma (Rancangan V3, ACC Dwi 3 Des 2026). Diadaptasi dari mix-v5.py iklan gigi palsu:
 narasi Ricky (narasi.mp3, satu kali generate) mulai 0,3; suara ruangan tiap adegan (low-pass, pelan; klip berucapan lebih pelan),
 tanpa musik, 'kertas dibalik' di perpindahan bagian, pop teks, shimmer penutup.
 Pakai: python3 mix.py <folder klip> <folder sfx> <folder kerja> <out.wav>"""
@@ -8,9 +8,9 @@ VOICE = ('pan=mono|c0=0.5*c0+0.5*c1,highpass=f=100,afftdn=nf=-28:nr=12,'
          'equalizer=f=250:t=q:w=1:g=-4,equalizer=f=3200:t=q:w=1.4:g=4,'
          'acompressor=threshold=-24dB:ratio=3:attack=5:release=90:makeup=2,pan=stereo|c0=c0|c1=c0')
 T = 41.0
-SEG = [(0.0,'c3010',0.00,2.40),(2.4,'c0151',1.00,2.80),(5.2,'c0154',0.00,2.00),(7.2,'c3010',2.20,1.90),(9.1,'c0158',0.50,1.50),
+SEG = [(0.0,'c0147',0.00,3.00),(3.0,'c0143b',6.50,2.20),(5.2,'c0154',0.00,2.00),(7.2,'c3010',2.20,1.90),(9.1,'c0158',0.50,1.50),
        (10.6,'c0160',0.50,1.60),(12.2,'c0142',0.50,1.40),(13.6,'c0143b',2.00,1.50),(15.1,'c0146',0.30,1.50),(16.6,'c0152',1.00,2.10),
-       (18.7,'c0151',5.00,2.20),(20.9,'c0153',0.50,3.50),(24.4,'c0150',0.50,3.40),(27.8,'c0148',0.00,1.20),(29.0,'c0141',1.00,1.40),
+       (18.7,'c0151',5.00,2.20),(20.9,'c0153',0.50,3.50),(24.4,'c0152',5.00,3.40),(27.8,'c0148',0.00,1.20),(29.0,'c0141',1.00,1.40),
        (30.4,'c0149',2.00,1.40),(31.8,'c0149',5.00,5.20)]
 VOL = {'c0151': 0.05, 'c0153': 0.05, 'c0150': 0.05, 'c0148': 0.05, 'c0149': 0.05, 'c0146': 0.05}  # klip berucapan: ucapan dokter tidak dipakai
 BOOK = [5.2, 9.1, 12.2, 16.6, 20.9, 27.8, 31.8]
