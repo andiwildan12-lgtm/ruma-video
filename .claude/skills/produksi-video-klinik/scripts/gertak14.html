@@ -316,6 +316,7 @@ window.render=function(T){
   R.render(scene,cam);
   // ---- overlays ----
   const room=$('room');room.style.display=PIL?'block':'none';
+  {const k=T<K.malam?T/K.malam:0;room.style.transformOrigin='34% 48%';room.style.transform=T<K.malam?`scale(${1+0.09*k*(2-k)})`:'none';}
   if(PIL){const nt=NIGHT;$('rbg').setAttribute('fill',nt?'#0B3B38':'#F4EFE6');$('bedf').setAttribute('fill',nt?'#123F3B':'#E3D9C9');$('bedl').setAttribute('fill',nt?'#1A4A45':'#D6CAB6');
     $('nightT').setAttribute('opacity',nt?0.38:0);
     const two=T>=K.tahu&&T<K.periksa;$('pB').parentNode.style.display=two?'block':'none';$('pBp2').style.display='none';
