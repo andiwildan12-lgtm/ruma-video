@@ -137,6 +137,7 @@ export const JembatanFiber: React.FC = () => {
         </AbsoluteFill>
       </Sequence>
       <Audio src={staticFile("room.wav")} volume={1} />
+      <Audio src={staticFile("narasi.wav")} volume={1} />
       <Sequence from={Math.round(1.1 * fps)}><Audio src={staticFile("sfx_pop.mp3")} volume={0.45} /></Sequence>
       <Sequence from={Math.round(16.2 * fps)}><Audio src={staticFile("sfx_click.mp3")} volume={0.5} /></Sequence>
       <Sequence from={Math.round(36.1 * fps)}><Audio src={staticFile("sfx_shimmer.mp3")} volume={0.35} /></Sequence>
