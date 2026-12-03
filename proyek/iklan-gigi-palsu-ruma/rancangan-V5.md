@@ -20,6 +20,10 @@ Revisi dari V4 (permintaan Dwi, 3 Des 2026). Hanya empat hal ini yang diubah. Na
    - Supaya "Ruma Dental" tidak terdengar dua kali berturut-turut, narasi berikutnya dipotong jadi "Begini alurnya." saja. Teks layar "Begini alurnya · di Ruma Dental" tetap.
    - Suara asli dokter tetap tidak dipakai, hanya gambarnya.
 
+## Naskah narasi
+- Narasi V4 dipakai utuh, tetapi "Begini alurnya di Ruma Dental." dipotong menjadi "Begini alurnya."
+- **Baru** (Ricky): "Di Ruma Dental, dokter gigi menjelaskannya pakai model gigi. Jadi kamu bisa lihat sendiri bagian mana yang hilang, dan apa saja pilihan penggantinya."
+
 ## Storyboard (±82 dtk; yang berubah ditebalkan)
 | Dtk | Suara | Footage | Teks layar |
 |---|---|---|---|

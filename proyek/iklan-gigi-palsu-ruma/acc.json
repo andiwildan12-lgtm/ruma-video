@@ -1,10 +1,10 @@
 {
   "status": "ACC_PRODUKSI",
-  "version": "V4",
-  "draft_file": "rancangan-V4.md",
-  "draft_sha256": "da5f123182f94113f8579295a7f71d802f6e47d2f6cc7d992485df513786ca77",
+  "version": "V5",
+  "draft_file": "rancangan-V5.md",
+  "draft_sha256": "8ceac853efc6f4923afd9500326e6ae5b1d240654c6c9bd831e15ecea0ca0ac8",
   "acc_by": "Dwi",
-  "user_message": "acc rancangan v4",
-  "scope": "Rancangan V4: ajakan sebelum kartu jenis + pita lebih awal, ruang tunggu ditambah",
-  "recorded_at": "2026-12-03T04:12:21+00:00"
+  "user_message": "acc rancangan v5",
+  "scope": "Rancangan V5: penjelasan model gigi, ruang nyaman (footage folder gigi palsu) dipindah sebelum kartu jenis, admin 1/4 diganti 9656",
+  "recorded_at": "2026-12-03T06:18:38+00:00"
 }
