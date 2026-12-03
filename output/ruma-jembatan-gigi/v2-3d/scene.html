@@ -1,0 +1,189 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Jembatan Gigi 3D</title>
+<style>
+@font-face{font-family:M;src:url(montserrat-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:M;src:url(montserrat-latin-700-normal.woff2);font-weight:700}
+:root{--deep:#354B49;--turq:#28CDBD;--mint:#E8F8F6}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--mint);font-family:M,sans-serif;color:var(--deep)}
+canvas{position:absolute;left:0;top:0}
+#ov{position:absolute;inset:0;pointer-events:none}
+#logo{position:absolute;left:72px;top:262px;height:72px}
+.cap{position:absolute;left:90px;right:90px;top:380px;text-align:center;font:700 64px/1.32 M;opacity:0}
+.cap b{background:var(--turq);padding:0 .18em;border-radius:10px;font-weight:700}
+.chip{position:absolute;transform:translate(-50%,0);font:700 38px/1 M;background:#fff;color:var(--deep);padding:16px 24px 18px;border-radius:16px;white-space:nowrap;opacity:0;box-shadow:0 6px 18px rgba(53,75,73,.12)}
+.chip:before{content:'';position:absolute;left:50%;top:-26px;width:3px;height:26px;background:var(--deep);transform:translateX(-50%)}
+#end{position:absolute;inset:0;border:0;width:1080px;height:1920px;opacity:0}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+</head><body>
+<div id="ov">
+ <img id="logo" src="logo.png" alt="Ruma Dental">
+ <div class="cap" id="c1">Ada <b>satu gigi</b><br>yang hilang?</div>
+ <div class="cap" id="c2">Lama-lama gigi sebelah<br>bisa <b>miring</b>, gigi atasnya<br>bisa <b>turun</b></div>
+ <div class="cap" id="c3">Salah satu cara<br>menggantinya:<br><b>jembatan</b> gigi</div>
+ <div class="cap" id="c4">Gigi kiri-kanannya<br><b>dibentuk</b> sedikit<br>sebagai penyangga</div>
+ <div class="cap" id="c5">Lalu jembatan<br><b>dipasang</b></div>
+ <div class="cap" id="c6">Direkatkan <b>tetap</b>,<br>tidak dilepas-pasang</div>
+ <div class="cap" id="c7">Cocok atau tidaknya,<br><b>dokter</b> yang menentukan<br>setelah pemeriksaan</div>
+ <div class="chip" id="k1">gigi penyangga</div><div class="chip" id="k2">gigi penyangga</div>
+ <div class="chip" id="k3">mahkota</div><div class="chip" id="k4" data-dy="78">gigi pengganti</div><div class="chip" id="k5">mahkota</div>
+ <iframe id="end" src="penutup.html?t=0"></iframe>
+</div>
+<script type="module">
+import * as THREE from 'three';
+const W=1080,H=1920;
+const cl=(a,b,x)=>Math.max(0,Math.min(1,(x-a)/(b-a)));
+const ez=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;          // easeInOutCubic
+const eo=x=>1-Math.pow(1-x,3);                               // easeOutCubic
+const lerp=(a,b,k)=>a+(b-a)*k;
+
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);renderer.setSize(W,H);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+document.body.prepend(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color('#E8F8F6');
+const camera=new THREE.PerspectiveCamera(28,W/H,0.1,200);
+scene.add(new THREE.HemisphereLight('#ffffff','#bfe3dd',1.25));
+const sun=new THREE.DirectionalLight('#fffaf2',2.4);sun.position.set(-5,9,8);sun.castShadow=true;
+sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-6,right:6,top:6,bottom:-6,near:1,far:40});sun.shadow.bias=-0.0006;sun.shadow.radius=4;scene.add(sun);
+const rim=new THREE.DirectionalLight('#e9fffb',0.9);rim.position.set(6,3,-6);scene.add(rim);
+const fill=new THREE.DirectionalLight('#ffffff',0.5);fill.position.set(4,1,9);scene.add(fill);
+
+// ---------- gigi (bentuk dari gusi.html: sculpt) ----------
+function sculpt(d,h,w,cusps,neck=0.2){
+  const g=new THREE.SphereGeometry(1,96,64);const p=g.attributes.position;const v=new THREE.Vector3();
+  for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);let {x,y,z}=v;
+    const a=Math.atan2(z,x),n=3.0;const se=1/Math.pow(Math.pow(Math.abs(Math.cos(a)),n)+Math.pow(Math.abs(Math.sin(a)),n),1/n);
+    const hr=Math.pow(Math.max(0,1-Math.pow(Math.abs(y),3.2)),1/3.2);
+    let prof=1;if(y<0.25)prof=1-neck*Math.pow((0.25-y)/1.25,1.3);if(y>0.25)prof=1-0.08*Math.pow((y-0.25)/0.75,2);
+    const len=Math.hypot(x,z)||1;let X=x/len*se*hr*prof,Z=z/len*se*hr*prof;
+    let Y=(y+1)/2*h;
+    if(y>0.2){const k=Math.min(1,(y-0.2)/0.6);let bump=0;cusps.forEach(([cx,cz,ch,cr])=>{bump+=ch*Math.exp(-((X-cx)**2+(Z-cz)**2)/cr);});
+      const fis=0.06*Math.exp(-(X*X)/0.012)*(1-Math.exp(-(Z*Z)/0.5))+0.05*Math.exp(-(Z*Z)/0.012)*Math.exp(-(X*X)/0.3);
+      Y+=k*k*(bump-fis*1.2)*h;}
+    p.setXYZ(i,X*d/2,Y,Z*w/2);}
+  g.computeVertexNormals();return g;}
+const MOL=[[-0.42,-0.42,0.22,0.16],[0.42,-0.42,0.2,0.16],[-0.42,0.42,0.2,0.16],[0.42,0.42,0.18,0.15],[0.0,0.72,0.1,0.06]];
+const PRE=[[-0.05,-0.4,0.26,0.2],[0.05,0.42,0.16,0.18]];
+const SPEC={P:{d:0.78,h:1.42,w:0.9,c:PRE,hf:0.85},M:{d:1.08,h:1.3,w:1.02,c:MOL,hf:0.82}};
+function toothGeo(t,s=1){const S=SPEC[t];return sculpt(S.d*s,S.h*S.hf*s,S.w*s,S.c,0.24);}
+function stumpGeo(t){const S=SPEC[t];return sculpt(S.d*0.7,S.h*S.hf*0.8,S.w*0.7,[[0,0,0.05,0.6]],0.12);}
+const toothMat=()=>new THREE.MeshPhysicalMaterial({color:'#F8F4EA',roughness:0.28,clearcoat:0.7,clearcoatRoughness:0.2,sheen:0.3,sheenColor:new THREE.Color('#FFFFFF'),transparent:true});
+const gumMat=new THREE.MeshPhysicalMaterial({color:'#EDB3AB',roughness:0.42,clearcoat:0.45,clearcoatRoughness:0.3,sheen:0.5,sheenColor:new THREE.Color('#FFE3DF'),transparent:true});
+const gumMatU=gumMat.clone();
+
+// susunan rapat: P1 P2 [M1] M2 M3, celah M1 di x=0
+const ROW=['P','P','M','M','M'];const GAP=0.985;
+const xs=[];{let x=0;const ws=ROW.map(t=>SPEC[t].d*GAP);const c=ws[0]+ws[1]+ws[2]/2;let acc=0;ws.forEach((w,i)=>{xs.push(acc+w/2-c);acc+=w;});}
+const BASE=0.0, GUMTOP=0.34;
+
+// gusi: punggung memanjang dengan papila di antara gigi
+function gumRidge(teethX,gapX,len0,len1){
+  const NS=360,NV=48;const pos=[],idx=[];
+  for(let i=0;i<=NS;i++){const x=len0+(len1-len0)*i/NS;
+    let pap=0;for(let j=0;j<teethX.length-1;j++){const m=(teethX[j]+teethX[j+1])/2;pap=Math.max(pap,Math.exp(-((x-m)**2)/0.012));}
+    let dip=gapX===null?0:Math.exp(-((x-gapX)**2)/0.16);
+    const endK=Math.min(1,Math.min(x-len0,len1-x)/0.55);const endS=Math.sqrt(Math.max(0,1-(1-endK)**2));
+    const top=GUMTOP+0.13*pap*(1-dip)-0.12*dip;
+    for(let j=0;j<=NV;j++){const v=-1.5+3.0*j/NV;const av=Math.abs(v);
+      let y=av<=1?(top+0.5)*Math.pow(Math.max(0,1-Math.pow(av,6)),0.3)-0.5:-0.5-(av-1)*1.5;
+      y=-0.5+(y+0.5)*endS;
+      const z=v*0.7*(0.25+0.75*endS);pos.push(x,y,z);}}
+  for(let i=0;i<NS;i++)for(let j=0;j<NV;j++){const a=i*(NV+1)+j,b=a+1,c=a+NV+1,d=c+1;idx.push(a,c,b,b,c,d);}
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setIndex(idx);g.computeVertexNormals();return g;}
+
+const lower=new THREE.Group(),upper=new THREE.Group();scene.add(lower,upper);
+const L0=xs[0]-0.9,L1=xs[4]+0.9;
+// papila hanya di antara gigi yang bersebelahan (tidak di celah)
+const lgum=new THREE.Mesh(gumRidge([xs[0],xs[1]],0,L0,L1),gumMat);
+{const a=gumRidge([xs[3],xs[4]],0,L0,L1),b=lgum.geometry;const pa=a.attributes.position,pb=b.attributes.position;
+ for(let i=0;i<pb.count;i++)pb.setY(i,Math.max(pb.getY(i),pa.getY(i)));b.computeVertexNormals();}
+lgum.receiveShadow=true;lower.add(lgum);
+const ugum=new THREE.Mesh(gumRidge(xs,null,L0,L1),gumMatU);ugum.receiveShadow=true;
+
+const lt=[],ut=[];
+ROW.forEach((t,i)=>{
+  if(i!==2){const piv=new THREE.Group();piv.position.set(xs[i],BASE,0);lower.add(piv);
+    const m=new THREE.Mesh(toothGeo(t),toothMat());m.castShadow=m.receiveShadow=true;piv.add(m);lt[i]={piv,m,t};}
+  const pu=new THREE.Group();pu.position.set(xs[i],BASE,0);upper.add(pu);
+  const mu=new THREE.Mesh(toothGeo(t),toothMat());mu.castShadow=mu.receiveShadow=true;pu.add(mu);ut[i]={piv:pu,m:mu,t};});
+upper.add(ugum);
+// rahang atas = cermin rahang bawah, oklusi di y≈ puncak gigi
+const OCC=SPEC.M.h*SPEC.M.hf*1.06;
+upper.scale.y=-1;const UP0=OCC*2+0.04;upper.position.y=UP0;
+
+// gigi penyangga: morph ke bentuk dipreparasi
+[1,3].forEach(i=>{const g=lt[i].m.geometry;const s=stumpGeo(lt[i].t);g.morphAttributes.position=[s.attributes.position];g.morphAttributes.normal=[s.attributes.normal];lt[i].m.updateMorphTargets();lt[i].m.morphTargetInfluences[0]=0;});
+// cangkang lapisan luar yang terangkat
+const shellMat=new THREE.MeshPhysicalMaterial({color:'#28CDBD',roughness:0.4,transparent:true,opacity:0,depthWrite:false});
+const shells=[1,3].map(i=>{const m=new THREE.Mesh(toothGeo(lt[i].t,1.01),shellMat);m.position.set(xs[i],BASE,0);lower.add(m);return m;});
+// cincin penanda celah
+const ring=new THREE.Mesh(new THREE.TorusGeometry(0.5,0.045,16,96),new THREE.MeshBasicMaterial({color:'#28CDBD',transparent:true,opacity:0}));
+ring.rotation.x=-Math.PI/2;ring.position.set(0,GUMTOP-0.06,0);ring.scale.z=1;lower.add(ring);
+
+// jembatan: mahkota P2 + pontik M1 + mahkota M2, satu benda
+const bridge=new THREE.Group();lower.add(bridge);const bMat=toothMat();bMat.transparent=false;
+const bParts=[];
+[[1,'P',1.0],[2,'M',1.0],[3,'M',1.0]].forEach(([i,t,s])=>{const m=new THREE.Mesh(toothGeo(t,s),bMat);m.position.set(xs[i],i===2?0.1:BASE,0);
+  if(i===2)m.scale.set(0.985,0.93,0.96);m.castShadow=m.receiveShadow=true;bridge.add(m);bParts.push(m);});
+[[xs[1],xs[2]],[xs[2],xs[3]]].forEach(([a,b])=>{const c=new THREE.Mesh(new THREE.SphereGeometry(0.2,32,24),bMat);c.scale.set(1.3,1,1.1);c.position.set((a+b)/2,0.78,0);bridge.add(c);});
+const outMat=new THREE.MeshBasicMaterial({color:'#28CDBD',side:THREE.BackSide,transparent:true,opacity:0,depthWrite:false});
+bParts.forEach(m=>{const o=new THREE.Mesh(m.geometry,outMat);o.position.copy(m.position);o.scale.copy(m.scale).multiplyScalar(1.05);o.position.y-=0.02;bridge.add(o);});
+
+// ---------- kamera: daftar shot [mulai, f(t)->[pos,target]] ----------
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);
+const shots=[
+ [0,   t=>[V(lerp(4.4,3.4,ez(cl(0,4.2,t))),lerp(2.9,2.4,ez(cl(0,4.2,t))),lerp(12.5,10.6,ez(cl(0,4.2,t)))),V(0.15,1.05,0)]],
+ [4.2, t=>[V(lerp(-3.6,-2.8,cl(4.2,9,t)),2.0,lerp(10.6,10.0,cl(4.2,9,t))),V(0.0,1.25,0)]],
+ [9.0, t=>[V(lerp(0.6,0.2,cl(9,12.2,t)),2.5,lerp(12.6,12.2,cl(9,12.2,t))),V(0.15,1.2,0)]],
+ [12.2,t=>[V(lerp(2.6,1.2,cl(12.2,17,t)),lerp(6.4,6.0,cl(12.2,17,t)),lerp(8.6,8.4,cl(12.2,17,t))),V(0.15,0.55,0)]],
+ [17.0,t=>[V(lerp(1.0,-1.6,cl(17,22,t)),lerp(4.6,4.2,cl(17,22,t)),lerp(10.6,10.2,cl(17,22,t))),V(0.15,0.95,0)]],
+ [22.0,t=>[V(lerp(1.8,1.0,cl(22,26.4,t)),2.3,lerp(10.4,10.0,cl(22,26.4,t))),V(0.15,1.05,0)]],
+ [26.4,t=>{const a=lerp(0.55,-0.45,ez(cl(26.4,30.4,t)));return [V(12.2*Math.sin(a),2.8,12.2*Math.cos(a)),V(0.15,1.15,0)];}],
+];
+const BL=0.75,ZOOM=1.5;
+function camAt(t){let i=0;while(i+1<shots.length&&t>=shots[i+1][0])i++;
+  let [p,q]=shots[i][1](t);
+  if(i>0&&t<shots[i][0]+BL){const k=ez(cl(shots[i][0],shots[i][0]+BL,t));const [p0,q0]=shots[i-1][1](t);p=p0.lerp(p,k);q=q0.lerp(q,k);}
+  p=q.clone().add(p.clone().sub(q).multiplyScalar(ZOOM));return [p,q];}
+camera.setViewOffset(W,H,0,-260,W,H); // isi 3D sedikit turun, beri ruang teks
+
+// ---------- overlay ----------
+const caps=[['c1',0.25,4.0],['c2',4.35,8.85],['c3',9.15,12.05],['c4',12.35,16.85],['c5',17.15,21.85],['c6',22.15,26.25],['c7',26.55,30.0]];
+const $=id=>document.getElementById(id);
+function capAt(t){caps.forEach(([id,a,b])=>{const k=Math.min(cl(a,a+0.35,t),1-cl(b-0.25,b,t));const e=$(id);e.style.opacity=k;e.style.transform=`translateY(${(1-eo(cl(a,a+0.35,t)))*18}px)`;});}
+const tmp=new THREE.Vector3();
+function chip(id,p,a,b,t){const e=$(id);const k=Math.min(cl(a,a+0.3,t),1-cl(b-0.25,b,t));e.style.opacity=k;
+  if(k<=0)return;tmp.copy(p);lower.localToWorld(tmp);tmp.project(camera);
+  e.style.left=((tmp.x+1)/2*W)+'px';e.style.top=((1-tmp.y)/2*H+28+(e.dataset.dy|0)+(1-eo(cl(a,a+0.3,t)))*14)+'px';}
+
+window.render=function(t){
+  // 1) cincin celah
+  ring.material.opacity=0.9*cl(0.5,0.9,t)*(1-cl(3.9,4.3,t));ring.scale.setScalar(1+0.06*Math.sin(t*4));
+  // 2) gigi sebelah miring, gigi atas turun, lalu kembali
+  const tilt=ez(cl(4.6,8.0,t))*(1-ez(cl(9.3,10.9,t)));
+  lt[1].piv.rotation.z=-0.21*tilt;lt[3].piv.rotation.z=0.21*tilt;ut[2].piv.position.y=BASE+0.42*tilt;
+  // 3) rahang atas membuka / menutup
+  const op=ez(cl(12.3,13.6,t))*(1-ez(cl(22.3,23.7,t)));
+  upper.position.y=UP0+4.2*op;const ua=1-op;upper.visible=ua>0.01;upper.traverse(o=>{if(o.material&&o.material.transparent){o.material.opacity=ua;o.material.depthWrite=ua>0.99;}});
+  // 4) penyangga dibentuk + lapisan luar terangkat
+  const m=ez(cl(13.6,15.6,t));[1,3].forEach(i=>lt[i].m.morphTargetInfluences[0]=m);
+  const sh=cl(13.6,16.2,t);shellMat.opacity=t<13.6?0:0.55*(1-ez(cl(14.6,16.2,t)));shells.forEach(s=>{s.position.y=BASE+1.1*eo(sh);s.visible=t>=13.6&&t<16.3;});
+  // 5) jembatan turun & duduk
+  const bk=eo(cl(17.5,19.9,t));bridge.visible=t>=17.3;bridge.position.y=3.4*(1-bk);
+  outMat.opacity=cl(17.3,17.7,t)*(1-cl(20.2,21.6,t));
+  // kamera
+  const [p,q]=camAt(t);camera.position.copy(p);camera.lookAt(q);camera.updateMatrixWorld();
+  capAt(t);
+  const top=V(0,-0.62,0.75);
+  chip('k1',V(xs[1],-0.55,0.72),14.8,17.0,t);chip('k2',V(xs[3],-0.55,0.72),15.0,17.0,t);
+  chip('k3',V(xs[1],-0.55,0.72),23.6,26.3,t);chip('k4',V(xs[2],-0.55,0.72),24.0,26.3,t);chip('k5',V(xs[3],-0.55,0.72),24.4,26.3,t);
+  // penutup seragam
+  const ek=cl(30.0,30.35,t);$('end').style.opacity=ek;
+  if(ek>0){$('end').contentWindow.go(t-30.0);}
+  renderer.render(scene,camera);
+};
+await document.fonts.ready;
+await new Promise(r=>{const f=$('end');if(f.contentWindow&&f.contentWindow.go)r();else f.onload=r;});
+window.render(0);window.ready=true;
+</script></body></html>
