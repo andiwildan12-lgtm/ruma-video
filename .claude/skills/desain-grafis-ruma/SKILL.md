@@ -22,6 +22,8 @@ Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir"
 | `pengumuman-feed.html` | Pengumuman (contoh: perubahan jam layanan) | **Turquoise** | 1080×1440 |
 | `pengumuman-story.html` | Pengumuman versi story | **Turquoise** | 1080×1920 |
 
+**Platform:** template rubrik untuk **Instagram** (feed + story). **TikTok Ruma full video** (keputusan Pak Dir 3 Des 2026), jadi tidak ada template foto TikTok; sampul TikTok memakai thumbnail Reels (`ruma-dental-video` bagian 10, catatan TikTok).
+
 **Cara pakai:** salin **satu file** template ke `output/desain/<slug>/` (file asli di skill tidak diubah), ganti teks (dan foto) sesuai komentar di kepala file, lalu jalankan `node .claude/skills/desain-grafis-ruma/templates/rubrik/render.js output/desain/<slug>/<file>.html --out output/desain/<slug>/out`. `rubrik.css`, `aset/`, `fonts/` otomatis diambil dari folder template, jadi jalurnya tidak perlu diubah. Skrip melaporkan gambar yang tidak ditemukan. Foto pasien ditaruh di `foto/` (diabaikan git, sumbernya dicatat di `FOTO.md`). Tunjukkan dulu di kanvas/PNG, **ACC dulu, baru render final**.
 
 **Aturan warna (keputusan Pak Dir 2 Des 2026: "pakai warna yang lebih muda; Deep Teal sebagai latar terlalu tua"):**
