@@ -1,0 +1,45 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<!-- Carousel edukasi TRIAL gaya v2 "Ruma buatan tangan": "Scaling itu diapain aja, sih?" 7 slide 3:4.
+     Isi klinis = usulan, WAJIB divalidasi Pak Dir sebelum tayang.
+     Acuan: ADA (Oral Health Topics: Dental Cleaning / Scaling and Root Planing), skill dalamgigi (scaling tiap 6 bulan, divalidasi Pak Dir),
+     carousel UPG "habis scaling gigi terasa bercelah" (ucapan drg. Arham). Foto pasien tidak masuk repo. -->
+<style>
+@font-face{font-family:M;font-weight:400;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-400-normal.woff2)}
+@font-face{font-family:M;font-weight:500;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:M;font-weight:600;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-700-normal.woff2)}
+:root{--deep:#354B49;--turq:#28CDBD;--mint:#E8F8F6;--muted:#54665D;--kertas:#FFFDF8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#999;font-family:M,sans-serif;color:var(--deep)}
+.k{position:relative;width:1080px;height:1440px;overflow:hidden;background:var(--mint);margin-bottom:20px}
+.logo{position:absolute;top:70px;left:80px;height:72px;z-index:9}
+.no{position:absolute;right:80px;bottom:56px;font:500 26px M;color:var(--muted);z-index:9}
+.geser{position:absolute;right:80px;bottom:56px;font:600 28px M;z-index:9}
+.t{position:absolute;left:80px;font:700 92px/1.03 M;letter-spacing:-2.5px;z-index:5}
+.foto{position:absolute;background:#fff;padding:16px 16px 64px;box-shadow:0 18px 40px rgba(53,75,73,.18);z-index:2}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.foto i{position:absolute;left:0;right:0;bottom:20px;text-align:center;font:500 22px M;color:var(--muted);font-style:normal}
+.kartu{position:absolute;background:var(--kertas);border-radius:22px;padding:48px 56px;box-shadow:0 24px 50px rgba(53,75,73,.20);z-index:3}
+.kartu .lbl{font:600 26px M;color:var(--muted)}
+.kartu h2{font:700 58px/1.06 M;letter-spacing:-1px;margin-top:10px}
+.kartu p{font:400 36px/1.42 M;margin-top:22px}
+.kartu p b{font-weight:600}
+.coret{display:inline;background:linear-gradient(transparent 62%,rgba(40,205,189,.45) 62%,rgba(40,205,189,.45) 92%,transparent 92%)}
+.daun{position:absolute;z-index:1;fill:none;stroke:var(--deep);stroke-width:3;stroke-linecap:round;opacity:.35}
+</style></head><body>
+
+<template id="daun"><path d="M60 690 C110 520 150 360 250 40"/><path d="M100 560 C40 520 20 470 30 420 C80 440 110 490 100 560Z"/><path d="M128 450 C190 430 230 390 240 340 C190 345 145 390 128 450Z"/><path d="M160 330 C110 300 90 250 100 205 C145 225 170 275 160 330Z"/><path d="M195 220 C245 200 275 160 280 120 C235 125 205 165 195 220Z"/></template>
+
+
+
+<!-- Before-after bleaching gaya v2 (organik saja, izin tertulis pasien wajib; foto tanpa filter, tidak masuk repo).
+     Banyak gigi dirawat -> tanpa lingkaran penanda. Panduan warna di foto dibiarkan sebagai bukti, nomor warna tidak ditulis ulang. -->
+<section class="k" id="bb"><img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="Ruma Dental">
+  <div style="position:absolute;left:80px;top:200px;font:600 28px M;color:#54665D;z-index:5">Bleaching</div>
+  <div class="t" style="top:244px;font-size:84px">Warna gigi,<br><span class="coret">lebih cerah.</span></div>
+  <div class="foto" style="left:80px;top:500px;width:660px;height:384px;transform:rotate(-3deg)"><img src="foto/bleach-sebelum.jpg"><i>Sebelum</i></div>
+  <div class="foto" style="left:340px;top:900px;width:660px;height:400px;transform:rotate(2.5deg);z-index:3"><img src="foto/bleach-sesudah.jpg"><i>Sesudah</i></div>
+  <svg class="daun" style="left:830px;top:300px;transform:scaleX(-1)" width="320" height="700" viewBox="0 0 320 700"><path d="M60 690 C110 520 150 360 250 40"/><path d="M100 560 C40 520 20 470 30 420 C80 440 110 490 100 560Z"/><path d="M128 450 C190 430 230 390 240 340 C190 345 145 390 128 450Z"/><path d="M160 330 C110 300 90 250 100 205 C145 225 170 275 160 330Z"/><path d="M195 220 C245 200 275 160 280 120 C235 125 205 165 195 220Z"/></svg>
+  <div style="position:absolute;left:80px;bottom:56px;font:500 26px M;color:#54665D;z-index:9">Hasil tiap orang bisa berbeda-beda.</div>
+</section>
+</body></html>

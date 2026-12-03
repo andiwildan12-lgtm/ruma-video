@@ -19,6 +19,6 @@
 | 9 | 27,1–37,8 | a0084 14,30–25,00 | Dokter: "Saran, lebih bagus kita cabut, karena posisinya memang berisiko tertinggal lagi makanan … namanya impaksi, miring" | penanda: Tumbuh miring (impaksi) |
 | 10 | 37,8–41,2 | a0084 45,58–48,94 | Dokter: "Biasanya kalau gigi bungsu, disarankan sama dokter spesialis bedah mulut" | penanda: Ditangani spesialis |
 | 11 | 41,2–43,7 | frame tenang a0084/0085 | (room tone) | Penutup isi: Jangan cuma ditahan. / **Periksa dulu.** |
-| 12 | 43,7–47,7 | penutup standar | — | pesan: "Nyut-nyut sampai kepala?\|Periksa dulu." + logo + IG + WA + alamat |
+| 12 | 43,7–47,7 | penutup standar | - | pesan: "Nyut-nyut sampai kepala?\|Periksa dulu." + logo + IG + WA + alamat |
 
 Durasi ±48 dtk. Catatan cek saat papan: ucapan a0083 diverifikasi ulang; frame a0084 tanpa alat rontgen; wajah pasien blur semua adegan.

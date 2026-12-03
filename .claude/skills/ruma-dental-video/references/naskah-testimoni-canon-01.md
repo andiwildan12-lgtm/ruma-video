@@ -13,8 +13,10 @@
 | 3 | 12–19 | t_canon 62,4–69,9 (+ b-roll konsultasi a0354, blur) | "Masalah utama aku, gigi aku ini bakal terus berubah kalau misalnya tidak diselesaikan" | kartu pertanyaan: Masalahnya apa? |
 | 4 | 19–23 | t_canon 75,0–77,5 (b-roll tindakan a0384/a0394, blur) | "Terus masalahnya diselesaikan" | subtitle |
 | 5 | 23–26 | t_canon 84,0–89,8 | (pertanyaan) … "Oh, pasti." | kartu pertanyaan: Mau rekomendasikan Ruma? |
-| 6 | 26–28,5 | frame tenang testimoni | (suasana ruangan) | Terima kasih, Kak Canon. / **Masalahnya diselesaikan, bukan ditunda.** |
-| 7 | 28,5–32,5 | penutup standar | — | pesan "Gigi depan bermasalah?\|Periksa dulu." |
+| 6 | 26–28,5 | frame tenang testimoni | (suasana ruangan) | Terima kasih, Kak Canon. / **"Terus masalahnya diselesaikan."** |
+| 7 | 28,5–32,5 | penutup standar | - | pesan "Gigi depan bermasalah?\|Periksa dulu." |
+
+**Catatan (audit antislop 001 no. 2, 2 Des 2026):** kartu adegan 6 semula "Masalahnya diselesaikan, bukan ditunda."; "bukan ditunda" tambahan agen yang terbaca sebagai ucapan pasien. Sekarang hanya ucapan asli Kak Canon. Aturan: label/kartu di testimoni **tidak boleh melebihi yang diucapkan pasien** (SKILL §10d); pesan klinik, bila perlu, ditaruh di penutup sebagai suara klinik, bukan di kartu pasien.
 
 Papan v1 (28 Nov): judul hook diringkas agar tidak menyentuh kepala; frame 'Oh, pasti' diganti 90,0 dtk (mata terbuka). **Papan & thumbnail testimoni TIDAK disimpan di Git** (wajah pasien tampil tanpa blur); hanya di folder kerja `ruma-dental-video/`.
 

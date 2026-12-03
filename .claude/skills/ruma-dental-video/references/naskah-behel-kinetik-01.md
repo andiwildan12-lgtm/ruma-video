@@ -1,4 +1,4 @@
-# Naskah Iklan Behel Ruma — MOFU, Gaya Caption Kinetik + Stiker v2 (draf, menunggu OK Pak Dir)
+# Naskah Iklan Behel Ruma: MOFU, Gaya Caption Kinetik + Stiker v2 (draf, menunggu OK Pak Dir)
 
 MOFU (edukasi + alur Ruma), **tanpa harga** (arahan Pak Dir 18 Nov 2026). ±40 dtk, 9:16. Narasi Ricky (2VMRgGhWXuHXWN2xNHM8, eleven_v4, satu tarikan). Footage asli Ruma. Caption per kata (kata kunci kotak Turquoise), stiker ikon (bukan emoji wajah) dengan pop, zoom mendadak di kata penting, whoosh antar-klip, suara ruangan pelan, tanpa musik. Montserrat + warna resmi. Zona aman Meta.
 
@@ -22,7 +22,7 @@ Alur: masalah → akibat → solusi → alur di Ruma (3 langkah) → ajakan kons
 - Tanpa janji hasil/durasi; tanpa close-up mulut; tanpa admin berseragam UPG.
 
 ## ⚠️ Validasi Pak Dir
-1. Kalimat medis: "behel menggeser gigi pelan-pelan ke posisi yang lebih rapi, jadi selanya lebih gampang dibersihkan" — tepat?
+1. Kalimat medis: "behel menggeser gigi pelan-pelan ke posisi yang lebih rapi, jadi selanya lebih gampang dibersihkan", tepat?
 2. "Foto gigi" = penyederhanaan foto intra & ekstra oral, OK?
 3. Resepsionis 9650 (seragam abu-abu, folder Penyambutan) untuk penutup, OK?
 

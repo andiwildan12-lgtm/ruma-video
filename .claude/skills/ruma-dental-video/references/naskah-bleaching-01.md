@@ -31,7 +31,7 @@ Dua-duanya sudah satu paket. Datang, duduk santai, camilannya ada, dokter yang k
 | 22,9–25,7 | Noda terangkat | Langkah 1 / **scaling: noda permukaan** |
 | 25,7–28,6 | Gel teal, gigi cerah, senyum melebar → wipe atap | Langkah 2 / **bleaching: warna dalam** |
 | 28,6–31,6 | Pasien datang, disapa resepsionis (4427) | Klinik Gigi Ruma Dental / **scaling + bleaching, satu paket** |
-| 31,6–33,0 | Camilan (4381) | — |
+| 31,6–33,0 | Camilan (4381) | - |
 | 33,0–34,4 | Dokter mengerjakan (4338) | Dokter yang / **kerjakan** |
 | 34,4–37,4 | Pasien tersenyum (4341) | Foto berikutnya, / **senyum lebih lepas** |
 | 37,4–41,3 | Papan logo (4420) | Bleaching / **diskon 10%** |

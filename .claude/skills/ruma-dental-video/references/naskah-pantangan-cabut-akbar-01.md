@@ -16,4 +16,4 @@
 | 7 | 35–39 | a0152 0,0–3,8 | "Ini kita gigit 3–5 menit, tapi kalau penuh darahnya, boleh kita ganti" | penanda: Yang dilakukan |
 | 8 | 39–44 | a0152 18,24–21,3 + 23,26–25,3 | "Kalau mau mempercepat lagi penyembuhannya, boleh dikompres dingin … dari dalam bisa" | penanda: Yang dilakukan |
 | 9 | 44–46,5 | frame tenang (meja) | (suasana ruangan) | Gumpalan darah itu / **tanda mulai sembuh.** |
-| 10 | 46,5–50,5 | penutup standar | — | pesan "Habis cabut gigi?\|Jangan sering kumur." |
+| 10 | 46,5–50,5 | penutup standar | - | pesan "Habis cabut gigi?\|Jangan sering kumur." |

@@ -7,11 +7,11 @@ description: Identitas dan pedoman brand untuk video Klinik Gigi Ruma Dental (Ma
 
 Sapaan mengikuti **Peran pengguna** di CLAUDE.md (Dir disapa "Dir"/"Pak Dir", staf disapa dengan namanya; "Pak Dir" di skill ini = pemilik).
 
-Versi: **1.3 (17 November 2026)**.
-Status:
-- **Iklan bleaching v2 di-ACC** → contoh acuan iklan MOFU/BOFU (bagian 10).
-- **Akun TOFU `@dalamgigi` aktif** (detail lengkap di skill `dalamgigi`): #01 "160 Permukaan Gigi" v3 terbit; #02 "Lubang Gua" dan #03 "Efek Domino" v1 jadi dan lulus QC (`references/naskah-lubang-gua-02.md`, `references/naskah-domino-03.md`).
-- Alur wajib (semua video Ruma, TOFU maupun iklan): naskah → validasi Pak Dir → **Gerbang Audit 4 Lapis** (3 sebelum render + QC otomatis setelah encode) → paket kirim. Lihat skill `produksi-video-klinik` bagian 2, 9, 9c, 11.
+Versi: **2.0 (2 Desember 2026)**.
+
+**Mulai dari `references/aturan-berlaku.md`**: satu sumber kebenaran Ruma (palet, huruf, logo, editing, penutup, privasi, ACC, 10 penyebab revisi tersering). **Kalau bagian di bawah bertentangan dengan file itu, file itu yang menang** (bagian di bawah sebagian adalah riwayat 16–28 Nov). Cek mutu sebelum draf pertama: `panduan-visual-terpadu/references/gerbang-mutu.md`. Riwayat keputusan: `references/catatan-pembelajaran.md`.
+
+Alur wajib (semua video Ruma): brief → rancangan berversi → **ACC pembuat konten** (§15) → render → **Gerbang Audit 4 Lapis** + QC otomatis (`produksi-video-klinik` bagian 2, 9, 9c, 11) → kirim → thumbnail.
 
 Label status:
 - **[DISEPAKATI]**: sudah dipilih atau di-ACC Pak Dir.
@@ -46,6 +46,11 @@ Persetujuan atas satu bagian hanya berlaku untuk bagian itu.
 3. **Tanpa musik.** Suara latar ruangan yang sangat pelan dan efek suara benda boleh.
 4. Logo tidak dibuat atau digambar oleh AI. Pakai file logo resmi saat editing/render.
 5. Wajah pasien hanya dengan **izin pasien**. Footage yang sudah dikirim Pak Dir **sudah atas izin pasien**. **Konten organik: wajah pasien di-blur** bila berpotensi terlihat. **Iklan: wajah pasien TIDAK di-blur** (keputusan Pak Dir 21 Nov 2026, iklan scaling). Wajah dokter/staf tidak di-blur.
+6. **Casting footage:** orang yang tampil sebagai pasien **tidak boleh** muncul juga sebagai admin/resepsionis dalam video yang sama. Pelajaran iklan scaling v3 (Pak Dir: "admin di meja sama yang di-scaling sama, kesannya konten ala-ala"): folder Scalling Agustus (`1ieZcNOg…`) memakai **satu orang sebagai resepsionis (4422/4427) sekaligus pasien (4324–4341)** → jangan dipakai bersamaan. Cek wajah semua orang lintas klip sebelum papan gambar.
+7. Jangan menambahkan logo ke benda yang aslinya polos, dan jangan memakai stok video klinik lain seolah-olah Ruma.
+8. Iklan Meta: jangan menyiratkan tahu kondisi kesehatan penonton ("Gigimu berlubang?") dan jangan memancing rasa malu/tidak percaya diri. Tanpa foto sebelum-sesudah, tanpa janji tingkat putih tertentu, tanpa close-up klinis mulut asli (kecuali Pak Dir memintanya, aturan 12).
+9. Angka dan fakta medis wajib masuk akal secara klinis; Pak Dir (dokter gigi) memvalidasi bila ragu.
+10. **Tujuan bawaan = konten organik** (Reels/TikTok akun Ruma). Perlakukan sebagai iklan Meta **hanya bila Pak Dir menyebut iklan** (keputusan 21 Nov 2026). Organik: tanpa harga/WA kecuali diminta, nada edukasi/cerita, close-up klinis boleh (wajah pasien tetap blur); aturan no. 8 hanya untuk iklan.
 11. **STANDAR SEMUA VIDEO RUMA (keputusan Pak Dir 21 Nov 2026, pelajaran 2 konten drg. Ainun):**
    - **Logo pojok kiri atas sepanjang video** (kecuali penutup): `assets/penutup/logo-pojok.html` → logo transparan 72 px, x 72 / y 262, **TANPA latar/kapsul putih** (koreksi Pak Dir setelah iklan scaling v1: "ada latar putihnya, waduh"); keterbacaan lewat bayangan lembut. Iklan scaling v1 & konten sebelumnya tidak diperbaiki (keputusan Pak Dir), berlaku untuk konten berikutnya. Judul hook dan label langkah mulai **y ≥ 360** (di bawah logo).
    - **Penutup seragam 4 dtk** di semua video (organik maupun iklan): `assets/penutup/penutup.html?pesan=...|...&ig=...` → pesan penutup video (opsional) → logo → tagline → Instagram · WhatsApp 0898-7735-463 · Jl. Rusa No. 65, Maricaya, Makassar. Ini pengecualian aturan no. 10: WA dan alamat **boleh/wajib** di penutup standar.
@@ -53,12 +58,7 @@ Persetujuan atas satu bagian hanya berlaku untuk bagian itu.
    - **Testimoni pasien (keputusan Pak Dir 28 Nov 2026):** wajah pasien BOLEH tampil di bagian testimoni bila pasien sudah izin (Pak Dir mengonfirmasi per pasien). Klip tindakan di kursi tetap blur. Pertanyaan pewawancara ditampilkan sebagai kartu pertanyaan; ucapan pasien hanya yang konsisten di ≥2 model transkrip.
    - **Suara transisi = "kertas dibalik" (UJI COBA, keputusan Pak Dir 26 Nov 2026, opsi D dari `contoh-suara-transisi.mp4`):** mulai konten setelah "Gigi bungsu dicabut, drg. Akbar", ganti whoosh dengan `produksi-video-klinik/scripts/sfx/sfx_book.mp3` di setiap perpindahan adegan (−12 dB, mulai 0,18 dtk sebelum batas) dan di punch-in antar-kalimat (−19 dB). Pop label, suara ruangan, shimmer penutup tetap. Video sebelumnya tetap whoosh (tidak dirender ulang). Opsi lain yang ditawarkan: B swish lembut, C klik halus, E chime pendek, F tanpa suara. Kalau Pak Dir menilai hasilnya, catat keputusan final di sini.
    - Dua konten drg. Ainun (konsultasi tambal v1, alat tambal v2) dibuat sebelum standar ini dan **tidak dirender ulang** (keputusan Pak Dir); standar berlaku untuk video berikutnya. Cek wajib sebelum papan gambar: logo pojok ada, judul/label di bawah logo, penutup memakai template ini.
-10. **Tujuan bawaan = konten organik** (Reels/TikTok akun Ruma). Perlakukan sebagai iklan Meta **hanya bila Pak Dir menyebut iklan** (keputusan 21 Nov 2026). Organik: tanpa harga/WA kecuali diminta, nada edukasi/cerita, close-up klinis boleh (wajah pasien tetap blur); aturan no. 8 hanya untuk iklan.
-6. **Casting footage:** orang yang tampil sebagai pasien **tidak boleh** muncul juga sebagai admin/resepsionis dalam video yang sama. Pelajaran iklan scaling v3 (Pak Dir: "admin di meja sama yang di-scaling sama, kesannya konten ala-ala"): folder Scalling Agustus (`1ieZcNOg…`) memakai **satu orang sebagai resepsionis (4422/4427) sekaligus pasien (4324–4341)** → jangan dipakai bersamaan. Cek wajah semua orang lintas klip sebelum papan gambar.
 12. **Iklan boleh memakai close-up tindakan** bila Pak Dir memintanya (iklan scaling 21 Nov 2026: "kalau bisa ada video close-up pasien di-scaling"); risiko penolakan Meta disampaikan sekali, keputusan Pak Dir.
-7. Jangan menambahkan logo ke benda yang aslinya polos, dan jangan memakai stok video klinik lain seolah-olah Ruma.
-8. Iklan Meta: jangan menyiratkan tahu kondisi kesehatan penonton ("Gigimu berlubang?") dan jangan memancing rasa malu/tidak percaya diri. Tanpa foto sebelum-sesudah, tanpa janji tingkat putih tertentu, tanpa close-up klinis mulut asli.
-9. Angka dan fakta medis wajib masuk akal secara klinis; Pak Dir (dokter gigi) memvalidasi bila ragu.
 
 ## 4. Data Resmi Ruma [DISEPAKATI]
 
@@ -71,7 +71,7 @@ Persetujuan atas satu bagian hanya berlaku untuk bagian itu.
 | Instagram | **@rumadentalmks** |
 | Bleaching | Rp1.700.000, diskon 10% = **Rp1.530.000**, **sudah termasuk scaling**, tanpa batas waktu |
 | Tambal gigi | sewarna gigi, **mulai Rp250.000**, garansi setelah perawatan, dikerjakan dokter gigi |
-| Scaling | Normal **Rp250.000–350.000**; **promo Rp200.000, kuota terbatas** (Pak Dir, 21 Nov 2026; batas waktu/kuota belum disebut) |
+| Scaling | Normal **Rp250.000–350.000**; **promo Rp200.000, kuota terbatas** (Pak Dir, 21 Nov 2026). Teks baku: "Promo scaling Rp200.000, kuota terbatas"; tanpa batas waktu tertulis; jangan tulis 'khusus bulan ini' (keputusan 2 Des 2026) |
 | Behel | **mulai Rp6 jutaan untuk rahang atas & bawah**, **Rp3 jt per rahang**, **cicilan Rp2 jt/bln × 3, tanpa bunga** (dikonfirmasi 18 Nov 2026). Sudah termasuk: pemasangan atas & bawah, scaling, cetak gigi, foto intra & ekstra oral, konsultasi dokter gigi, ortho kit |
 | SOP kunjungan | Biaya **selalu dijelaskan sebelum tindakan**; pasien boleh pulang tanpa tindakan (dikonfirmasi 18 Nov 2026) |
 
@@ -94,21 +94,23 @@ Bahasa harga Ruma: tenang dan jelas ("Behel dengan tenang, cicilan tanpa bunga")
 
 **Format:** kombinasi **3D explainer bersih** + **footage asli Ruma**.
 
-- **Dunia 3D:** latar putih hangat/krem (#F4EFE6), meja kayu terang, aksen sage, matte, cahaya lembut dari kiri atas, bayangan halus. Gaya referensi yang disukai Pak Dir: explainer 3D Studio AnakArsi (lihat `references/referensi-visual.md`).
-- **Satu warna aksen saja: teal** (#2CCDBD) untuk fokus, gel, label, wipe. Teks/label gelap: teal tua (#0F4F4B).
+- **Dunia 3D:** latar putih/Mint White #E8F8F6 (krem #F4EFE6 = nilai lama iklan bleaching, tidak dipakai lagi), meja kayu terang, aksen sage, matte, cahaya lembut dari kiri atas, bayangan halus. Gaya referensi yang disukai Pak Dir: explainer 3D Studio AnakArsi (lihat `references/referensi-visual.md`).
+- **Satu warna aksen saja: Turquoise #28CDBD** untuk fokus, gel, label, wipe. Teks/label gelap: **Deep Teal #354B49**.
 - **Menjelaskan lewat perubahan bentuk/objek**, kamera terus bergerak pelan, angka sebagai judul (contoh: "365 cangkir kopi" dengan angka berjalan).
 - **Benang cerita lewat benda** (meja kerja, mug kopi tiap pagi, ponsel, gelas air), tanpa tokoh berwajah.
 - **Ilustrasi gigi = senyum 3D** (bibir + deretan gigi depan atas dan sedikit gigi bawah), lalu **zoom ke satu gigi** untuk menunjukkan proses (noda menempel → meresap → potongan gigi, lapisan dalam kuning). Jangan menampilkan satu gigi berdiri sendiri.
 - **Footage asli** dikoreksi hangat dan menyatu dengan sage. Interior Ruma: dinding sage organik, garis daun, panel kayu, papan logo menyala.
 - **Ciri transisi Ruma:** wipe teal dengan tepi bawah berbentuk **atap** (dari logo) untuk masuk dari dunia 3D ke footage klinik. Selebihnya crossfade lembut ±8 frame.
-- **Kartu penutup:** latar #FBF8F3, logo, nama layanan, chip "sudah termasuk scaling", harga coret → harga promo besar, tagline, alamat singkat, WA.
+- **Kartu penutup:** pakai penutup seragam (`assets/penutup/penutup.html`); untuk iklan berharga: latar putih/Mint White, logo, nama layanan, chip "sudah termasuk scaling", harga coret → harga promo besar, tagline, alamat singkat, WA.
 
 ## 7. Teks Layar [DISEPAKATI]
 
+- **Grafis statis** (feed, sampul carousel, promo, pengumuman, before-after, story): wajib dari template gaya rubrik `desain-grafis-ruma/templates/rubrik/` (aturan di `desain-grafis-ruma` bagian 0, keputusan Pak Dir 2 Des 2026). Thumbnail Reels tetap `assets/thumbnail/thumb.html`.
 - Ikuti [panduan tipografi resmi Ruma](../desain-grafis-ruma/references/panduan-visual-ruma.md#4-tipografi-resmi): **Neue Montreal Bold** untuk judul dan angka harga utama, **Neue Montreal Regular** untuk subjudul, dan **Montserrat** untuk isi, subtitle, dan label pendukung. Selama file Neue Montreal berlisensi belum tersedia, pakai Montserrat untuk semua teks render lokal.
-- **Teks dua tingkat** di kiri atas (±20–30% dari atas layar):
-  - Baris 1: label kecil, kotak teal tua, teks putih (Montserrat 500, ±58 px pada 1080 lebar).
-  - Baris 2: poin utama, kotak teal, teks teal sangat gelap (#06332F), tebal (Neue Montreal Bold atau Montserrat 700, ±92 px).
+- **Teks dua tingkat** (iklan 3D) di kiri atas, mulai y ≥ 360 (di bawah logo pojok):
+  - Baris 1: label kecil, kotak Deep Teal #354B49, teks putih (Montserrat 500, ±58 px pada 1080 lebar).
+  - Baris 2: poin utama, kotak Turquoise #28CDBD, teks Deep Teal, tebal (Neue Montreal Bold atau Montserrat 700, ±92 px).
+- Video dari footage/rekaman: gaya label (kotak putih, teks Deep Teal, kata kunci Turquoise), potongan 2–4 kata (`aturan-berlaku.md` §2).
 - Singkat (2–5 kata per baris), satu fokus per layar, muncul dengan gerakan naik.
 - Video harus tetap jelas tanpa suara. Hindari ±15% atas dan ±35% bawah layar untuk informasi penting.
 
@@ -194,7 +196,7 @@ Format POV/cerita yang meniru **struktur** konten "POV Nur FO" UPG (Gaya 3), tet
   6. **Hook harus mewakili SELURUH isi** (koreksi Pak Dir, konten 2 drg. Ainun: hook "Kenapa dokter gigi pakai kacamata ini?" padahal isi 5 alat → "tidak nyambung"). Uji: setiap poin di isi video harus menjawab pertanyaan hook; kalau hook hanya cocok untuk poin pertama, ganti hook (contoh v2: "Saat menambal gigi, dokter pakai apa saja?").
   5. Kalau ada yang gagal → usulkan **rekam tambahan singkat** (dokter menjawab 2–3 pertanyaan penonton, mic kerah, 5 menit) sebelum produksi, jangan dipaksakan.
 
-**Thumbnail otomatis (keputusan Pak Dir 25 Nov 2026):** begitu video Ruma/@dalamgigi final (tidak ada revisi / pindah ke konten berikutnya), Claude langsung membuat dan mengirim thumbnail sebelum lanjut. Aturan: skill bersama `produksi-video-klinik` 9 + 9a, palet/font Ruma. Template thumbnail organik Ruma: `assets/thumbnail/thumb.html` (**ACC Pak Dir 25 Nov 2026**: "Keren sekali… thumbnailnya begini, saya suka"; dipakai: konsultasi tambal, alat tambal, hak pasien drg. Ainun → `ruma-dental-video/thumbnail/`). Rumus: frame bersih dari base video (organik: wajah pasien & nama di monitor sudah blur) → gradasi Deep Teal bawah → judul 2 baris rata tengah ≤6 kata (putih + blok Turquoise, tanpa huruf kapital semua) → logo kiri atas tanpa latar putih → teks di zona grid 3:4 (y 240–1680). Pilih frame dengan objek/aksi yang jelas (mis. dokter menunjuk rontgen, dokter ber-loupe menghadap kamera, pasien mengangkat cermin), bukan gestur canggung. Judul = versi ringkas hook video. Render: `python3 -m http.server` di folder kerja berisi thumb.html + logo + font + frame, lalu tangkap `thumb.html?img=..&l1=..&l2=..&pos=..` 1080×1920.
+**Thumbnail otomatis (keputusan Pak Dir 25 Nov 2026):** begitu video Ruma/@dalamgigi final (tidak ada revisi / pindah ke konten berikutnya), Claude langsung membuat dan mengirim thumbnail sebelum lanjut. Aturan: skill bersama `produksi-video-klinik` 9 + 9a, palet/font Ruma. Template thumbnail organik Ruma: `assets/thumbnail/thumb.html` (**ACC Pak Dir 25 Nov 2026**: "Keren sekali… thumbnailnya begini, saya suka"; dipakai: konsultasi tambal, alat tambal, hak pasien drg. Ainun → `ruma-dental-video/thumbnail/`). Rumus: frame bersih dari base video (organik: wajah pasien & nama di monitor sudah blur) → gradasi Deep Teal bawah → judul 2 baris rata tengah ≤6 kata (putih + blok Turquoise, tanpa huruf kapital semua) → logo kiri atas tanpa latar putih → teks di zona grid 3:4 (y 240–1680). Pilih frame dengan objek/aksi yang jelas (mis. dokter menunjuk rontgen, dokter ber-loupe menghadap kamera, pasien mengangkat cermin), bukan gestur canggung. Judul = versi ringkas hook video. **Revisi 2 Des 2026 (Pak Dir):** blok judul dikunci dari bawah (`bottom:330px`, batas bawah y 1590) agar baris Turquoise tidak terpotong di grid profil 3:4; berlaku untuk konten berikutnya, thumbnail yang sudah jadi tetap diunggah apa adanya. Render: `python3 -m http.server` di folder kerja berisi thumb.html + logo + font + frame, lalu tangkap `thumb.html?img=..&l1=..&l2=..&pos=..` 1080×1920.
 
 ## 10e. Pilar & format konten organik Ruma, dibedakan dari UPG [keputusan Pak Dir 25 Nov 2026]
 Pilar resmi per funnel dari `panduan-visual-terpadu` §7 (terkunci). Setiap analisis footage Ruma WAJIB memilih salah satu baris ini; jangan memakai pilar/format UPG ("Sehari di Klinik", pill emoji, caption per kata oranye, mosaik) dan jangan mengarang format baru.
@@ -209,10 +211,10 @@ Pilar resmi per funnel dari `panduan-visual-terpadu` §7 (terkunci). Setiap anal
 
 ## 10c. Akun TOFU Ruma [DISEPAKATI, 16 Nov 2026; detail terkini di skill `dalamgigi`]
 
-- **Platform utama: Instagram**, unggah ulang ke TikTok (dan YouTube Shorts bila sempat). Alasan: iklan Ruma berjalan di Meta, jadi penonton akun TOFU di IG bisa di-retarget ke iklan MOFU/BOFU (audiens interaksi IG, filter lokasi Makassar). Penonton TikTok tidak bisa di-retarget ke Meta.
+- **Platform utama: Instagram**, unggah ulang ke TikTok (dan YouTube Shorts bila sempat). (Rencana retarget iklan 16 Nov **dibatalkan 18 Nov**: @dalamgigi organik saja, lihat skill `dalamgigi`.)
 - **Niche tunggal:** "kenapa/gimana/bayangin" soal gigi dan mulut, dijelaskan dengan 3D bersih. Tidak ada promo, harga, atau ajakan ke klinik.
 - **Pola judul:** pertanyaan pendek ("Kenapa…?", "Gimana…?", "Bayangin…", "Gigimu punya…?").
-- **Nama akun [DISEPAKATI]: Dalam Gigi** — handle `@dalamgigi` (cadangan bila terpakai: `@dalamgigi.id`, `@dalam.gigi`). Makna: menjelaskan yang terjadi di dalam gigi dan yang tidak kelihatan dari luar.
+- **Nama akun [DISEPAKATI]: Dalam Gigi**, handle `@dalamgigi` (cadangan bila terpakai: `@dalamgigi.id`, `@dalam.gigi`). Makna: menjelaskan yang terjadi di dalam gigi dan yang tidak kelihatan dari luar.
 - **Akun sudah dibuat: `@dalamgigi`** (16 Nov 2026).
 - **Bio [DISEPAKATI, opsi 3]:**
   ```
@@ -220,15 +222,15 @@ Pilar resmi per funnel dari `panduan-visual-terpadu` §7 (terkunci). Setiap anal
   Dijelasin simpel, tanpa ribet
   oleh Klinik Gigi Ruma Dental · Makassar
   ```
-  Tautan/mention ke akun utama Ruma (handle menunggu Pak Dir). Tanpa promo.
+  Tautan/mention ke akun utama Ruma **@rumadentalmks**. Tanpa promo.
 - **Foto profil [DISEPAKATI B]:** geraham 3D putih + tanda tanya mint di latar teal gelap (`profil-B-gigi-tanya.png`). Opsi lain: A (cincin mint), C (simbol Ruma; perlu file vektor).
-- **Risiko:** jangkauan bisa nasional, padahal pasien dari Makassar. Imbangi dengan retarget Meta berfilter lokasi dan sesekali konteks lokal.
-- **Cover:** latar 3D bersih, gradasi teal gelap (#072624), baris 1 putih (Outfit 700), baris 2 mint #5FE3D3 HURUF BESAR (Outfit 800), simbol Ruma kecil di lingkaran krem pojok kiri atas (`assets/sym.png`). Contoh: `cover-160-a/b/c.png`.
+- **Risiko:** jangkauan bisa nasional, padahal pasien dari Makassar. Imbangi dengan sesekali konteks lokal.
+- **Cover:** latar 3D bersih, gradasi teal gelap (#072624), baris 1 putih (Outfit 700), baris 2 mint #5FE3D3 HURUF BESAR (Outfit 800), simbol Ruma kecil di lingkaran krem pojok kiri atas (`assets/sym.png`). **Pengecualian resmi khusus @dalamgigi** (akun Ruma tetap Montserrat, tanpa huruf kapital semua).
 
 ## 11. Produksi
 
 Ikuti skill `produksi-video-klinik`. Nilai khusus Ruma yang dipakai di skrip:
-- Latar 3D #F4EFE6, meja kayu #D8C09A, sage #A9BFA6, teal #2CCDBD, teal tua #0F4F4B, teks gelap #06332F, kartu #FBF8F3.
+- Latar 3D putih/Mint White #E8F8F6, meja kayu #D8C09A, sage #A9BFA6, Turquoise #28CDBD, Deep Teal #354B49 (teks & label gelap), kartu putih. Nilai lama (#F4EFE6, #2CCDBD, #0F4F4B, #06332F, #FBF8F3) hanya ada di skrip proyek lama; jangan dipakai di konten baru.
 - Wipe 3D → footage: teal dengan tepi bawah berbentuk atap (dari logo).
 - Kartu penutup: logo, "Bleaching", chip "sudah termasuk scaling", ~~Rp1.700.000~~ Rp1.530.000, "diskon 10%", tagline, alamat singkat, WA 0898-7735-463 (teks ada di `extra.js` skill produksi; ganti sesuai layanan/promo).
 
@@ -244,18 +246,16 @@ Inventaris dan penilaian per klip: `references/footage.md`. Klip yang dipakai di
 |---|---|---|
 | Pembawa cerita | Karakter tetap, dialog | Narator tunggal (Ricky) |
 | Visual | Manusia dan ekspresi | Benda, senyum 3D, ruang klinik asli |
-| Warna | — | Putih hangat, sage, kayu, satu aksen teal |
+| Warna | Oranye #FA7209 | Putih + Mint White, Deep Teal, satu aksen Turquoise |
 | Tempo | Ramai, bersambung | Mengalir, satu video satu pesan |
-| Bunyi | Dialog, kemungkinan musik | Narasi + suara ruangan pelan, tanpa musik |
+| Bunyi | Organik tanpa musik | Narasi/suara asli + suara ruangan terus-menerus, tanpa musik |
 
 ## 14. Masih Terbuka
 
-- [ ] File vektor logo, kode warna resmi, nama font resmi.
-- [ ] Logo UPG untuk perbandingan.
+Daftar yang masih menunggu ada di `references/aturan-berlaku.md` §8. Sisa lama:
+- [ ] File vektor logo dan file font Neue Montreal berlisensi.
 - [ ] Konten organik: tema "Di Sela Sibuk" belum dibahas lanjut.
 - [ ] Hook TOFU lama (Kalender/Snooze, `references/naskah-iklan-01.md`) belum diproduksi.
-- [ ] Footage behel dan bleaching (folder di Drive masih kosong).
-- [ ] Iklan MOFU/BOFU berikutnya (scaling, behel) belum dibuat; wajib pakai standar kualitas baru (QC, teks kinetik, motion blur).
 
 ## 15. Aturan ACC (Dir dan staf) [keputusan Dir 29 Nov 2026]
 Produksi (render final) baru boleh jalan bila: (1) ada rancangan lengkap berversi (`rancangan-V{n}.md`, berisi bagian *Naskah narasi* dan *Storyboard*), dan (2) ada pesan persetujuan produksi dari **pembuat konten**: Dir untuk konten Dir, **staf pembuatnya** untuk konten staf. Kata yang sah: acc / gas / ok / setuju untuk versi yang ditanyakan ("ACC produksi Rancangan V{n}?"). Pujian atau "lanjut bahas" bukan izin produksi.
