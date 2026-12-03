@@ -25,9 +25,9 @@ Dua versi hook (A dan B), isi dan penutup sama.
 
 | Detik | Visual | Sumber | Teks layar | Narasi | Bunyi |
 |---|---|---|---|---|---|
-| 7–8 | **Jembatan:** kotak teal membesar, sudut atasnya membentuk garis atap seperti logo, lalu terbuka menjadi bingkai rekaman asli. | Motion | — | — | desir pelan |
+| 7–8 | **Jembatan:** kotak teal membesar, sudut atasnya membentuk garis atap seperti logo, lalu terbuka menjadi bingkai rekaman asli. | Motion | - | - | desir pelan |
 | 8–10,5 | Resepsionis, dinding sage, panel kayu, logo menyala. | IMG_4422 | Ruma Dental, Makassar | "Ruangnya rapi." | suasana ruangan pelan |
-| 10,5–12,5 | Toples camilan dan tisu di ruang tunggu. | IMG_4381 | — | "Camilannya ada." | tutup toples |
+| 10,5–12,5 | Toples camilan dan tisu di ruang tunggu. | IMG_4381 | - | "Camilannya ada." | tutup toples |
 | 12,5–15 | Tangan bersarung tangan bekerja (crop ke tangan dan alat), lalu pasien berkumur dan tersenyum. | IMG_4338 (crop) → IMG_4341 | Scaling · Behel · Bleaching | "Tinggal kamu datang." | air kumur pelan |
 | 15–20 | Papan logo Ruma menyala, kamera mendekat pelan. | IMG_4420 | Jl. Rusa No. 65, Maricaya, Makassar / WA 0898-7735-463 | "Ruma Dental. Tempat nyaman untuk kembali tersenyum." | hening |
 

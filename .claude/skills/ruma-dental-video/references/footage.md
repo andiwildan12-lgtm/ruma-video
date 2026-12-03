@@ -39,7 +39,7 @@ Semua klip: vertikal 1080×1920 (direkam iPhone), rekaman genggam, warna cenderu
 | IMG_4327 | 8,9 dtk | Close-up mulut dengan kaca mulut | **Tidak untuk iklan** (klinis, rawan ditolak Meta) |
 | IMG_4421 | 4,1 dtk | Helm warna-warni, jadwal tim bencana, APAR | Tidak dipakai |
 | IMG_4423 | 5,8 dtk | Papan pengaduan dan WiFi, **password WiFi terbaca** | Tidak dipakai; sarankan ganti password WiFi |
-| IMG_4380 | 0,1 dtk | — | Tidak bisa dipakai |
+| IMG_4380 | 0,1 dtk | - | Tidak bisa dipakai |
 
 ## Susunan Bukti Sementara (tanpa wajah pasien)
 
@@ -118,7 +118,7 @@ Dicek 17 Nov 2026 (sampel): interior **cocok dengan Ruma** (dinding sage + garis
 | Tambal IMG_9892 | Pasien melihat hasil di cermin | **Pakai**: momen hasil (izin pasien) |
 | Tambal IMG_9867 / 9868 | Close-up mulut terbuka dengan alat | **Tidak untuk iklan Meta** (close-up klinis) |
 
-Catatan: lampu sinar biru menandakan tambalan **komposit (sewarna gigi)** — konfirmasi ke Pak Dir.
+Catatan: lampu sinar biru menandakan tambalan **komposit (sewarna gigi)**, konfirmasi ke Pak Dir.
 
 ---
 
@@ -139,7 +139,7 @@ Induk: https://drive.google.com/drive/folders/1jlJEB6Wkhu8qou-HVzdTwoV4uS45nyLL
 
 Aturan: sebelum memakai klip dari folder mana pun, cek visual interior (Ruma = dinding sage + garis daun + panel kayu). Ragu → tanya Pak Dir.
 
-## Folder "Penyambutan Pasien" (Mei 2026, id `1qeE4luUMJc8qpN36QuzVyjvkcz0FwWPM`) — dicek 18 Nov 2026
+## Folder "Penyambutan Pasien" (Mei 2026, id `1qeE4luUMJc8qpN36QuzVyjvkcz0FwWPM`): dicek 18 Nov 2026
 
 32 klip (2,7–29,7 dtk), vertikal, interior Ruma. **Satu pasien yang sama** (jilbab krem muda, rok motif bunga pink) menjalani alur lengkap; staf berseragam abu-abu = admin/perawat; dokter = jas putih, jilbab pink, kacamata. Casting aman (pasien ≠ admin).
 
@@ -154,7 +154,7 @@ Aturan: sebelum memakai klip dari folder mana pun, cek visual interior (Ruma = d
 | 9676 / 9710 | Staf memanggil pasien, membuka pintu ruang dokter | **Pakai** |
 | 9712–9719 | Ruang konsultasi: dokter menjelaskan dan mencatat di meja, pasien duduk | **Pakai: bukti "dicek dulu, dijelaskan"** |
 
-## Folder "Scalling" Mei 2026 (id `1n4yV5HkHYZIl3zlAYbIVP058wFrijLU3`) — dicek 18 Nov 2026
+## Folder "Scalling" Mei 2026 (id `1n4yV5HkHYZIl3zlAYbIVP058wFrijLU3`): dicek 18 Nov 2026
 Pasien sama dengan folder Penyambutan Pasien. Dokter bergaun ungu, topi, masker; asisten seragam biru motif.
 | Klip | Isi | Status |
 |---|---|---|
