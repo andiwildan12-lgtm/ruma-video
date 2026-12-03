@@ -1,0 +1,177 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Crown Gigi Depan 3D</title>
+<style>
+@font-face{font-family:M;src:url(montserrat-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:M;src:url(montserrat-latin-700-normal.woff2);font-weight:700}
+:root{--deep:#354B49;--turq:#28CDBD;--mint:#E8F8F6}
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:var(--mint);font-family:M,sans-serif;color:var(--deep)}
+canvas{position:absolute;left:0;top:0}
+#ov{position:absolute;inset:0;pointer-events:none}
+#logo{position:absolute;left:72px;top:262px;height:72px}
+.cap{position:absolute;left:80px;right:80px;top:380px;text-align:center;font:700 62px/1.3 M;opacity:0}
+.cap b{background:var(--turq);padding:0 .18em;border-radius:10px;font-weight:700}
+.chip{position:absolute;transform:translate(-50%,0);font:700 38px/1 M;background:#fff;color:var(--deep);padding:16px 24px 18px;border-radius:16px;white-space:nowrap;opacity:0;box-shadow:0 6px 18px rgba(53,75,73,.12)}
+.chip:before{content:'';position:absolute;left:50%;top:-26px;width:3px;height:26px;background:var(--deep);transform:translateX(-50%)}
+.chip.up:before{top:auto;bottom:-26px}
+#vis{position:absolute;right:72px;top:262px;height:72px;display:flex;align-items:center;gap:14px;font:700 36px/1 M;color:var(--deep);opacity:0}
+#vis span{display:inline-flex;align-items:center;justify-content:center;width:60px;height:60px;border-radius:14px;background:#fff;color:#9BB3B0;box-shadow:0 4px 12px rgba(53,75,73,.10)}
+#vis span.on{background:var(--turq);color:var(--deep)}
+#end{position:absolute;inset:0;border:0;width:1080px;height:1920px;opacity:0}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="ov">
+ <img id="logo" src="logo.png" alt="Ruma Dental">
+ <div id="vis">Kunjungan <span id="v1">1</span><span id="v2">2</span></div>
+ <div class="cap" id="c1">Gigi depan <b>patah</b>,<br>berubah warna, atau<br>tambalannya besar?</div>
+ <div class="cap" id="c2">Salah satu pilihannya:<br><b>crown</b> (mahkota tiruan)</div>
+ <div class="cap" id="c3">Gigi <b>dikecilkan</b> sedikit<br>di semua sisi, untuk<br>tempat crown</div>
+ <div class="cap" id="c4">Gigi dicetak, lalu dipasang<br><b>crown sementara</b><br>sambil menunggu</div>
+ <div class="cap" id="c5">Crown dibuat menyerupai<br><b>bentuk dan warna</b><br>gigi sebelahnya</div>
+ <div class="cap" id="c6">Crown dipasang<br>dan <b>direkatkan</b></div>
+ <div class="cap" id="c7">Gigi kembali<br><b>utuh dan rapi</b></div>
+ <div class="cap" id="c8">Tetap <b>dirawat</b>: sikat gigi,<br>hindari menggigit benda<br>keras, kontrol rutin</div>
+ <div class="cap" id="c9">Bahan dan cocok tidaknya,<br><b>dokter</b> yang menentukan<br>setelah pemeriksaan</div>
+ <div class="chip" id="k1">crown</div><div class="chip" id="k2">gigi yang dikecilkan</div><div class="chip" id="k3">crown sementara</div><div class="chip" id="k4">crown</div>
+ <iframe id="end" src="penutup.html?t=0"></iframe>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const W=1080,H=1920;
+const cl=(a,b,x)=>Math.max(0,Math.min(1,(x-a)/(b-a)));
+const ez=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const eo=x=>1-Math.pow(1-x,3);
+const lerp=(a,b,k)=>a+(b-a)*k;
+const sm=(a,b,x)=>{const k=cl(a,b,x);return k*k*(3-2*k);};
+const $=id=>document.getElementById(id);
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);
+
+const renderer=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(1);renderer.setSize(W,H);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.05;
+document.body.prepend(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color('#E8F8F6');
+const pm=new THREE.PMREMGenerator(renderer);scene.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;scene.environmentIntensity=0.35;
+const camera=new THREE.PerspectiveCamera(28,W/H,0.1,200);
+scene.add(new THREE.HemisphereLight('#ffffff','#cfe9e4',1.0));
+const sun=new THREE.DirectionalLight('#fffaf2',2.2);sun.position.set(-4,6,12);sun.castShadow=true;
+sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-6,right:6,top:6,bottom:-6,near:1,far:40});sun.shadow.bias=-0.0005;sun.shadow.radius=4;scene.add(sun);
+const fill=new THREE.DirectionalLight('#ffffff',0.7);fill.position.set(5,-3,10);scene.add(fill);
+
+// ---------- bentuk gigi depan (gigi seri & taring), mahkota ke arah +y sebelum dibalik ----------
+// kind: 'inc' gigi seri, 'can' taring, 'stump' gigi yang sudah dikecilkan; chip: patah di sudut
+function frontTooth(w,h,d,kind='inc',chip=false){
+  const g=new THREE.SphereGeometry(1,128,96);const p=g.attributes.position;const v=new THREE.Vector3();
+  for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const {x,y,z}=v;const u=(y+1)/2;
+    const a=Math.atan2(z,x);const n=kind==='stump'?2.4:2.8;const se=1/Math.pow(Math.pow(Math.abs(Math.cos(a)),n)+Math.pow(Math.abs(Math.sin(a)),n),1/n);
+    const pp=y>0?(kind==='inc'?7:kind==='can'?3:3.5):2.2;const hr=Math.pow(Math.max(0,1-Math.pow(Math.abs(y),pp)),1/pp);
+    let wf,tf;
+    if(kind==='inc'){wf=lerp(0.7,1.0,sm(0,0.7,u));tf=lerp(1.0,0.24,Math.pow(u,1.35));}
+    else if(kind==='can'){wf=u<0.55?lerp(0.72,1,u/0.55):lerp(1,0.5,(u-0.55)/0.45);tf=lerp(1.0,0.5,u);}
+    else{wf=lerp(0.92,0.8,u);tf=lerp(1.0,0.62,u);}
+    const len=Math.hypot(x,z)||1;let X=x/len*se*hr*wf*w/2,Z=z/len*se*hr*tf*d/2;
+    const xn=X/(w/2);Z-=0.1*d*xn*xn*(0.7+0.3*Math.tanh(Z*10/d));
+    let Y=u*h;
+    if(kind==='inc'){Y-=Math.pow(u,6)*0.07*h*Math.pow(Math.abs(xn),3);}
+    if(chip){const lim=h*(1.05-0.42*Math.max(0,xn-0.1)/0.9);if(Y>lim)Y=lim;}
+    p.setXYZ(i,-Z,Y,X);} // x lokal = arah bibir-lidah (bibir = -x), z lokal = lebar
+  g.computeVertexNormals();return g;}
+const enamel=()=>new THREE.MeshPhysicalMaterial({color:'#F8F4EA',roughness:0.26,clearcoat:0.7,clearcoatRoughness:0.2,sheen:0.3,sheenColor:new THREE.Color('#FFFFFF'),emissive:new THREE.Color('#28CDBD'),emissiveIntensity:0});
+
+// ---------- lengkung atas bagian depan ----------
+const arch=new THREE.Group();scene.add(arch);
+const WID=[0.92,0.72,0.82,0.74,0.72],DEP=[0.74,0.66,0.84,0.86,0.86],HT=[1.18,1.0,1.1,0.92,0.88];
+const teeth=[];
+const a=3.0,b=3.5,G=0.06,cz=-0.4;const pt=th=>V(a*Math.sin(th),0,cz+b*Math.cos(th));
+(function(){const N=400,ths=[],L=[0];for(let i=0;i<=N;i++){ths.push(-1.75+3.5*i/N);if(i)L.push(L[i-1]+pt(ths[i]).distanceTo(pt(ths[i-1])));}
+  const at=s=>{let i=L.findIndex(v=>v>=s);if(i<1)i=1;const k=(s-L[i-1])/(L[i]-L[i-1]);return ths[i-1]+(ths[i]-ths[i-1])*k};
+  const mid=L[N]/2;
+  for(const side of [-1,1]){let s=mid+side*G/2;
+    for(let k=0;k<5;k++){const w=WID[k];s+=side*w/2;const th=at(s);const p=pt(th);const tan=pt(at(s+0.01)).sub(p).normalize();
+      const g=new THREE.Group();g.position.copy(p);g.rotation.y=Math.atan2(tan.x,tan.z);arch.add(g);
+      const kind=k===2?'can':(k<2?'inc':'pre');
+      const geo=kind==='pre'?frontTooth(w*0.95,HT[k],DEP[k],'can'):frontTooth(w,HT[k],DEP[k],kind,side===-1&&k===0);
+      const m=new THREE.Mesh(geo,enamel());m.castShadow=true;m.receiveShadow=true;g.add(m);
+      teeth.push({g,m,w,h:HT[k],d:DEP[k],k,side,p:p.clone(),th});s+=side*(w/2+G);}}})();
+const outOf=p=>V(p.x,0,p.z).sub(V(0,0,cz)).normalize();
+// gusi: satu massa bergelombang, papila di antara gigi
+(function(){const NS=320,NV=44,th0=-1.15,th1=1.15;const gaps=[];
+  teeth.forEach((t,i)=>teeth.forEach((u,j)=>{if(j>i&&t.p.distanceTo(u.p)<1.0)gaps.push(t.p.clone().add(u.p).multiplyScalar(0.5));}));
+  const pos=[],idx=[];
+  for(let i=0;i<=NS;i++){const th=th0+(th1-th0)*i/NS;const c=pt(th);const tan=pt(th+0.001).sub(c).normalize();const nrm=V(tan.z,0,-tan.x);if(nrm.dot(outOf(c))<0)nrm.negate();
+    let pap=0;gaps.forEach(g=>{const dd=g.distanceTo(c);pap=Math.max(pap,Math.exp(-dd*dd/0.012));});
+    const top=0.2+0.26*pap;const endK=Math.min(1,Math.min(i,NS-i)/(NS*0.08));
+    for(let j=0;j<=NV;j++){const vv=-1.25+2.5*j/NV;const av=Math.abs(vv);
+      let y=av<=1?top*Math.pow(Math.max(0,1-Math.pow(av,6)),0.35)+0.02*(1-av):-(av-1)*1.6;y*=endK;
+      const q=c.clone().addScaledVector(nrm,vv*0.62);pos.push(q.x,y,q.z);}}
+  for(let i=0;i<NS;i++)for(let j=0;j<NV;j++){const a=i*(NV+1)+j,b=a+1,c=a+NV+1,d=c+1;idx.push(a,c,b,b,c,d);}
+  const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setIndex(idx);g.computeVertexNormals();
+  const m=new THREE.Mesh(g,new THREE.MeshPhysicalMaterial({color:'#EDB3AB',roughness:0.42,clearcoat:0.45,clearcoatRoughness:0.3,sheen:0.5,sheenColor:new THREE.Color('#FFE3DF'),side:THREE.DoubleSide}));
+  m.receiveShadow=true;m.castShadow=true;arch.add(m);})();
+arch.rotation.z=Math.PI; // jadi rahang atas: gigi menghadap ke bawah
+
+// ---------- gigi bermasalah: seri tengah (patah + berubah warna) ----------
+const T=teeth.find(t=>t.side===-1&&t.k===0);
+const bad=T.m;bad.material.color.set('#E2D2AE');
+const stumpMat=new THREE.MeshStandardMaterial({color:'#EBD5A2',roughness:0.55,emissive:new THREE.Color('#28CDBD'),emissiveIntensity:0});
+const stump=new THREE.Mesh(frontTooth(T.w*0.74,T.h*0.8,T.d*0.66,'stump'),stumpMat);stump.castShadow=true;T.g.add(stump);
+const crownGeo=frontTooth(T.w,T.h,T.d,'inc',false);
+const tmpMat=new THREE.MeshStandardMaterial({color:'#E2E0DA',roughness:0.8,transparent:true,opacity:0});
+const tmpC=new THREE.Mesh(crownGeo,tmpMat);T.g.add(tmpC);
+// crown: melayang di depan-bawah, lalu naik dan terpasang
+const crownMat=enamel();const crown=new THREE.Mesh(crownGeo,crownMat);crown.castShadow=true;T.g.add(crown);
+const margin=new THREE.Mesh(new THREE.TorusGeometry(1,0.02,12,96),new THREE.MeshBasicMaterial({color:'#28CDBD',transparent:true,opacity:0}));
+margin.rotation.x=Math.PI/2;margin.scale.set(T.d*0.36,T.w*0.36,1);margin.position.y=0.06;T.g.add(margin);
+function setOp(m,o){const tr=o<0.999;if(m.material.transparent!==tr){m.material.transparent=tr;m.material.needsUpdate=true;}m.material.opacity=o;m.visible=o>0.002;}
+
+// ---------- kamera: satu gerakan menerus ----------
+const END=41.0;
+const tw=new THREE.Vector3();T.g.updateMatrixWorld(true);
+function camAt(t){const k=cl(0,END,t);const an=lerp(-0.3,0.3,0.5*k+0.5*ez(k));const R=lerp(13.0,11.6,Math.sin(Math.PI*k));
+  const q=V(-0.15,0.2,3.0);const el=-0.06;
+  return [V(q.x+R*Math.sin(an)*Math.cos(el),q.y+R*Math.sin(el),q.z+R*Math.cos(an)*Math.cos(el)),q];}
+
+// ---------- overlay ----------
+const caps=[['c1',0.25,4.3],['c2',4.55,8.6],['c3',8.85,13.8],['c4',14.05,19.8],['c5',20.05,23.8],['c6',24.05,28.8],['c7',29.05,32.8],['c8',33.05,37.3],['c9',37.55,END]];
+function capAt(t){caps.forEach(([id,a,b])=>{const k=Math.min(cl(a,a+0.35,t),1-cl(b-0.25,b,t));const e=$(id);e.style.opacity=k;e.style.transform=`translateY(${(1-eo(cl(a,a+0.35,t)))*18}px)`;});}
+const tmp=new THREE.Vector3();
+function chip(id,obj,p,a,b,t){const e=$(id);const k=Math.min(cl(a,a+0.3,t),1-cl(b-0.25,b,t));e.style.opacity=k;if(k<=0)return;
+  obj.updateMatrixWorld(true);tmp.copy(p);obj.localToWorld(tmp);tmp.project(camera);const hw=e.offsetWidth/2+28;
+  const up=e.classList.contains('up');const y=(1-tmp.y)/2*H;
+  e.style.left=Math.max(hw,Math.min(W-hw,(tmp.x+1)/2*W))+'px';e.style.top=(up?y-28-e.offsetHeight:y+28)+(1-eo(cl(a,a+0.3,t)))*14+'px';}
+
+window.render=function(t){
+  // 1 gigi bermasalah berdenyut halus
+  
+  // 2 & 5 crown melayang di depan bawah, berputar pelan; 6 naik dan terpasang
+  const show=ez(cl(4.6,5.4,t))*(1-ez(cl(8.2,8.9,t)))+ez(cl(20.2,21.0,t));
+  const seat=ez(cl(25.0,27.6,t));
+  const spin=(1-seat)*Math.sin(t*0.9)*0.5;
+  crown.position.set(lerp(-0.45,0,seat),lerp(0.95,0,seat)+(1-show)*0.3,0);crown.rotation.set(0,spin,0);
+  setOp(crown,Math.min(1,show));
+  crownMat.emissiveIntensity=0.25*cl(21.6,22.1,t)*(1-cl(23.2,23.8,t));
+  // 3 gigi dikecilkan: gigi asli memudar, sisa gigi yang dikecilkan terlihat
+  const prep=ez(cl(9.4,12.4,t));setOp(bad,1-prep);stump.visible=t>9.0;
+  stumpMat.emissiveIntensity=0.3*cl(11.8,12.3,t)*(1-cl(13.2,13.8,t));
+  // 4 crown sementara (kunjungan 1), dilepas sebelum crown dipasang
+  setOp(tmpC,ez(cl(16.6,17.4,t))*(1-ez(cl(24.2,24.9,t))));
+  // 6 garis tepi menyala sesaat setelah terpasang
+  margin.material.opacity=0.9*cl(27.4,27.8,t)*(1-cl(28.6,29.2,t));
+  // 7 senyum utuh menyala halus
+  const gl=0.18*cl(29.3,29.9,t)*(1-cl(31.8,32.6,t));teeth.forEach(u=>{if(u!==T)u.m.material.emissiveIntensity=gl;});crownMat.emissiveIntensity+=gl;
+  // kunjungan
+  $('vis').style.opacity=cl(14.0,14.4,t)*(1-cl(28.6,29.0,t));$('v1').className=t<24.0?'on':'';$('v2').className=t>=24.0?'on':'';
+  const [p,q]=camAt(t);camera.position.copy(p);camera.lookAt(q);camera.updateMatrixWorld();
+  capAt(t);
+  chip('k1',T.g,V(-0.45,0.95+T.h+0.05,0),5.6,8.4,t);
+  chip('k2',T.g,V(-0.15,T.h*0.82,0),12.0,13.7,t);
+  chip('k3',T.g,V(-0.3,T.h+0.05,0),17.6,19.6,t);
+  chip('k4',T.g,V(-0.45,0.95+T.h+0.05,0),21.2,23.6,t);
+  const ek=cl(END,END+0.35,t);$('end').style.opacity=ek;if(ek>0){$('end').contentWindow.go(t-END);}
+  renderer.render(scene,camera);
+};
+await document.fonts.ready;
+await new Promise(r=>{const f=$('end');if(f.contentWindow&&f.contentWindow.go)r();else f.onload=r;});
+window.render(0);window.ready=true;
+</script></body></html>
