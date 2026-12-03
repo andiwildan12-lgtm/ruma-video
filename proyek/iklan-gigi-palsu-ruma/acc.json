@@ -1,10 +1,10 @@
 {
   "status": "ACC_PRODUKSI",
-  "version": "V2",
-  "draft_file": "rancangan-V2.md",
-  "draft_sha256": "63e6e2766c0ccf44429278bbd2955465171d0ee498c527e2bc1865ddf46e6fb7",
+  "version": "V3",
+  "draft_file": "rancangan-V3.md",
+  "draft_sha256": "5cf5035da4a1e6d3f2ff4ee295ce78e5ff336e4d3a7b7d6980aeec7945e70a99",
   "acc_by": "Dwi",
-  "user_message": "acc rancangan 2",
-  "scope": "Produksi video sesuai rancangan V2 (tidak termasuk unggah media sosial)",
-  "recorded_at": "2026-12-03T03:33:04+00:00"
+  "user_message": "acc rancangan v3",
+  "scope": "Produksi video sesuai rancangan V3 (tidak termasuk unggah media sosial)",
+  "recorded_at": "2026-12-03T03:52:46+00:00"
 }
