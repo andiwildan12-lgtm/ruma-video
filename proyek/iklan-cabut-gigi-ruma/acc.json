@@ -1,10 +1,10 @@
 {
   "status": "ACC_PRODUKSI",
-  "version": "V4",
-  "draft_file": "rancangan-V4.md",
-  "draft_sha256": "820b75b659b6376a67a8e1d38ab2c3ede71ec02262b805dd1ac4f6eae98ea2c4",
+  "version": "V5",
+  "draft_file": "rancangan-V5.md",
+  "draft_sha256": "193de5092fa962f7c639489a94a9e2d0cc06fee5e527d1a4b80159cfec13a713",
   "acc_by": "Dwi",
-  "user_message": "bagian alamat di akhir munculkan suara ai nya. Setelahnya acc rancangan v4",
-  "scope": "Rancangan V4 iklan cabut gigi: detik 8-10 dibuang, pita WA sepanjang video, ajakan tengah & penutup diperkuat, alamat dibacakan narasi",
-  "recorded_at": "2026-12-03T07:40:37+00:00"
+  "user_message": "acc rancangan v5",
+  "scope": "Produksi video sesuai rancangan V5 (tidak termasuk unggah media sosial)",
+  "recorded_at": "2026-12-03T07:54:08+00:00"
 }
