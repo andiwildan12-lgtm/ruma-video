@@ -1,10 +1,11 @@
-# @dalamgigi #02 — Paket Unggah
+# @dalamgigi #02: Paket Unggah
+> Arsip. Emoji hiasan dan kalimat mutiara dibuang 2 Des 2026 (audit antislop 001 no. 17, 18).
 
 ## Caption Instagram
 Titik hitam sekecil ini di gigimu, bisa jadi pintu masuk sebuah "gua".
 
 Lapisan luar gigi (enamel) keras, tapi lapisan dalamnya (dentin) jauh lebih lunak.
-Begitu asam tembus enamel, lubangnya melebar ke dalam. Pintunya kecil, guanya besar. Dan karena enamel nggak punya saraf, sering nggak terasa apa-apa.
+Begitu asam tembus enamel, lubangnya melebar ke dalam, jauh lebih lebar dari titik di permukaan. Dan karena enamel nggak punya saraf, sering nggak terasa apa-apa.
 
 Yang bisa kamu lakukan:
 1. Cek di cermin: cari titik cokelat/hitam di lekuk geraham
@@ -12,7 +13,7 @@ Yang bisa kamu lakukan:
 3. Ngemil manis dikumpulkan, jangan dicicil seharian
 4. Periksa ke dokter gigi tiap 6 bulan (lubang di sela gigi nggak kelihatan di cermin)
 
-Simpan buat ngecek gigi malam ini, dan kirim ke teman yang bilang "nggak sakit kok" 🦷
+Simpan buat ngecek gigi malam ini, dan kirim ke teman yang bilang "nggak sakit kok".
 
 #dalamgigi #faktagigi #kesehatangigi #gigiberlubang #karies #makassar
 

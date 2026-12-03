@@ -24,7 +24,7 @@ Footage: Drive folder "Tambal gigi / drg. Ainun" `10CxQwnFCFQ8UkUBSYKkJyCvIYC2cA
 | 38–42 | penutup | hening lembut | logo + "Simpan untuk nanti" + tagline |
 
 ## Wajib saat produksi
-- Wajah pasien di-blur per frame di setiap klip yang menampakkan wajah (izin ada, tetap blur — keputusan Pak Dir).
+- Wajah pasien di-blur per frame di setiap klip yang menampakkan wajah (izin ada, tetap blur, keputusan Pak Dir).
 - Kertas di meja dokter (0708/0709) di-blur (kemungkinan dokumen pasien).
 - Klip 0663/0697 (asisten berseragam bordir **UPG Dental Care**) tidak dipakai; bila dipakai → blur logo lokal.
 - Klip close-up gelap: naikkan exposure secukupnya, jangan sampai warna gusi tidak alami.

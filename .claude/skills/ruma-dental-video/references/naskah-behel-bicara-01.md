@@ -1,4 +1,4 @@
-# Naskah Behel Ruma — Staf Bicara ke Kamera v1 (draf, menunggu OK Pak Dir)
+# Naskah Behel Ruma: Staf Bicara ke Kamera v1 (draf, menunggu OK Pak Dir)
 
 Format: 1 rekaman → 3 gaya edit (A/B test Meta). ±50 dtk. Tanpa harga. Suara asli staf, tanpa musik.
 Struktur meniru referensi autoedit.id: keluhan → daftar kerepotan → "padahal sekarang tinggal…" → langkah bernomor → ajakan kata kunci.
