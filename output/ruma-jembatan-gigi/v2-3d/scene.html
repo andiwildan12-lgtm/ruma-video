@@ -142,10 +142,13 @@ const shots=[
  [26.4,t=>{const a=lerp(0.55,-0.45,ez(cl(26.4,30.4,t)));return [V(12.2*Math.sin(a),2.8,12.2*Math.cos(a)),V(0.15,1.15,0)];}],
 ];
 const BL=0.75,ZOOM=1.5;
-function camAt(t){let i=0;while(i+1<shots.length&&t>=shots[i+1][0])i++;
-  let [p,q]=shots[i][1](t);
-  if(i>0&&t<shots[i][0]+BL){const k=ez(cl(shots[i][0],shots[i][0]+BL,t));const [p0,q0]=shots[i-1][1](t);p=p0.lerp(p,k);q=q0.lerp(q,k);}
-  p=q.clone().add(p.clone().sub(q).multiplyScalar(ZOOM));return [p,q];}
+// Kamera satu gerakan menerus (revisi Dir 3 Des: tanpa perpindahan sudut antar-adegan)
+function camAt(t){
+  const a=lerp(0.34,-0.34,ez(cl(0,30,t)));                       // mengitari pelan kanan -> kiri
+  const r=ez(cl(11.4,13.8,t))*(1-ez(cl(21.4,23.8,t)));           // naik halus saat rahang atas terbuka
+  const R=lerp(11.8,9.6,r)*ZOOM, Y=lerp(1.4,5.3,r)*ZOOM;
+  const q=V(0.15,lerp(1.1,0.6,r),0);
+  return [V(q.x+R*Math.sin(a),q.y+Y,R*Math.cos(a)),q];}
 camera.setViewOffset(W,H,0,-260,W,H); // isi 3D sedikit turun, beri ruang teks
 
 // ---------- overlay ----------
