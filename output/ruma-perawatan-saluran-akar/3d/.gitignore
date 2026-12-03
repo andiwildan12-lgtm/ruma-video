@@ -1,0 +1,9 @@
+node_modules/
+frames/
+_sub/
+*.wav
+track2.wav
+frames-*/
+probe-*/
+r-*.log
+probe/
