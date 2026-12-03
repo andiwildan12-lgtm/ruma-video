@@ -185,7 +185,7 @@ if(J==='akrilik'){
 if(J==='fleksi'){
  // basis fleksi: lentur, tipis, sedikit tembus cahaya; pengait dari bahan yang sama (tanpa kawat logam)
  const fxC=glowable(new THREE.MeshPhysicalMaterial({color:'#D9807A',roughness:0.25,clearcoat:1,clearcoatRoughness:0.1,side:THREE.DoubleSide}));
- const fx=glowable(new THREE.MeshPhysicalMaterial({color:'#EBA29B',roughness:0.22,clearcoat:1,clearcoatRoughness:0.1,transparent:true,opacity:0.93,side:THREE.DoubleSide}));
+ const fx=glowable(new THREE.MeshPhysicalMaterial({color:'#EBA29B',roughness:0.22,clearcoat:1,clearcoatRoughness:0.1,side:THREE.DoubleSide}));
  saddle.material=fx;
  ribbon(thR,thL,0.62,1.2,0.06,fx);edgeTube(thR,thL,0.62,0.06,0.05,fx);
  [[-1,3],[-1,6]].forEach(([side,k])=>{const t=tOf(side,k);const G=geom(t,k);
@@ -221,7 +221,7 @@ window.render=function(t){
   const seat=eo(cl(15.0,17.4,t));
   const lift=Math.sin(Math.PI*ez(cl(24.0,27.2,t)));
   dent.position.set(0,lerp(2.2,0,seat)+2.0*lift+(1-show)*0.6,0);dent.rotation.set(0.18*(1-seat),spin,0);
-  dent.traverse(o=>{if(o.material){o.material.transparent=show<1;o.material.opacity=show;}});
+  dent.traverse(o=>{if(o.material){const tr=show<1;if(o.material.transparent!==tr){o.material.transparent=tr;o.material.needsUpdate=true;}o.material.opacity=show;}});
   const g1=0.55*cl(9.6,10.2,t)*(1-cl(12.8,13.6,t)),g2=0.55*cl(17.4,17.9,t)*(1-cl(19.0,19.8,t)),g3=0.4*cl(19.4,20.0,t)*(1-cl(22.2,22.9,t));
   const mats=new Set([...G1,...G2,...(Array.isArray(G3)?G3:[])]);mats.forEach(m=>m.emissiveIntensity=0);
   const sc=m=>m.metalness>0.5?1:0.35;G1.forEach(m=>m.emissiveIntensity+=g1*sc(m));G2.forEach(m=>m.emissiveIntensity+=g2*sc(m));
