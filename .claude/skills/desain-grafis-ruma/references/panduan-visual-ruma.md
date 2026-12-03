@@ -1,4 +1,4 @@
-# Panduan Visual Resmi — Ruma Dental
+# Panduan Visual Resmi: Ruma Dental
 
 Sumber: Canva "Panduan Visual Terpadu" (UPG Dental Care Hertasning | Ruma Dental | GrowWith),
 design `DAHbTZUHi_Q`, 29 halaman, **versi terbaru diambil 20 Nov 2026** (menggantikan `DAHbHommcvA` 17 Nov 2026). Yang disalin di sini **hanya bagian Ruma**

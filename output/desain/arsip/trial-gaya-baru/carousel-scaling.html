@@ -1,0 +1,116 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<!-- Carousel edukasi TRIAL gaya v2 "Ruma buatan tangan": "Scaling itu diapain aja, sih?" 7 slide 3:4.
+     Isi klinis = usulan, WAJIB divalidasi Pak Dir sebelum tayang.
+     Acuan: ADA (Oral Health Topics: Dental Cleaning / Scaling and Root Planing), skill dalamgigi (scaling tiap 6 bulan, divalidasi Pak Dir),
+     carousel UPG "habis scaling gigi terasa bercelah" (ucapan drg. Arham). Foto pasien tidak masuk repo. -->
+<style>
+@font-face{font-family:M;font-weight:400;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-400-normal.woff2)}
+@font-face{font-family:M;font-weight:500;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:M;font-weight:600;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-700-normal.woff2)}
+:root{--deep:#354B49;--turq:#28CDBD;--mint:#E8F8F6;--muted:#54665D;--kertas:#FFFDF8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#999;font-family:M,sans-serif;color:var(--deep)}
+.k{position:relative;width:1080px;height:1440px;overflow:hidden;background:var(--mint);margin-bottom:20px}
+.logo{position:absolute;top:70px;left:80px;height:72px;z-index:9}
+.no{position:absolute;right:80px;bottom:56px;font:500 26px M;color:var(--muted);z-index:9}
+.geser{position:absolute;right:80px;bottom:56px;font:600 28px M;z-index:9}
+.t{position:absolute;left:80px;font:700 92px/1.03 M;letter-spacing:-2.5px;z-index:5}
+.foto{position:absolute;background:#fff;padding:16px 16px 64px;box-shadow:0 18px 40px rgba(53,75,73,.18);z-index:2}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.foto i{position:absolute;left:0;right:0;bottom:20px;text-align:center;font:500 22px M;color:var(--muted);font-style:normal}
+.kartu{position:absolute;background:var(--kertas);border-radius:22px;padding:48px 56px;box-shadow:0 24px 50px rgba(53,75,73,.20);z-index:3}
+.kartu .lbl{font:600 26px M;color:var(--muted)}
+.kartu h2{font:700 58px/1.06 M;letter-spacing:-1px;margin-top:10px}
+.kartu p{font:400 36px/1.42 M;margin-top:22px}
+.kartu p b{font-weight:600}
+.coret{display:inline;background:linear-gradient(transparent 62%,rgba(40,205,189,.45) 62%,rgba(40,205,189,.45) 92%,transparent 92%)}
+.daun{position:absolute;z-index:1;fill:none;stroke:var(--deep);stroke-width:3;stroke-linecap:round;opacity:.35}
+</style></head><body>
+
+<template id="daun"><path d="M60 690 C110 520 150 360 250 40"/><path d="M100 560 C40 520 20 470 30 420 C80 440 110 490 100 560Z"/><path d="M128 450 C190 430 230 390 240 340 C190 345 145 390 128 450Z"/><path d="M160 330 C110 300 90 250 100 205 C145 225 170 275 160 330Z"/><path d="M195 220 C245 200 275 160 280 120 C235 125 205 165 195 220Z"/></template>
+
+<!-- 1 SAMPUL -->
+<section class="k" id="c1">
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="Ruma Dental">
+  <div class="t" style="top:220px;font-size:104px">Scaling itu<br>diapain aja,<br><span class="coret">sih?</span></div>
+  <div class="foto" style="left:250px;top:700px;width:720px;height:540px;transform:rotate(3deg)"><img src="foto/karang-kaca.jpg" style="object-position:50% 45%"><i>Karang gigi, terlihat dari kaca mulut</i></div>
+  <svg class="daun" data-daun style="left:-60px;top:760px" width="320" height="700" viewBox="0 0 320 700"><path d="M60 690 C110 520 150 360 250 40"/><path d="M100 560 C40 520 20 470 30 420 C80 440 110 490 100 560Z"/><path d="M128 450 C190 430 230 390 240 340 C190 345 145 390 128 450Z"/><path d="M160 330 C110 300 90 250 100 205 C145 225 170 275 160 330Z"/><path d="M195 220 C245 200 275 160 280 120 C235 125 205 165 195 220Z"/></svg>
+  <div class="geser">Geser →</div>
+</section>
+
+<!-- 2 DICEK -->
+<section class="k" id="c2">
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="">
+  <div class="foto" style="left:540px;top:200px;width:440px;height:560px;transform:rotate(4deg)"><img src="foto/ruma-11.jpg" style="object-position:40% 35%"></div>
+  <div class="t" style="top:230px;font-size:84px">1.<br>Dicek<br>dulu.</div>
+  <div class="kartu" style="left:80px;top:830px;width:860px;transform:rotate(-1.5deg)">
+    <p style="margin-top:0;font-size:40px">Dokter melihat di mana karang menempel dan bagaimana kondisi gusimu, lalu <b>menjelaskannya sebelum mulai</b>.</p>
+  </div>
+  <svg class="daun" style="left:-40px;top:1000px" width="320" height="700" viewBox="0 0 320 700"><path d="M60 690 C110 520 150 360 250 40"/><path d="M100 560 C40 520 20 470 30 420 C80 440 110 490 100 560Z"/><path d="M128 450 C190 430 230 390 240 340 C190 345 145 390 128 450Z"/><path d="M160 330 C110 300 90 250 100 205 C145 225 170 275 160 330Z"/><path d="M195 220 C245 200 275 160 280 120 C235 125 205 165 195 220Z"/></svg>
+  <div class="no">2 / 7</div>
+</section>
+
+<!-- 3 DIROTOKKAN -->
+<section class="k" id="c3">
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="">
+  <div class="t" style="top:230px;font-size:84px">2.<br>Karang<br>dirontokkan.</div>
+  <div class="foto" style="left:120px;top:640px;width:500px;height:620px;transform:rotate(-4deg)"><img src="foto/ruma-9768.jpg" style="object-position:50% 40%"></div>
+  <div class="kartu" style="left:560px;top:760px;width:440px;transform:rotate(2deg)">
+    <p style="margin-top:0;font-size:33px">Alat bergetar halus dengan semprotan air <b>merontokkan karang</b> yang tidak bisa hilang dengan sikat gigi.</p>
+  </div>
+  <div class="no">3 / 7</div>
+</section>
+
+<!-- 4 RASANYA -->
+<section class="k" id="c4">
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="">
+  <div class="t" style="top:230px">Rasanya<br><span class="coret">gimana?</span></div>
+  <div class="foto" style="left:470px;top:890px;width:500px;height:440px;transform:rotate(4deg)"><img src="foto/ruma-9.jpg" style="object-position:40% 55%"></div>
+  <div class="kartu" style="left:80px;top:500px;width:820px;transform:rotate(-1.5deg)">
+    <div class="lbl">Yang biasanya terasa</div>
+    <p><b>Getar dan bunyi mendesing</b> dari alat.</p>
+    <p><b>Ngilu sedikit</b>, terutama di gigi yang sensitif.</p>
+    <p>Butuh jeda? <b>Angkat tangan</b>, dokter akan berhenti sebentar.</p>
+  </div>
+  <svg class="daun" data-daun style="left:-40px;top:900px" width="320" height="700" viewBox="0 0 320 700"><path d="M60 690 C110 520 150 360 250 40"/><path d="M100 560 C40 520 20 470 30 420 C80 440 110 490 100 560Z"/><path d="M128 450 C190 430 230 390 240 340 C190 345 145 390 128 450Z"/><path d="M160 330 C110 300 90 250 100 205 C145 225 170 275 160 330Z"/><path d="M195 220 C245 200 275 160 280 120 C235 125 205 165 195 220Z"/></svg>
+  <div class="no">4 / 7</div>
+</section>
+
+<!-- 5 DIPOLES -->
+<section class="k" id="c5">
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="">
+  <div class="foto" style="left:560px;top:190px;width:420px;height:540px;transform:rotate(-3deg)"><img src="foto/ruma-9.jpg" style="object-position:45% 50%"></div>
+  <div class="t" style="top:230px;font-size:84px">3.<br>Dipoles.</div>
+  <div class="kartu" style="left:80px;top:820px;width:860px;transform:rotate(1.5deg)">
+    <p style="margin-top:0;font-size:40px">Permukaan gigi dihaluskan supaya <b>plak tidak mudah menempel lagi</b>, lalu kumur sampai bersih.</p>
+  </div>
+  <svg class="daun" style="left:-40px;top:1000px" width="320" height="700" viewBox="0 0 320 700"><path d="M60 690 C110 520 150 360 250 40"/><path d="M100 560 C40 520 20 470 30 420 C80 440 110 490 100 560Z"/><path d="M128 450 C190 430 230 390 240 340 C190 345 145 390 128 450Z"/><path d="M160 330 C110 300 90 250 100 205 C145 225 170 275 160 330Z"/><path d="M195 220 C245 200 275 160 280 120 C235 125 205 165 195 220Z"/></svg>
+  <div class="no">5 / 7</div>
+</section>
+
+<!-- 6 SESUDAHNYA -->
+<section class="k" id="c6">
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="">
+  <div class="t" style="top:230px">Sesudahnya,<br>wajar kalau:</div>
+  <div class="foto" style="left:110px;top:960px;width:480px;height:400px;transform:rotate(-3deg)"><img src="foto/ruma-11.jpg" style="object-position:40% 30%"></div>
+  <div class="kartu" style="left:80px;top:500px;width:900px;transform:rotate(1deg)">
+    <p style="margin-top:0"><b>Gusi sedikit berdarah</b> saat sikat gigi, beberapa hari.</p>
+    <p><b>Ngilu kena dingin</b>, biasanya hilang sendiri.</p>
+    <p><b>Sela gigi terasa renggang</b>, karena karang yang dulu mengisinya sudah tidak ada.</p>
+  </div>
+  <div class="no">6 / 7</div>
+</section>
+
+<!-- 7 PENUTUP -->
+<section class="k" id="c7">
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="">
+  <div class="foto" style="left:120px;top:210px;width:520px;height:600px;transform:rotate(-3deg)"><img src="foto/ruma-17.jpg" style="object-position:50% 55%"></div>
+  <div class="kartu" style="left:300px;top:760px;width:700px;transform:rotate(2deg)">
+    <div class="lbl">Ingat</div>
+    <h2>Scaling dianjurkan tiap 6 bulan.</h2>
+    <p>Simpan untuk nanti, atau tanya dulu lewat DM.</p>
+  </div>
+  <svg class="daun" data-daun style="left:-60px;top:860px" width="320" height="700" viewBox="0 0 320 700"><path d="M60 690 C110 520 150 360 250 40"/><path d="M100 560 C40 520 20 470 30 420 C80 440 110 490 100 560Z"/><path d="M128 450 C190 430 230 390 240 340 C190 345 145 390 128 450Z"/><path d="M160 330 C110 300 90 250 100 205 C145 225 170 275 160 330Z"/><path d="M195 220 C245 200 275 160 280 120 C235 125 205 165 195 220Z"/></svg>
+</section>
+</body></html>

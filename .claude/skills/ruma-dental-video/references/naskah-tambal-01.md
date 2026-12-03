@@ -1,4 +1,4 @@
-# Iklan Tambal Gigi v2 (BOFU, 50 detik) — papan gambar di-ACC, dirender
+# Iklan Tambal Gigi v2 (BOFU, 50 detik): papan gambar di-ACC, dirender
 
 **v2 (17 Nov 2026):** ilustrasi diganti potongan geraham gaya buku pelajaran (email/dentin/saraf berlabel, dua akar) karena v1 (kapsul) tidak dikenali Pak Dir. Garansi: narasi "Ada garansi setelah perawatan.", teks layar "Garansi / setelah perawatan", kartu "garansi setelah perawatan · dokter gigi". File `iklan-tambal-ruma-v2.mp4`, papan gambar `papan-gambar-tambal-v2.png`. Scene gigi: `produksi-video-klinik/scripts/molar.js` (m_hook, m_slice, m_paths, m_fill).
 

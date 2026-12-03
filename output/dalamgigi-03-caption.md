@@ -1,4 +1,5 @@
-# @dalamgigi #03 — Paket Unggah
+# @dalamgigi #03: Paket Unggah
+> Arsip. Emoji hiasan dan kalimat mutiara dibuang 2 Des 2026 (audit antislop 001 no. 17, 18).
 
 ## Caption Instagram
 Satu gigi dicabut, tapi yang ikut terdampak bisa tiga.
@@ -11,7 +12,7 @@ Yang bisa dilakukan:
 2. Kalau sudah hilang, isi celahnya dengan gigi pengganti
 3. Selama celah masih ada, bersihkan sela pakai benang atau sikat sela gigi
 
-Gigi itu kerja tim 🦷 Simpan, dan kirim ke yang lagi mikir "cabut aja deh".
+Simpan, dan kirim ke yang lagi mikir "cabut aja deh".
 
 #dalamgigi #faktagigi #kesehatangigi #cabutgigi #gigihilang #makassar
 

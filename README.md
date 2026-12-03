@@ -1,17 +1,24 @@
 # ruma-video
 
-Repo privat untuk produksi video Klinik Gigi Ruma Dental dan akun TOFU **@dalamgigi**.
+Konten Klinik Gigi Ruma Dental dan akun TOFU **@dalamgigi**: Reels, TikTok, iklan Meta, desain feed/story. Dikerjakan bersama Claude Code; skill dipilih otomatis oleh Claude.
 
-Buka sesi Claude Code dengan repo ini terpilih, maka skill di `.claude/skills/` otomatis aktif:
+## Cara memakai
+1. Buka Claude → **Code** → repo **ruma-video**. Sebut nama Anda (Dir atau nama staf).
+2. Ketik apa yang mau dibuat, mis. *"Ini footage drg. Ainun, bisa jadi konten apa?"*, *"Bikin poster promo scaling Ruma"*, *"Buat konten Dalam Gigi berikutnya"*.
+3. Brief → rancangan / papan gambar → **ACC** → video/desain jadi → thumbnail. Tidak ada render sebelum ACC. Tidak ada unggah otomatis.
 
-- `dalamgigi` — identitas akun, aturan isi, formula video, sampul, caption, rencana konten, log unggahan.
-- `ruma-dental-video` — identitas brand Ruma (warna, logo, suara narator, data resmi, aturan iklan).
-- `produksi-video-klinik` — teknik produksi (3D three.js, narasi ElevenLabs, SFX, audit 4 lapis + QC otomatis, teks kinetik, motion blur, paket kirim) + jalur baru: transkripsi lokal, video orang bicara, iklan caption kinetik + stiker, blur logo/data pasien.
-- `motion-klinik-gigi`: konsep cepat video UPG/Ruma/GrowWith (brief, storyboard, hook, prompt Canva/AI). Produksi tetap lewat skill brand.
-- `panduan-visual-terpadu`: aturan visual terkunci UPG, Ruma, GrowWith dari Canva.
+## Tiga prinsip kerja (keputusan Dir 2 Des 2026)
+Tidak terasa buatan AI · sedikit revisi · sesuai brief & style guide. Caranya ada di `.claude/skills/panduan-visual-terpadu/references/gerbang-mutu.md`.
 
-**Repo dipisah:** repo ini untuk Ruma + Dalam Gigi; UPG + GrowWith di repo `upg-video`. Skill bersama (`produksi-video-klinik`, `motion-klinik-gigi`, `panduan-visual-terpadu`, `antislop` x3, daftar di `.claude/skill-bersama.txt`) ada utuh di kedua repo; setelah diubah jalankan `bash .claude/scripts/skill-bersama.sh kirim`. Unduh semua skill: `bash .claude/scripts/skill-bersama.sh zip` → `dist/skill-ruma-video-lengkap.zip`.
-- `desain-grafis-ruma` — poster/desain statis feed & story sesuai panduan resmi Canva (Neue Montreal + Montserrat sejak 20 Nov 2026, Deep Teal/Turquoise).
-- `antislop`, `antislop-ui`, `antislop-copywriting` — filter anti-AI-slop (v3.2.32, MIT) untuk semua visual dan teks Ruma & UPG. Mode default **during**; "audit pakai antislop" = mode **after**. Ikut tersinkron ke sesi repo `upg-video`.
+## File penting
+| File | Isi |
+|---|---|
+| `.claude/skills/ruma-dental-video/references/aturan-berlaku.md` | **Satu sumber kebenaran Ruma** (palet, huruf, logo, editing, penutup, privasi, ACC, 10 penyebab revisi). Menang bila ada file lain yang bertentangan |
+| `.claude/skills/ruma-dental-video/` | Identitas & data resmi Ruma (§4), pilar konten, contoh acuan, catatan pembelajaran |
+| `.claude/skills/desain-grafis-ruma/` | Desain grafis statis Ruma (feed 4:5, story) |
+| `.claude/skills/dalamgigi/` | Akun @dalamgigi (format 3D sendiri, bagian 00 = alur berlaku) |
+| `.claude/skills/panduan-visual-terpadu/` | Panduan visual terkunci UPG · Ruma · GrowWith, peta skill, alur kerja tim, gerbang mutu |
+| `output/` | Arsip sampul & caption @dalamgigi #02–#06 dan poster bleaching/tambal final (20 Nov 2026) |
+| `MULAI-DI-SINI.md`, `PANDUAN-KOLABORATOR.md` | Panduan staf baru dan panduan Dir untuk tim |
 
-Perintah cepat: "Buat konten Dalam Gigi #04" (atau "gas #04"). Indeks skrip: `.claude/skills/produksi-video-klinik/scripts/README.md`.
+Repo dipisah: Ruma + @dalamgigi di sini; UPG + GrowWith di `upg-video`. Skill bersama (daftar `.claude/skill-bersama.txt`) identik di kedua repo, disamakan dengan `bash .claude/scripts/skill-bersama.sh kirim`. Unduh semua skill: `bash .claude/scripts/skill-bersama.sh zip`.

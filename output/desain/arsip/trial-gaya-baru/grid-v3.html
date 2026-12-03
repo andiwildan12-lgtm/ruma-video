@@ -1,0 +1,122 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<!-- TRIAL v3 (2 Des 2026): meniru komposisi referensi grid kafe sedekat mungkin, dengan identitas Ruma.
+     - Objek dipotong bersih (rembg) dari foto Ruma, melayang di latar polos Soft Grey #F4F5F4 + bayangan lembut.
+     - Judul sangat besar 2-4 kata, satu baris kecil berjarak lebar, hampir tanpa paragraf.
+     - Foto penuh sinematik dengan teks besar menimpa foto.
+     - Aksen: setengah lingkaran Turquoise besar di tepi (kalem). Harga dalam kurung tipis "( Rp200rb )".
+     - Logo kecil di tengah atas. Ukuran 3:4 (1080x1440). Font Montserrat (pengganti Neue Montreal). -->
+<style>
+@font-face{font-family:M;font-weight:400;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-400-normal.woff2)}
+@font-face{font-family:M;font-weight:500;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:M;font-weight:600;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(../../../.claude/skills/desain-grafis-ruma/assets/fonts/montserrat-latin-700-normal.woff2)}
+:root{--deep:#354B49;--turq:#28CDBD;--soft:#F4F5F4;--muted:#54665D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#999;font-family:M,sans-serif;color:var(--deep)}
+.k{position:relative;width:1080px;height:1440px;overflow:hidden;background:var(--soft);margin-bottom:20px}
+.logo{position:absolute;top:70px;left:50%;transform:translateX(-50%);height:80px;z-index:9}
+.putihlogo{filter:brightness(0) invert(1)}
+.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.lap{position:absolute;inset:0}
+.bul{position:absolute;width:420px;height:420px;border-radius:50%;background:var(--turq);z-index:1}
+.obj{position:absolute;z-index:3;filter:drop-shadow(0 40px 40px rgba(53,75,73,.22))}
+.t{position:absolute;z-index:5;font-weight:700;letter-spacing:-2px;line-height:1.02}
+.w{color:#fff}
+.sp{position:absolute;z-index:5;font-size:28px;font-weight:500;word-spacing:38px}
+.sm{position:absolute;z-index:5;font-size:28px;line-height:1.4}
+.hrg{font-weight:600;font-size:44px;letter-spacing:0}
+.hrg::before{content:"( ";font-weight:400}.hrg::after{content:" )";font-weight:400}
+</style></head><body>
+
+<!-- 1 Foto penuh, judul besar atas, baris kecil berjarak (ref: A Daily Ritual) -->
+<section class="k" id="g1">
+  <img class="bg" src="foto/ruma-17.jpg" style="object-position:50% 70%">
+  <div class="lap" style="background:linear-gradient(to bottom,rgba(20,28,26,.72),rgba(20,28,26,.25) 45%,rgba(20,28,26,.55))"></div>
+  <img class="logo putihlogo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="Ruma Dental">
+  <div class="t w" style="left:0;right:0;top:250px;text-align:center;font-size:104px">Tempat Nyaman,<br>Senyum Tenang.</div>
+  <div class="sp w" style="left:0;right:0;top:520px;text-align:center">Bersih. Nyaman. Dijelaskan.</div>
+  <div class="sm w" style="left:0;right:0;bottom:90px;text-align:center">Klinik Gigi Ruma Dental, Makassar.</div>
+</section>
+
+<!-- 2 Objek tunggal + harga dalam kurung + judul membelah objek (ref: Your New Usual) -->
+<section class="k" id="g2">
+  <div class="bul" style="right:-230px;top:180px"></div>
+  <div class="bul" style="left:-260px;bottom:120px"></div>
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="">
+  <div class="sm" style="left:0;right:0;top:250px;text-align:center;font-size:36px;font-weight:500">Bleaching</div>
+  <img class="obj" src="foto/obj-shade.png" style="left:150px;top:360px;width:800px">
+  <div class="hrg" style="position:absolute;right:90px;top:360px;z-index:5">Rp1,53jt</div>
+  <div class="t" style="left:70px;top:900px;font-size:108px">Lebih</div>
+  <div class="t" style="right:70px;top:900px;font-size:108px">Cerah.</div>
+  <div class="sm" style="left:0;right:0;top:1100px;text-align:center">Sudah termasuk scaling.</div>
+  <div class="sm" style="left:0;right:0;top:1200px;text-align:center;font-size:24px;color:var(--muted)">Cek warna gigimu dulu, lalu kami jelaskan.</div>
+</section>
+
+<!-- 3 Foto penuh tangan + judul kapital bertumpuk (ref: WE ARE OPEN) -->
+<section class="k" id="g3">
+  <img class="bg" src="foto/ruma-4331.jpg" style="object-position:60% 100%;transform:scale(1.9);transform-origin:62% 92%">
+  <div class="lap" style="background:linear-gradient(to right,rgba(20,28,26,.7),rgba(20,28,26,.05) 70%)"></div>
+  <img class="logo putihlogo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="" style="left:80px;transform:none">
+  <div class="t w" style="left:80px;top:300px;font-size:120px;letter-spacing:-3px">CEK<br>DULU,<br>BARU<br>MULAI.</div>
+  <div class="t w" style="right:80px;bottom:120px;font-size:64px;text-align:right;letter-spacing:-1px">Konsultasi<br>dengan dokter gigi.</div>
+</section>
+
+<!-- 4 Dua objek + dua harga + judul (ref: A little something on the side) -->
+<section class="k" id="g4">
+  <div class="bul" style="right:-250px;top:120px"></div>
+  <div class="bul" style="left:-300px;bottom:-120px"></div>
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="">
+  <div class="sm" style="left:90px;top:300px;font-weight:500">Scaling<br><span class="hrg">Rp200rb</span></div>
+  <img class="obj" src="foto/obj-kursi.png" style="left:40px;top:440px;width:520px">
+  <div class="t" style="left:560px;top:300px;font-size:84px">Bersih<br>dulu,<br>baru<br>cerah.</div>
+  <img class="obj" src="foto/obj-shade.png" style="left:520px;top:780px;width:500px">
+  <div class="sm" style="left:680px;top:1170px;font-weight:500;text-align:center">Bleaching<br><span class="hrg">Rp1,53jt</span></div>
+  <div class="sm" style="left:90px;bottom:90px;font-size:24px">Harga promo, kuota terbatas. Chat admin 0898-7735-463.</div>
+</section>
+
+<!-- 5 Foto penuh tengah, teks besar diapit atap (ref: Good coffee. Thoughtful Moments.) -->
+<section class="k" id="g5">
+  <img class="bg" src="foto/ruma-13.jpg" style="object-position:50% 40%">
+  <div class="lap" style="background:rgba(20,28,26,.45)"></div>
+  <svg style="position:absolute;left:140px;top:430px;z-index:4" width="800" height="200" viewBox="0 0 800 200"><path d="M40 190 L400 30 L760 190" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <div class="t w" style="left:0;right:0;top:650px;text-align:center;font-size:104px">Tempat Nyaman<br>untuk Kembali<br>Tersenyum.</div>
+</section>
+
+<!-- 6 Tangan memegang objek + judul kanan + strip foto bawah (ref: Better Together) -->
+<section class="k" id="g6">
+  <div class="bul" style="right:-250px;top:860px;z-index:1"></div>
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="" style="left:80px;transform:none">
+  <img class="obj" src="foto/obj-shade.png" style="left:-60px;top:330px;width:700px;transform:rotate(-8deg)">
+  <div class="t" style="left:600px;top:300px;font-size:88px">Warna<br>Gigimu,<br>Dicek<br>Dulu.</div>
+  <div class="sm" style="left:600px;top:760px;font-size:28px;color:var(--muted)">Sebelum bleaching, dokter mencocokkan warna gigimu dengan panduan warna.</div>
+  <div style="position:absolute;left:0;right:0;bottom:0;height:380px;overflow:hidden;z-index:2"><img class="bg" src="foto/ruma-17.jpg" style="object-position:50% 88%"></div>
+</section>
+
+<!-- 7 Foto makro + teks raksasa (ref: It's time to get some coffee) -->
+<section class="k" id="g7">
+  <img class="bg" src="foto/ruma-12.jpg" style="object-position:58% 80%;transform:scale(1.6);transform-origin:58% 80%">
+  <div class="lap" style="background:rgba(10,20,40,.35)"></div>
+  <div class="t" style="left:70px;right:70px;top:300px;font-size:170px;letter-spacing:-6px;line-height:.98;color:#E8F8F6">Waktunya cerah lagi.</div>
+  <img class="logo putihlogo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="" style="top:auto;bottom:80px">
+</section>
+
+<!-- 8 Objek tunggal, judul kiri atas, nama + harga kanan bawah (ref: A Little Coffee Moment) -->
+<section class="k" id="g8">
+  <div class="bul" style="right:-250px;top:200px"></div>
+  <div class="bul" style="left:-280px;bottom:-60px"></div>
+  <img class="logo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="">
+  <div class="t" style="left:90px;top:280px;font-size:100px">Ruang<br>Periksa<br>yang Tenang.</div>
+  <img class="obj" src="foto/obj-kursi.png" style="left:240px;top:640px;width:640px">
+  <div class="sm" style="right:90px;bottom:110px;text-align:right;font-weight:500;font-size:34px">Scaling<br><span class="hrg">Rp200rb</span></div>
+</section>
+
+<!-- 9 Foto close tindakan + judul terbelah (ref: Every Drop Matters) -->
+<section class="k" id="g9">
+  <img class="bg" src="foto/ruma-9.jpg" style="object-position:50% 55%">
+  <div class="lap" style="background:linear-gradient(to bottom,rgba(20,28,26,.2),rgba(20,28,26,.55))"></div>
+  <div class="t w" style="left:80px;top:860px;font-size:100px">Setiap Detail.</div>
+  <div class="t w" style="right:80px;top:1070px;font-size:100px;text-align:right">Diperhatikan.</div>
+  <div class="sm w" style="right:80px;top:1190px;text-align:right">Dikerjakan langsung oleh dokter gigi.</div>
+  <img class="logo putihlogo" src="../../../.claude/skills/ruma-dental-video/assets/card_logo.png" alt="" style="top:auto;bottom:80px">
+</section>
+</body></html>
