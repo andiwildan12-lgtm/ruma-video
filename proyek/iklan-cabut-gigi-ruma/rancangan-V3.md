@@ -11,3 +11,11 @@ Klip 3010 tetap dipakai di detik 7,2–9,1 ("Datang ke Ruma Dental"). Klip 0151 
 
 ## Naskah narasi
 Tidak berubah dari V2.
+
+## Storyboard
+Sama dengan V2, kecuali dua baris ini (isi sama dengan poin 1 dan 2 di atas):
+
+| Dtk | Narasi | Footage | Teks layar |
+|---|---|---|---|
+| 0–5,2 | Pertama kali mau cabut gigi? Penasaran prosesnya kayak gimana? Yuk, ikut lihat. | **0147 → 0143b (tindakan)** | tetap |
+| 24,4–27,8 | …dan berapa biayanya, sebelum tindakan. | **0152 (bagian 5,0 dtk)** | tetap |
