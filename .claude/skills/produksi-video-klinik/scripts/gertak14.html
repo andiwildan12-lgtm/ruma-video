@@ -39,19 +39,49 @@ canvas{display:block}
 <script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
 </head><body><div id="wrap"><div id="ov">
 <svg id="room" viewBox="0 0 1080 1920" style="position:absolute;left:0;top:0;width:1080px;height:1920px;display:none">
+<defs>
+ <linearGradient id="skG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E2B48E"/><stop offset="1" stop-color="#C99470"/></linearGradient>
+ <linearGradient id="blG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E6DDCD"/><stop offset="1" stop-color="#CFC3AF"/></linearGradient>
+</defs>
 <rect id="rbg" x="0" y="0" width="1080" height="1920" fill="#F4EFE6"/>
-<rect id="bedf" x="0" y="1000" width="1080" height="120" fill="#E3D9C9"/><rect id="bedl" x="0" y="1000" width="1080" height="10" fill="#D6CAB6"/>
-<g id="sc" transform="translate(-170 -580) scale(1.7)"><g id="pB" transform="translate(-95,-75)">
- <path id="pBp" d="M140 1000 C118 948 160 925 230 928 L470 935 C522 938 540 968 522 1000 Z" fill="#F1E6D6"/>
- <g id="pBh"><path id="pBs" d="M381 815 C395 818 404 824 407 834 C414 832 424 828 431 829 C437 831 436 838 432 843 L428 852 C436 856 438 862 432 866 C438 870 440 878 434 882 C440 890 438 902 426 906 C416 910 410 912 405 918 C408 935 415 950 425 970 L295 968 A 95 85 0 1 1 381 815 Z" fill="#6E8C88"/></g>
- <path id="pBb" d="M410 1000 C412 935 450 905 520 900 C620 892 700 905 780 910 C860 915 900 885 960 883 C1020 881 1060 895 1100 895 L1100 1000 Z" fill="#CFC3B0"/>
-</g>
+<g id="sc" transform="translate(-170 -580) scale(1.7)">
+<rect id="bedf" x="0" y="1000" width="1200" height="200" fill="#E3D9C9"/><rect id="bedl" x="0" y="1000" width="1200" height="8" fill="#D6CAB6"/>
+<g transform="translate(-40,-115)"><g id="pB">
+ <path id="pBp1" d="M130 1000 C108 945 150 918 225 921 L470 930 C524 933 545 966 525 1000 Z" fill="#FBF6EC"/><path id="pBp2" d="M130 1000 C108 945 150 918 225 921 L470 930 C524 933 545 966 525 1000 Z" fill="#CDEBE6"/>
+ <path d="M150 990 C200 975 420 978 520 990" stroke="#E7DFD0" stroke-width="5" fill="none"/>
+ <g id="pBh">
+  <path class="sk" d="M381 815 C395 818 404 824 407 834 C414 832 424 828 431 829 C437 831 436 838 432 843 L428 852 C436 856 438 862 432 866 C438 870 440 878 434 882 C440 890 438 902 426 906 C416 910 410 912 405 918 C408 935 415 950 425 970 L295 968 A 95 85 0 1 1 381 815 Z" fill="url(#skG)"/>
+  <path d="M424 872 C428 873 431 873 434 872" stroke="#A86C55" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M300 960 C260 975 200 985 160 975 C190 960 220 945 240 930 Z" fill="#3A2A24"/><path class="hr" d="M392 812 C372 786 318 772 270 790 C226 808 214 862 226 904 C236 938 262 958 296 968 L318 968 C318 946 322 924 332 906 C330 892 334 874 346 862 C354 846 366 832 392 812 Z" fill="#3A2A24"/>
+  <path d="M392 812 C384 822 372 828 362 832" stroke="#3A2A24" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <ellipse cx="350" cy="884" rx="13" ry="20" fill="#CF9A74" transform="rotate(-15 350 884)"/>
+  <path d="M347 874 C355 878 356 890 349 895" stroke="#B07A58" stroke-width="3" fill="none"/>
+ </g>
+ <path d="M150 1000 C210 982 420 984 515 1000 Z" fill="#F3EBDD"/><g id="pBb"><path class="sh" d="M395 1000 C392 945 420 915 470 908 C520 902 560 915 580 940 L590 1000 Z" fill="#D9A35B"/>
+ <path class="bl" d="M470 1000 C480 950 520 930 580 925 C660 918 720 930 790 934 C860 938 900 905 960 902 C1020 899 1060 912 1100 912 L1100 1000 Z" fill="url(#blG)"/>
+ <path d="M600 960 C660 950 720 962 760 958 M820 960 C880 945 930 930 990 935" stroke="#C3B6A0" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <path class="arm" d="M470 930 C500 940 560 948 620 940 C650 936 676 936 690 944 C700 950 696 962 684 963 C660 964 640 958 620 962 C560 972 500 968 462 955 Z" fill="url(#skG)"/>
+ <path class="slv" d="M455 925 C480 930 505 936 525 940 L522 965 C500 962 478 958 458 952 Z" fill="#D9A35B"/>
+</g></g></g>
 <g id="pA">
- <path id="pAp1" d="M140 1000 C118 948 160 925 230 928 L470 935 C522 938 540 968 522 1000 Z" fill="#FBF6EC"/>
- <path id="pAp2" d="M140 1000 C118 948 160 925 230 928 L470 935 C522 938 540 968 522 1000 Z" fill="#CDEBE6"/>
- <g id="pAh"><path id="pAs" d="M381 815 C395 818 404 824 407 834 C414 832 424 828 431 829 C437 831 436 838 432 843 L428 852 C436 856 438 862 432 866 C438 870 440 878 434 882 C440 890 438 902 426 906 C416 910 410 912 405 918 C408 935 415 950 425 970 L295 968 A 95 85 0 1 1 381 815 Z" fill="#2F4A47"/></g>
- <path id="pAb" d="M410 1000 C412 935 450 905 520 900 C620 892 700 905 780 910 C860 915 900 885 960 883 C1020 881 1060 895 1100 895 L1100 1000 Z" fill="#D9CFBF"/>
+ <path id="pAp1" d="M130 1000 C108 945 150 918 225 921 L470 930 C524 933 545 966 525 1000 Z" fill="#FBF6EC"/><path id="pAp2" d="M130 1000 C108 945 150 918 225 921 L470 930 C524 933 545 966 525 1000 Z" fill="#CDEBE6"/>
+ <path d="M150 990 C200 975 420 978 520 990" stroke="#E7DFD0" stroke-width="5" fill="none"/>
+ <g id="pAh">
+  <path class="sk" d="M381 815 C395 818 404 824 407 834 C414 832 424 828 431 829 C437 831 436 838 432 843 L428 852 C436 856 438 862 432 866 C438 870 440 878 434 882 C440 890 438 902 426 906 C416 910 410 912 405 918 C408 935 415 950 425 970 L295 968 A 95 85 0 1 1 381 815 Z" fill="url(#skG)"/>
+  <path d="M424 872 C428 873 431 873 434 872" stroke="#A86C55" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path class="hr" d="M392 812 C372 786 318 772 270 790 C226 808 214 862 226 904 C236 938 262 958 296 968 L318 968 C318 946 322 924 332 906 C330 892 334 874 346 862 C354 846 366 832 392 812 Z" fill="#2B2320"/>
+  <path d="M392 812 C384 822 372 828 362 832" stroke="#2B2320" stroke-width="10" fill="none" stroke-linecap="round"/>
+  <ellipse cx="350" cy="884" rx="13" ry="20" fill="#CF9A74" transform="rotate(-15 350 884)"/>
+  <path d="M347 874 C355 878 356 890 349 895" stroke="#B07A58" stroke-width="3" fill="none"/>
+ </g>
+ <path d="M150 1000 C210 982 420 984 515 1000 Z" fill="#F3EBDD"/><g id="pAb"><path class="sh" d="M395 1000 C392 945 420 915 470 908 C520 902 560 915 580 940 L590 1000 Z" fill="#5FA9A0"/>
+ <path class="bl" d="M470 1000 C480 950 520 930 580 925 C660 918 720 930 790 934 C860 938 900 905 960 902 C1020 899 1060 912 1100 912 L1100 1000 Z" fill="url(#blG)"/>
+ <path d="M600 960 C660 950 720 962 760 958 M820 960 C880 945 930 930 990 935" stroke="#C3B6A0" stroke-width="4" fill="none" stroke-linecap="round"/>
+ <path class="arm" d="M470 930 C500 940 560 948 620 940 C650 936 676 936 690 944 C700 950 696 962 684 963 C660 964 640 958 620 962 C560 972 500 968 462 955 Z" fill="url(#skG)"/>
+ <path class="slv" d="M455 925 C480 930 505 936 525 940 L522 965 C500 962 478 958 458 952 Z" fill="#5FA9A0"/>
 </g></g>
+</g>
+<rect id="nightT" x="0" y="0" width="1080" height="1920" fill="#0B3B38" opacity="0"/>
 </svg>
 <div id="hook"><div class="a">BANGUN PAGI<br>RAHANG PEGAL?</div><div class="b">Bukan salah bantal.</div></div>
 <div id="stamp"><svg viewBox="0 0 100 100"><path id="stx" d="M28 28 L72 72 M72 28 L28 72" stroke="#C94A4F" stroke-width="11" stroke-linecap="round" fill="none"/></svg></div>
@@ -287,16 +317,16 @@ window.render=function(T){
   // ---- overlays ----
   const room=$('room');room.style.display=PIL?'block':'none';
   if(PIL){const nt=NIGHT;$('rbg').setAttribute('fill',nt?'#0B3B38':'#F4EFE6');$('bedf').setAttribute('fill',nt?'#123F3B':'#E3D9C9');$('bedl').setAttribute('fill',nt?'#1A4A45':'#D6CAB6');
-    $('pAs').setAttribute('fill',nt?'#A9CFC8':'#2F4A47');$('pAb').setAttribute('fill',nt?'#2F6A63':'#D9CFBF');$('pBs').setAttribute('fill',nt?'#6FA39B':'#6E8C88');$('pBb').setAttribute('fill',nt?'#245751':'#CFC3B0');
-    const two=T>=K.tahu&&T<K.periksa;$('pB').style.display=two?'block':'none';
+    $('nightT').setAttribute('opacity',nt?0.38:0);
+    const two=T>=K.tahu&&T<K.periksa;$('pB').parentNode.style.display=two?'block':'none';$('pBp2').style.display='none';
     const newP=T>=K.ganti+0.5&&T<K.bantal;let lift=0,sw=0,dk=1;
     if(T>=K.pagi&&T<K.bulan){lift=ease(P(T,K.ganti-0.2,0.5))*(1-ease(P(T,K.ganti+1.3,0.5)));sw=ease(P(T,K.ganti+0.2,0.6));dk=back(P(T,K.ganti+0.6,0.6));}
-    $('pAh').setAttribute('transform',`translate(${-20*lift} ${-70*lift}) rotate(${12*lift} 415 960)`);
+    $('pAh').setAttribute('transform',`translate(${10*lift} ${-45*lift}) rotate(${10*lift} 415 960)`);
     $('pAp1').style.display=(T>=K.ganti+0.8&&T<K.bantal)?'none':'block';$('pAp1').setAttribute('transform',`translate(${-500*sw} ${-120*sw}) rotate(${-25*sw} 330 960)`);
     $('pAp2').style.display=(T>=K.ganti+0.5&&T<K.bantal)?'block':'none';$('pAp2').setAttribute('transform',`translate(0 ${-700*(1-dk)})`);
-    {const up=two?ease(P(T,K.krek+0.4,0.6)):0;$('pBh').setAttribute('transform',`rotate(${-30*up} 415 960)`);}
+    {const up=two?ease(P(T,K.krek+0.4,0.6)):0;$('pBh').setAttribute('transform',`translate(0 ${-25*up}) rotate(${8*up} 415 960)`);}
     // breathing
-    const br=Math.sin(T*2.2)*3;$('pAb').setAttribute('transform',`translate(0 ${br*(lift>0?0:1)})`);}
+    const br=Math.sin(T*2.2)*2.5;$('pAb').setAttribute('transform',`translate(0 ${br*(1-lift)-30*lift})`);$('pBb').setAttribute('transform',`translate(0 ${Math.sin(T*2.0+1)*2.5})`);}
   let blur=0;hook.style.display='none';stamp.style.display='none';wk.style.display='none';bigt.style.display='none';cta.style.display='none';fol.style.display='none';q.style.display='none';
   stamp.style.left='391px';stamp.style.top='880px';
   if(T<K.malam){hook.style.display='block';hook.querySelector('.b').style.opacity=P(T,K.bukan,0.2);
@@ -310,7 +340,7 @@ window.render=function(T){
   const mol=s=>{const t=teeth.find(u=>u.side===s&&u.k===6);return scr(V(t.p.x,0.9,t.p.z));};
   if(T>=K.gigi&&T<K.pagi)krek(T,[mol(-1),mol(1),scr(V(F.x,0.4,F.z))].map((p,i)=>[p[0]+(i==2?0:0),p[1]-170+(i==2?260:0)]),K.gigi);
   else if(T>=K.krek&&T<K.periksa){krek(T,[[720,860],[810,760],[690,670]],K.krek);
-    q.style.display='block';q.style.left='250px';q.style.top='640px';q.style.transform=`translate(-50%,-50%) scale(${0.6+0.4*back(P(T,K.krek+0.6,0.4))})`;q.style.opacity=P(T,K.krek+0.6,0.1);}
+    q.style.display='block';q.style.left='272px';q.style.top='560px';q.style.transform=`translate(-50%,-50%) scale(${0.6+0.4*back(P(T,K.krek+0.6,0.4))})`;q.style.opacity=P(T,K.krek+0.6,0.1);}
   else if(T>=K.lembur&&T<K.cta)krek(T,[mol(-1),mol(1),null].map(p=>p&&[p[0],p[1]-170]),K.lembur+0.4);
   else kr.forEach(e=>e.style.display='none');
   tg.forEach(e=>e.style.display='none');
