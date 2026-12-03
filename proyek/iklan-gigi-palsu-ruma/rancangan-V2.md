@@ -19,7 +19,7 @@ Bagian V1 yang sudah di-ACC tidak diubah: hook, suara asli dokter, "diperiksa du
   - implan: menempel tetap, akar buatan ditanam di tulang rahang
 - Tetap tanpa harga.
 
-## Narasi
+## Naskah narasi
 - Narasi V1 dipakai lagi.
 - **Tambahan baru** (Ricky, ±260 karakter): "Pilihan gigi palsunya ada beberapa. Ada gigi palsu lepasan, yang bisa dilepas dan dipasang sendiri. Ada gigi palsu jembatan, yang menempel tetap dan disangga gigi di sebelahnya. Ada juga implan, akar buatannya ditanam di tulang rahang, jadi menempel tetap."
 - **Fasilitas:** kalimat Ricky "Dirawat di ruang yang tenang dan bersih." diambil dari narasi iklan behel V3 (suara dan nada sama, tanpa biaya kredit).
