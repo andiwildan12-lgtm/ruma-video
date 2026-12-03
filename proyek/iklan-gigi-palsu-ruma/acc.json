@@ -1,10 +1,10 @@
 {
   "status": "ACC_PRODUKSI",
-  "version": "V3",
-  "draft_file": "rancangan-V3.md",
-  "draft_sha256": "5cf5035da4a1e6d3f2ff4ee295ce78e5ff336e4d3a7b7d6980aeec7945e70a99",
+  "version": "V4",
+  "draft_file": "rancangan-V4.md",
+  "draft_sha256": "da5f123182f94113f8579295a7f71d802f6e47d2f6cc7d992485df513786ca77",
   "acc_by": "Dwi",
-  "user_message": "acc rancangan v3",
-  "scope": "Produksi video sesuai rancangan V3 (tidak termasuk unggah media sosial)",
-  "recorded_at": "2026-12-03T03:52:46+00:00"
+  "user_message": "acc rancangan v4",
+  "scope": "Rancangan V4: ajakan sebelum kartu jenis + pita lebih awal, ruang tunggu ditambah",
+  "recorded_at": "2026-12-03T04:12:21+00:00"
 }
