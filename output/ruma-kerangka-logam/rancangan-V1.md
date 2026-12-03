@@ -42,6 +42,9 @@ Asumsi: "kerangka logam" = **gigi tiruan sebagian lepasan kerangka logam**; form
 ## Koreksi Pak Dir (3 Des 2026)
 *"Itu setauku kerangka logam, dia itu full ada pegangannya juga di gigi regio sebelahnya"* → model diganti lengkung rahang penuh: batang lingual menyeberang di belakang gigi depan ke sisi seberang, cengkeram di 4 gigi (P1 & M2 kanan di sisi ompong, P2 & M1 kiri di sisi seberang).
 
+## Penyesuaian dari foto referensi Pak Dir (3 Des 2026)
+Cengkeram dibuat rapat melingkari sisi luar gigi (bukan lingkaran besar), sandaran logam pipih di atas gigi, batang lingual diganti pelat logam pipih yang menempel di lereng gusi sisi lidah.
+
 ## Catatan
 - **"Paling bagus" tidak dipakai di video.** Klaim superlatif dilarang untuk fasilitas kesehatan; keunggulan ditulis sebagai perbandingan dengan gigi tiruan plastik (akrilik) biasa.
 - Isi klinis (lebih ringan, tidak mudah patah, stabil, gigi asli tidak banyak diasah) **[VALIDASI DOKTER]**.

@@ -145,19 +145,34 @@ const saddle=new THREE.Mesh(archBand(gth[0]-gw,gth[1]+gw,0.32,0.62,0.0),acrMat);
 gone.forEach(t=>{const g=t.g.clone(true);g.visible=true;g.position.y+=0.03;dent.add(g);});
 // batang lingual: dari sisi ompong melewati belakang gigi depan sampai sisi seberang
 const tR=tOf(-1,6),tL=tOf(1,5);const thR=thOf(tR.p),thL=thOf(tL.p);
-{const pts=[];for(let i=0;i<=40;i++){const th=thR+(thL-thR)*i/40;const c=pt(th);pts.push(c.clone().addScaledVector(outOf(c),-0.78).setY(-0.02));}
- const bar=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),160,0.085,16,false),metalMat);bar.scale.y=1.0;bar.castShadow=true;dent.add(bar);metal.push(bar);}
+// pelat lingual pipih yang menempel di lereng gusi sisi lidah (seperti foto referensi Pak Dir)
+const plateMat=metalMat.clone();plateMat.side=THREE.DoubleSide;plateMat.roughness=0.42;plateMat.metalness=0.85;plateMat.envMapIntensity=1.8;metal.length=0;
+const gumY=av=>av<=1?0.2*Math.pow(Math.max(0,1-Math.pow(av,6)),0.35)+0.02*(1-av):-(av-1)*1.4;
+{const NS=200,NV=8,pos=[],idx=[];
+ for(let i=0;i<=NS;i++){const th=thR+(thL-thR)*i/NS;const c=pt(th);const n=outOf(c);
+   for(let j=0;j<=NV;j++){const av=0.8+0.42*j/NV;const p=c.clone().addScaledVector(n,-av*0.72);pos.push(p.x,gumY(av)+0.05,p.z);}}
+ for(let i=0;i<NS;i++)for(let j=0;j<NV;j++){const a=i*(NV+1)+j,b=a+1,c=a+NV+1,d=c+1;idx.push(a,c,b,b,c,d);}
+ const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));g.setIndex(idx);g.computeVertexNormals();
+ const plate=new THREE.Mesh(g,plateMat);plate.castShadow=true;dent.add(plate);
+ // tepi atas pelat dibulatkan
+ const edge=[];for(let i=0;i<=60;i++){const th=thR+(thL-thR)*i/60;const c=pt(th);edge.push(c.clone().addScaledVector(outOf(c),-0.8*0.72).setY(gumY(0.8)+0.05));}
+ const e=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(edge),160,0.035,10,false),metalMat);dent.add(e);}
+const allMetal=[metalMat,plateMat];
 function cyl(a,b,r){const d=b.clone().sub(a);const m=new THREE.Mesh(new THREE.CylinderGeometry(r,r,d.length(),12),metalMat);m.position.copy(a).add(b).multiplyScalar(0.5);m.quaternion.setFromUnitVectors(V(0,1,0),d.clone().normalize());m.castShadow=true;dent.add(m);metal.push(m);return m;}
 // cengkeram: memeluk sisi luar gigi asli, di sisi ompong DAN sisi seberang
 const clasps=[];
+const se=a=>1/Math.pow(Math.pow(Math.abs(Math.cos(a)),3)+Math.pow(Math.abs(Math.sin(a)),3),1/3);
 [[-1,3],[-1,6],[1,4],[1,5]].forEach(([side,k])=>{const t=tOf(side,k);const n=outOf(t.p);const tan=V(n.z,0,-n.x);
-  const R=Math.max(t.d,t.w)/2+0.05,yC=t.h*0.42,top=t.h*0.78;
-  const crv=[];for(let i=0;i<=30;i++){const a=-1.05*Math.PI/2+1.05*Math.PI*i/30;crv.push(t.p.clone().addScaledVector(n,R*Math.cos(a)).addScaledVector(tan,R*Math.sin(a)).setY(yC+0.04*Math.sin(Math.PI*i/30)));}
-  const cm=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(crv),60,0.045,12,false),metalMat);cm.castShadow=true;dent.add(cm);metal.push(cm);clasps.push({t,cm,n});
-  // sandaran di atas gigi + penghubung ke batang lingual
-  const rest=new THREE.Mesh(new THREE.SphereGeometry(0.15,20,14),metalMat);rest.scale.set(1,0.35,1);rest.position.copy(t.p).addScaledVector(n,-0.12).setY(top);dent.add(rest);metal.push(rest);
-  const lingTop=t.p.clone().addScaledVector(n,-R).setY(yC);const barP=t.p.clone().addScaledVector(n,-0.78).setY(-0.02);
-  cyl(barP,lingTop,0.06);cyl(lingTop,rest.position.clone(),0.05);});
+  const H=t.h*(k>=5?0.82:0.85),yC=H*0.5,top=H*0.97,rn=t.d/2*0.97+0.045,rt=t.w/2*0.97+0.045;
+  // lengan cengkeram melingkari sisi luar gigi, rapat ke permukaan gigi
+  const crv=[];for(let i=0;i<=40;i++){const a=-0.56*Math.PI+1.12*Math.PI*i/40;const r=se(a);
+    crv.push(t.p.clone().addScaledVector(n,rn*r*Math.cos(a)).addScaledVector(tan,rt*r*Math.sin(a)).setY(yC+0.12*Math.pow(Math.cos(a),2)));}
+  const cm=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(crv),80,0.04,10,false),metalMat);cm.castShadow=true;dent.add(cm);clasps.push({t,cm,n});
+  // sandaran oklusal pipih di atas gigi
+  const rest=new THREE.Mesh(new THREE.SphereGeometry(0.2,24,14),metalMat);rest.scale.set(1.1,0.22,0.9);rest.position.copy(t.p).addScaledVector(n,-0.05).setY(top);dent.add(rest);
+  // penghubung dari pelat lingual ke sisi dalam gigi lalu ke sandaran
+  const lingTop=t.p.clone().addScaledVector(n,-rn).setY(yC+0.1);const barP=t.p.clone().addScaledVector(n,-0.62).setY(gumY(0.86)+0.05);
+  cyl(barP,lingTop,0.06);cyl(lingTop,rest.position.clone().addScaledVector(n,-0.08),0.055);});
 // ---------- kamera: satu gerakan menerus ----------
 const ZOOM=1.0;
 function camAt(t){
@@ -176,6 +191,7 @@ function chip(id,obj,p,a,b,t){const e=$(id);const k=Math.min(cl(a,a+0.3,t),1-cl(
   e.style.left=((tmp.x+1)/2*W)+'px';e.style.top=((1-tmp.y)/2*H+28+(e.dataset.dy|0)+(1-eo(cl(a,a+0.3,t)))*14)+'px';}
 
 window.render=function(t){
+  const EM=0.55*(cl(9.6,10.2,t)*(1-cl(12.8,13.6,t))+cl(17.4,17.9,t)*(1-cl(19.0,19.8,t)));
   rings.forEach(r=>{r.material.opacity=0.9*cl(0.5,0.9,t)*(1-cl(3.9,4.3,t));r.scale.setScalar(1+0.06*Math.sin(t*4));});
   // gigi tiruan: muncul melayang & berputar pelan -> turun dan terpasang -> dilepas -> dipasang lagi
   const show=cl(4.4,5.0,t);dent.visible=t>=4.4;
@@ -184,7 +200,7 @@ window.render=function(t){
   const lift=Math.sin(Math.PI*ez(cl(24.0,27.2,t)));
   dent.position.set(0,lerp(2.2,0,seat)+2.0*lift+(1-show)*0.6,0);dent.rotation.set(0.18*(1-seat),spin,0);
   dent.traverse(o=>{if(o.material){o.material.transparent=show<1;o.material.opacity=show;}});
-  metalMat.emissiveIntensity=0.55*(cl(9.6,10.2,t)*(1-cl(12.8,13.6,t))+cl(17.4,17.9,t)*(1-cl(19.0,19.8,t)));
+  allMetal.forEach(m=>m.emissiveIntensity=EM);const _x=(cl(9.6,10.2,t)*(1-cl(12.8,13.6,t))+cl(17.4,17.9,t)*(1-cl(19.0,19.8,t)));
   const hl=0.35*cl(19.4,20.0,t)*(1-cl(22.2,22.9,t));clasps.forEach(c=>{const m=c.t.g.children[0].material;m.emissive.set('#28CDBD');m.emissiveIntensity=hl;});
   const [p,q]=camAt(t);camera.position.copy(p);camera.lookAt(q);camera.updateMatrixWorld();
   capAt(t);
