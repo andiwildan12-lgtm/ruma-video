@@ -14,6 +14,8 @@ Revisi dari V3 (permintaan Dwi, 3 Des 2026): detik 8–10 dibuang/diganti, ajaka
    - Diambil dari narasi iklan gigi palsu (suara Ricky sama).
    - Kartu besar diberi judul "Reservasi sekarang", berisi WhatsApp dan alamat.
 
+5. **Alamat di akhir dibacakan narasi** (permintaan Dwi): *"Klinik Gigi Ruma Dental, Jalan Rusa nomor 65, Maricaya, Makassar."* Dibacakan saat kartu besar tampil.
+
 Hasilnya, ajakan muncul:
 - 2 kali lewat narasi, di tengah dan di akhir
 - 2 kali lewat kartu
@@ -21,10 +23,12 @@ Hasilnya, ajakan muncul:
 
 ## Naskah narasi
 - **Tetap dari V2**, sampai "…dan berapa biayanya, sebelum tindakan."
-- **Baru** (Ricky, ±115 karakter): "Mau gigimu dicek dulu? Reservasi konsultasi di Ruma Dental lewat WhatsApp, ya. Admin kami bantu atur jadwalnya."
+- **Baru** (Ricky, ±180 karakter):
+  - "Mau gigimu dicek dulu? Reservasi konsultasi di Ruma Dental lewat WhatsApp, ya. Admin kami bantu atur jadwalnya."
+  - "Klinik Gigi Ruma Dental, Jalan Rusa nomor 65, Maricaya, Makassar."
 - **Penutup:** potongan narasi iklan gigi palsu, seperti poin 4 di atas.
 
-## Storyboard (±50 dtk)
+## Storyboard (±52 dtk)
 | Dtk | Narasi | Footage | Teks layar |
 |---|---|---|---|
 | 0–5,2 | Hook (tetap) | 0147 → 0143b | "Pertama kali mau cabut gigi?" + "ikut lihat prosesnya, yuk" |
@@ -33,7 +37,8 @@ Hasilnya, ajakan muncul:
 | 12,2–27,8 | Dicek, kamera mulut, dijelaskan (tetap) | sama dengan V3 | sama dengan V3 (posisi dinaikkan) |
 | **27,8–34,5** | **"Mau gigimu dicek dulu? Reservasi konsultasi di Ruma Dental lewat WhatsApp, ya. Admin kami bantu atur jadwalnya."** | 0148 → 0146 dokter | "Mau gigimu dicek dulu?" → **kartu "Reservasi konsultasi dulu"** |
 | **34,5–44,5** | **"Belum siap? … Yuk, reservasi jadwal konsultasimu sekarang. Klik tombol WhatsApp…"** | 0141 → 0149 | "Belum siap? Boleh pulang" + "tanpa tindakan" → **kartu besar "Reservasi sekarang"**: WhatsApp + alamat |
-| 44,5–48,5 | (tanpa narasi) | Penutup seragam | sama dengan V3 |
+| **44,5–48,5** | **"Klinik Gigi Ruma Dental, Jalan Rusa nomor 65, Maricaya, Makassar."** | 0149 | kartu besar tetap tampil |
+| 48,5–52,5 | (tanpa narasi) | Penutup seragam | sama dengan V3 |
 
 ## Cek sebelum draf
 - **Brand ✔:** ajakan tetap kalem ala Ruma; tanpa "promo", "murah", atau batas waktu palsu
