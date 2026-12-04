@@ -6,6 +6,7 @@
 - Pengait "pilih warna karet" **dibuang** (semua klinik bisa). Pengait baru = **SOP Ruma: biaya dijelaskan sebelum tindakan** → "Harganya jelas dari awal", dengan bukti adegan admin menjelaskan biaya (IMG_0101). Beda dari Hertasning (pengait mereka: "nggak harus nunggu uang kumpul" + langkah bernomor).
 - Tetap ringkas: hanya "Rp3 juta per rahang" + "bisa dicicil"; rincian cicilan dan isi paket tidak disebut.
 Kategori revisi: Isi (pengait terlalu umum) + Data (satuan harga).
+- Revisi kecil (Pak Dir 4 Des 2026): tulisan "Bisa dicicil" di kartu penawaran (dtk 18,5–24) dihapus. Narasi dan teks "bisa dicicil" di adegan 2 tetap.
 
 ## Brief (9 hal)
 1. Ruma Dental (@rumadentalmks). 2. Iklan Meta. 3. 9:16, ±32 dtk. 4. BOFU, ajakan chat admin, jadwalkan konsultasi behel. 5. Pesan inti: *pasang behel di Ruma Rp3 juta per rahang, harga jelas dari awal, bisa dicicil, dipasang langsung dokter gigi.* 6. Pasien tanpa nama; wajah tidak diblur (iklan). 7. Data skill §4: Rp3 jt per rahang, cicilan tanpa bunga ("bisa dicicil"), biaya dijelaskan sebelum tindakan (SOP), foto intra oral termasuk paket; WA 0898-7735-463; tagline resmi. 8. Drive `1A6oy5yalyAgzxtep4QiLOUWwV96mgbcI`. 9. ACC: Pak Dir.
@@ -30,7 +31,7 @@ Chat admin sekarang, jadwalkan konsultasi behelmu, ya.
 | 5 | IMG_0119 foto gigi di monitor | difoto, **kelihatan di layar** |
 | 6 | IMG_0124 dokter + asisten | Dipasang langsung / **dokter gigi** |
 | 7 | IMG_0121 pasien tersenyum | Tempat nyaman untuk / **kembali tersenyum** |
-| 8 | kartu di atas meja admin blur | Klinik Gigi Ruma Dental · Pasang behel · per rahang **Rp3 juta** · Bisa dicicil · Chat admin · WA 0898-7735-463 |
+| 8 | kartu di atas meja admin blur | Klinik Gigi Ruma Dental · Pasang behel · per rahang **Rp3 juta** · Chat admin · WA 0898-7735-463 |
 | 9 | penutup standar `pesan=Pasang behel|Rp3 juta per rahang&ig=@rumadentalmks` | |
 
 Editing: logo pojok, crossfade 0,24 dtk, punch-in, "kertas dibalik" −12 dB, pop label, suara ruangan, tanpa musik, −16 LUFS.
@@ -48,7 +49,7 @@ Brand ✔ · Bukan-AI ✔ · Data ✔ ("harganya jelas dari awal" = SOP biaya di
 | 11–13,5 | IMG_0119 monitor | lalu difoto, kelihatan langsung di layar. | difoto, **kelihatan di layar** |
 | 13,5–16 | IMG_0124 dokter + asisten | Baru behel dipasang langsung oleh dokter gigi. | Dipasang langsung / **dokter gigi** |
 | 16–18,5 | IMG_0121 pasien tersenyum | Tempat nyaman untuk kembali tersenyum. | Tempat nyaman untuk / **kembali tersenyum** |
-| 18,5–24 | kartu penawaran (meja admin blur) | Chat admin sekarang, jadwalkan konsultasi behelmu, ya. | Klinik Gigi Ruma Dental · Pasang behel · per rahang **Rp3 juta** · Bisa dicicil · Chat admin · WA 0898-7735-463 |
+| 18,5–24 | kartu penawaran (meja admin blur) | Chat admin sekarang, jadwalkan konsultasi behelmu, ya. | Klinik Gigi Ruma Dental · Pasang behel · per rahang **Rp3 juta** · Chat admin · WA 0898-7735-463 |
 | 24–28 | penutup standar | (suara ruangan + shimmer) | Pasang behel / Rp3 juta per rahang · logo · tagline · IG, WA, alamat |
 
 ## Teks iklan Meta (pendamping video)
