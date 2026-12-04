@@ -1,0 +1,6 @@
+output/*.mp4
+src/
+kerja/ov*/
+kerja/*.mp4
+kerja/*.wav
+kerja/*.mp3
