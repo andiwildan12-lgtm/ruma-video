@@ -3,7 +3,7 @@
 Revisi Pak Dir: semi MOFU-BOFU, TANPA harga (harga gigi palsu bermacam-macam).
 Sudut: harga yang beragam dijadikan hook, dijawab SOP Ruma (biaya dijelaskan sebelum tindakan, pasien boleh pulang tanpa tindakan; data resmi 18 Nov 2026).
 
-## Naskah V2 (Ricky, satu generasi, ±24 dtk)
+## Naskah narasi (Ricky `2VMRgGhWXuHXWN2xNHM8`, eleven_v4, satu generasi, ±24 dtk)
 [conversational] [warmly] Harga gigi palsu memang beda-beda.
 Tergantung jenisnya, dan berapa gigi yang mau diganti.
 Makanya di Klinik Gigi Ruma Dental, gigimu dicetak dan difoto dulu, kelihatan langsung di layar.
@@ -12,7 +12,7 @@ Kamu yang putuskan, boleh juga pulang dulu untuk pikir-pikir.
 [warmly] Tempat nyaman untuk kembali tersenyum.
 Chat admin, jadwalkan konsultasi gigi palsumu, ya.
 
-## Urutan gambar (mengikuti jam rekam: cetak 11:36 → kamera 11:37 → dokter jelaskan 11:38–11:40)
+## Storyboard (urutan gambar mengikuti jam rekam: cetak 11:36 → kamera 11:37 → dokter jelaskan 11:38–11:40)
 | Narasi | Gambar | Teks layar |
 |---|---|---|
 | Harga gigi palsu memang beda-beda | 0139 dokter memegang hasil cetakan | Harga gigi palsu / beda-beda? |
