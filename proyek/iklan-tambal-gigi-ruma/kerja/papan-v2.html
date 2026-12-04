@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:M;src:url(montserrat-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:M;src:url(montserrat-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:M;src:url(montserrat-latin-700-normal.woff2);font-weight:700}
+:root{--deep:#354B49;--turq:#28CDBD;--mint:#E8F8F6;--silver:#54665D}
+*{box-sizing:border-box;margin:0}body{width:1640px;background:#fff;font-family:M;color:var(--deep);padding:40px}
+h1{font:700 44px M;margin-bottom:6px}h2{font:500 24px M;color:var(--silver);margin-bottom:26px}
+.g{display:grid;grid-template-columns:repeat(4,360px);gap:28px 30px}
+.p{width:360px}.f{width:360px;height:640px;position:relative;overflow:hidden;border-radius:14px;background-size:cover;background-position:center}
+.f>*{position:absolute}.c{font:600 19px/1.35 M;margin-top:10px}.c b{display:inline-block;background:var(--turq);padding:2px 8px;border-radius:6px;margin-bottom:4px}
+.lg{left:24px;top:87px;height:24px}
+.t{left:24px;top:443px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}.t span{font:700 21px/1.1 M;background:#fff;padding:4px 8px;border-radius:5px}.t .k{background:var(--turq)}
+.wa{left:0;right:0;top:393px;display:flex;justify-content:center}.wa div{display:flex;gap:6px;align-items:center;background:#fff;border-radius:6px;padding:5px 7px}.wa b{font:700 10px M;background:var(--turq);padding:4px 5px;border-radius:3px}.wa span{font:700 15px M}
+.cd{left:30px;right:30px;top:130px;background:rgba(255,255,255,.97);border-radius:10px;padding:12px 14px}.cd .a{font:600 13px M}.cd .bb{display:inline-block;font:700 32px M;background:var(--turq);padding:4px 8px;border-radius:5px;margin-top:4px}.cd .m{font:600 11px M;color:var(--silver);margin-top:6px}
+.cd .r{display:flex;gap:6px;align-items:center;margin-top:6px;font:600 12px M}.cd .r b{background:var(--turq);padding:4px 5px;border-radius:3px;font:700 9px M;min-width:58px;text-align:center}
+.pen{inset:0;background:var(--mint);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px}.pen img{width:170px}.pen p{font:600 11px M;color:var(--silver)}.pen .r{background:#fff;border-radius:6px;padding:6px 8px;font:600 11px M;width:250px}
+.q{left:24px;right:24px;top:118px;display:flex;flex-direction:column;align-items:flex-start;gap:6px}.q .n{font:700 12px M;background:var(--deep);color:#fff;padding:4px 8px;border-radius:5px}.q .t{font:700 23px/1.15 M;background:#fff;padding:6px 10px;border-radius:7px}
+.an{left:24px;top:443px;display:flex;flex-direction:column;align-items:flex-start;gap:4px}.an span{font:700 21px/1.1 M;background:var(--turq);padding:5px 9px;border-radius:5px}.an span.w{background:#fff}
+</style></head><body><h1>Papan gambar V2 · Iklan Tambal Gigi Ruma "Sebelum tambal gigi, biasanya ditanya ini"</h1>
+<h2>Iklan Meta, 9:16, ±50 dtk · narasi Ricky · footage folder Tambal Gigi (IMG_9818–9892, izin pasien ada) · pita WA dari dtk ±4 · tanpa musik</h2><div class=g id=g></div>
+<script>
+const W='<div class=wa><div><b>WhatsApp</b><span>0898-7735-463</span></div></div>';
+const P=[
+['f_9823_6.jpg',['Sebelum tambal gigi,','biasanya ditanya ini'],'0–3,5 · 9823 dokter + asisten bekerja (zoom pelan)','"Sebelum tambal gigi, biasanya yang ditanya ini."',0],
+['f_9822_3.jpg','Q|1/5|Berapa biayanya?|w:Biaya dijelaskan|mulai Rp250.000','3,5–11,0 · 9822 dokter menjelaskan → 9821','"Berapa biayanya? Tambal gigi di Ruma Dental mulai dua ratus lima puluh ribu. Biayanya dijelaskan dulu, sebelum tindakan." · pita WA mulai',1],
+['f_9881_2.jpg','Q|2/5|Warna tambalannya?|w:Tambalan|sewarna gigi','11,0–16,5 · 9881 sinar biru → 9886','"Warna tambalannya? Sewarna gigi."',1],
+['f_9825_6.jpg','Q|3/5|Siapa yang mengerjakan?|w:Langsung|dokter gigi','16,5–22,5 · 9825 → 9836','"Siapa yang mengerjakan? Langsung dokter gigi."',1],
+['f_9892_5.jpg','Q|4/5|Ada garansinya?|w:Ada, garansi|setelah perawatan','22,5–28,5 · 9892 pasien bercermin → 9827','"Ada garansinya? Ada, garansi setelah perawatan."',1],
+['f_9821_8.jpg','Q|5/5|Harus langsung tindakan?|w:Dicek dulu, boleh|pulang tanpa tindakan','28,5–36,0 · 9821 pasien duduk → 9820 baki','"Harus langsung tindakan? Nggak. Gigimu dicek dulu, dan kamu boleh pulang tanpa tindakan."',1],
+['f_9823_14.jpg','CTA','36,0–46,0 · 9823 → 9886 + kartu "Tanya dulu lewat WhatsApp"','"Masih ada yang mau ditanyakan? Chat admin kami lewat WhatsApp, ya. Sekalian atur jadwal konsultasimu." + alamat dibacakan',0],
+['','PEN','46,0–50,0 · Penutup seragam 4 dtk','(tanpa narasi)',0]];
+let h='';P.forEach(([f,t,c,n,w],i)=>{let x='';
+ if(t==='PEN')x='<div class=pen><img src=logo.png><p>tagline Ruma</p><div class=r>@rumadentalmks</div><div class=r>WA 0898-7735-463</div><div class=r>Jl. Rusa No. 65, Maricaya, Makassar</div></div>';
+ else{x='<img class=lg src=logo.png>';
+  if(t==='HARGA')x+='<div class=cd><div class=a>Tambal gigi sewarna gigi</div><div class=m>mulai</div><div class=bb>Rp250.000</div><div class=r><b>Garansi</b>setelah perawatan</div><div class=r><b>Dokter gigi</b>yang mengerjakan</div></div>';
+  else if(t==='CTA')x+='<div class=cd><div class=a style="font-size:18px">Tanya dulu lewat WhatsApp</div><div class=r><b>WhatsApp</b>0898-7735-463</div><div class=r><b>Alamat</b>Jl. Rusa No. 65, Maricaya, Makassar</div><div class=m>Admin bantu atur jadwal konsultasi</div></div>';
+  else if(t.startsWith&&t.startsWith('Q|')){const z=t.split('|');const w=z[3].slice(2);x+='<div class=q><span class=n>Pertanyaan '+z[1]+'</span><span class=t>'+z[2]+'</span></div><div class=an><span class=w>'+w+'</span><span>'+z[4]+'</span></div>';}
+  else x+='<div class=t><span>'+t[0]+'</span><span class=k>'+t[1]+'</span></div>';
+  if(w)x+=W;}
+ h+=`<div class=p><div class=f style="background-image:url(${f})">${x}</div><div class=c><b>${i+1}</b> ${c}<br>${n}</div></div>`;});
+document.getElementById('g').innerHTML=h;
+</script></body></html>
