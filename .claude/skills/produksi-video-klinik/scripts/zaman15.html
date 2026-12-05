@@ -252,14 +252,14 @@ function buildIll(){
   ${arm([760,850],[640,860],[560,700],'#2E8F84')}<path d="M560 700 L500 660" stroke="#9FB6B2" stroke-width="8" stroke-linecap="round"/><circle cx="496" cy="656" r="12" fill="#DDEBE8" stroke="#9FB6B2" stroke-width="4"/></g>`;
  document.getElementById('ill').innerHTML=Object.values(ILL).join('');}
 buildIll();
-const MOUTH=[[470,700],[470,712],[468,712],[640,920],[470,712],[470,700]];
+const MOUTH=[[440,760],[470,712],[468,712],[640,920],[470,712],[470,700]];
 
 window.render=function(T){
   const era=T<K.e1?0:T<K.e2?1:T<K.e3?2:T<K.e4?3:T<K.e5?4:5;
   const END=T>=K.takut;
   const Z=[0,K.bor-0.2,K.tanpa-0.3,K.asli-0.3,K.sejak-0.3,K.rontgen-0.7];const ILLON=!END&&(era===0||T<Z[era]);
   for(let i=0;i<=5;i++){const g=document.getElementById('i'+i);if(g)g.setAttribute('display',ILLON&&era===i?'inline':'none');}
-  if(ILLON){const g=document.getElementById('i'+era);const zk=era===0?0:ease(P(T,Z[era]-0.5,0.5));const m=MOUTH[era];g.setAttribute('transform',`translate(${m[0]} ${m[1]}) scale(${1+0.9*zk}) translate(${-m[0]} ${-m[1]})`);}
+  if(ILLON){const g=document.getElementById('i'+era);const zk=era===0?-0.1*ease(P(T,0,K.e1)):ease(P(T,Z[era]-0.5,0.5));const m=MOUTH[era];g.setAttribute('transform',`translate(${m[0]} ${m[1]}) scale(${1+0.9*zk}) translate(${-m[0]} ${-m[1]})`);}
   $('bgr').setAttribute('fill',END?'#FBF8F3':BG[era]);for(let i=1;i<=5;i++)show('bg'+i,!END&&era===i);if(END)show('bg5',true);
   ['pain','drill','plier','crowd','dent','gas','xband','spark'].forEach(id=>show(id,false));tg.forEach(e=>e.style.display='none');
   // ---- gigi ----
