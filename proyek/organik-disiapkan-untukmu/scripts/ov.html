@@ -1,0 +1,24 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Lapisan Disiapkan untukmu</title><link rel="stylesheet" href="ov.css"></head><body><div id="r"></div><script>
+const sb=s=>`<div class="sub pp"><p>${s}</p></div>`, ST=(n,s)=>`<div class="st pp"><b>${n}/4</b><span>${s}</span></div>`;const E=[
+ [0.15,2.95,`<div class="ttl pp" style="top:1240px"><span>Datang ke Ruma,</span><span class=k>ini yang disiapkan untukmu</span></div>`],
+ [3.15,6.95,`<div class="st pp"><b>1/5</b><span>Disiapkan untukmu</span></div><div class="ttl pp"><span>Sandal dalam ruangan</span></div>`],
+ [3.7,6.95,sb(`sudah disiapkan di rak`)],
+ [7.15,10.95,`<div class="st pp"><b>2/5</b><span>Disiapkan untukmu</span></div><div class="ttl pp"><span>Ruang tunggu</span></div>`],
+ [7.7,10.95,sb(`duduk dulu sambil <span class=k>menunggu giliran</span>`)],
+ [11.15,14.95,`<div class="st pp"><b>3/5</b><span>Disiapkan untukmu</span></div><div class="ttl pp"><span>Camilan gratis</span></div>`],
+ [11.7,14.95,sb(`selalu ada <span class=k>di meja ini</span>`)],
+ [15.15,18.95,`<div class="st pp"><b>4/5</b><span>Disiapkan untukmu</span></div><div class="ttl pp"><span>Alat disiapkan</span></div>`],
+ [15.7,18.95,sb(`di nampan, <span class=k>dekat kursi perawatan</span>`)],
+ [19.15,22.95,`<div class="st pp"><b>5/5</b><span>Disiapkan untukmu</span></div><div class="ttl pp"><span>Kamera di kursi</span></div>`],
+ [19.7,22.95,sb(`gigimu kelihatan <span class=k>langsung di layar</span>`)],
+ [23.15,25.95,`<div class="ttl pp"><span>Tempat nyaman untuk</span><span class=k>kembali tersenyum</span></div>`],
+ [0,26.0,`<div data-nf data-lp><div class=lp><img src="logo.png" alt="Ruma Dental"></div></div>`]];
+
+window.go=t=>{const r=document.getElementById('r');let h='';
+ E.forEach(([a,b,x])=>{if(t>=a&&t<b){let op=x.startsWith('<div data-nf')?1:Math.min(1,(t-a)/0.18);if(!x.includes('data-lp'))op=Math.min(op,(b-t)/0.1);h+=`<div style="opacity:${Math.max(0,op).toFixed(3)}" data-a="${a}">${x}</div>`}});
+ r.innerHTML=h;
+ r.querySelectorAll('[data-a]').forEach(w=>{const a=+w.dataset.a;const p=Math.min(1,(t-a)/0.16);
+  const sc=p<1?(0.86+0.18*p):(1.04-0.04*Math.min(1,(t-a-0.16)/0.1));
+  w.querySelectorAll('.pp').forEach(e=>{e.style.transform=`scale(${sc})`});
+  w.querySelectorAll('.el').forEach((e,i)=>{const q=Math.max(0,Math.min(1,(t-a-0.1-0.18*i)/0.25));e.style.opacity=q;e.style.transform=`translateY(${(1-q)*14}px)`});});};
+</script></body></html>
