@@ -11,7 +11,15 @@ Sekarang bornya kecil, cepat, dan gigimu bisa dibius dulu.
 
 Sumber: Coppa dkk., jurnal Nature, 2006.
 
-Kirim ke yang masih takut dibor.
+Kalau kamu lahir 7.000 tahun lalu, berani dibor? Jawab di komentar: BERANI atau NGGAK.
+Pertanyaan terbanyak kita jadikan video berikutnya.
+
+Simpan, kirim ke yang masih takut dibor, dan follow @dalamgigi untuk Sejarah Gigi berikutnya.
 
 #dalamgigi #faktagigi #makassar #sejarahgigi #doktergigi
+```
+
+Komentar pertama (sematkan):
+```
+Kalau kamu lahir 7.000 tahun lalu, berani dibor? BERANI atau NGGAK? 👇
 ```

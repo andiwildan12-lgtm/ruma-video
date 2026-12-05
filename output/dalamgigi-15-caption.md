@@ -12,7 +12,15 @@ Begini perawatan gigi dari zaman ke zaman:
 
 Yang bikin takut itu cerita zaman dulu. Zamannya sudah ganti.
 
-Kirim ke yang masih takut ke dokter gigi.
+Kamu pilih lahir di zaman yang mana? Jawab di komentar: 1, 2, 3, 4, atau 5 (sesuai nomor di atas).
+Pertanyaan terbanyak kita jadikan video berikutnya.
+
+Simpan, kirim ke yang masih takut ke dokter gigi, dan follow @dalamgigi.
 
 #dalamgigi #faktagigi #makassar #sejarahgigi #takutdoktergigi
+```
+
+Komentar pertama (sematkan):
+```
+Kamu pilih lahir di zaman nomor berapa? 1, 2, 3, 4, atau 5? 👇
 ```
