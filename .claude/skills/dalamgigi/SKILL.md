@@ -18,13 +18,8 @@ Strategi besar akun (tujuan, kanal, cara menang, fase): **`references/social-str
 
 ## 0. SINKRON ANTAR-CHAT [WAJIB, Pak Dir 20 Nov 2026]
 Pak Dir tidak mau menjadi "penghubung" antar-chat. Setiap chat yang mengerjakan @dalamgigi, **sebelum mulai kerja**:
-<<<<<<< HEAD
-1. `git fetch origin` lalu gabungkan semua cabang `claude/*` yang mengubah `.claude/skills/dalamgigi/` atau `output/dalamgigi-*` ke cabang kerjanya (`git merge`), selesaikan konflik (ambil keduanya, jangan hapus kerja chat lain), commit & push.
-2. Baca **papan status di Drive: `Dalam Gigi/STATUS-dalamgigi.md` (selalu ambil file TERBARU dengan nama ini; versi lama dibuang ke sampah karena konektor tidak bisa menimpa isi file)** (stok, jadwal tayang, menunggu ACC, siapa mengerjakan apa).
-=======
 1. `git pull origin main` dulu supaya memakai versi skill terbaru. **Jangan menggabungkan cabang lain** (cabang `claude/*` dan `usulan/*` bisa milik staf; usulan staf hanya masuk lewat tinjauan Dir).
-2. Baca **papan status di Drive: `Dalam Gigi/STATUS-dalamgigi.md` v2 (ID `1JucnGhA9HTgA5rYbsp8jaTZ_Fe7BwJ7V`)** (stok, jadwal tayang, menunggu ACC, siapa mengerjakan apa).
->>>>>>> origin/main
+2. Baca **papan status di Drive: `Dalam Gigi/STATUS-dalamgigi.md` (selalu ambil file TERBARU dengan nama ini; versi lama dibuang ke sampah karena konektor tidak bisa menimpa isi file)** (stok, jadwal tayang, menunggu ACC, siapa mengerjakan apa).
 3. Setiap selesai satu langkah (naskah, render, unggah, tayang): **perbarui papan status Drive + log skill**, commit & push. **Commit/push ke `main` hanya di sesi Dir**; di sesi staf, perubahan skill/log disimpan sebagai usulan di cabang `usulan/<nama-staf>-<topik>` (CLAUDE.md, Peran pengguna).
 4. Jangan menggarap topik/nomor yang di papan status sudah dipegang chat lain.
 
@@ -234,7 +229,6 @@ Cek 48–72 jam setelah terbit: bertahan lewat 3 detik, rata-rata waktu tonton, 
 
 ## 11. Pelajaran yang Tidak Boleh Diulang
 
-<<<<<<< HEAD
 - **Prinsip "oh pantas, saya juga begitu" (Pak Dir 23 Nov):** tiap video harus menampilkan kebiasaan/pengalaman penonton yang dikenali (mis. lidah ngorek-ngorek setelah makan ayam, takut membersihkan gusi yang berdarah, tusuk gigi terasa lega). Tunjukkan di narasi DAN visual, lalu jelaskan akibatnya. Gerakan halus: tiap langkah ditahan ±2 dtk, kamera mengalir (blend 1,2 dtk). Gigi sehat digambar rapat dengan gusi sela (papila) mengisi penuh sampai titik kontak.
 
 - **#08 v1 (23 Nov), koreksi Pak Dir:** (1) jangan pakai kalimat "tiap 2 hari" di narasi/layar/caption, cukup "Follow Dalam Gigi, ya." / "Jangan lupa follow, ya."; (2) proses inti harus tergambar jelas dan halus: makanan tersangkut (dikunyah → tertekan → serat masuk pelan → tertahan), cara benang gigi (masuk maju-mundur → peluk sisi gigi bentuk C → naik-turun → sisi sebelahnya), gigi berlubang dilihat dari samping (gigi tetangga dibuat transparan), tambalan rusak (pinggir tidak rapat + menonjol + sisa makanan). Perbaikan narasi kecil: sambung potongan TTS pendek, jangan generate ulang semua.
@@ -243,10 +237,7 @@ Cek 48–72 jam setelah terbit: bertahan lewat 3 detik, rata-rata waktu tonton, 
 
 - **#07 behel (20 Nov): papan dikirim dan dirender walau anatomi belum benar.** Temuan Pak Dir + audit: (1) gigi berjejal dibuat terangkat tapi gusi tidak ikut, jadi gigi tampak melayang; (2) di lengkung gigi bergerak naik-turun, di irisan tulang geser ke samping (tidak nyambung); (3) ada celah putih akar–tulang; (4) gusi di irisan berupa balok terpisah; (5) panah dorongan dari atas mahkota & terlalu besar; (6) tidak ada momen "gigi jadi rapi"; (7) rumah analogi hanya 2 dinding; (8) label bertabrakan. Aturan: jalankan **Audit anatomi** (skill produksi-video-klinik, Audit 2) sebelum papan dikirim, dan tulis hasil audit singkat di pesan papan. Perbaikan #07 **ditahan sampai instruksi Pak Dir** (usulan: gigi menonjol keluar lengkung + miring, gusi ikut, sudut ¾, celah diisi bantalan, gusi membungkus leher, panah dari arah kawat, +1,5 dtk gigi rapi, rumah utuh, label dirapikan; narasi tidak diulang).
 
-- **20 Nov: konsep serial interaktif/voting A-B ("Jelajah Mulut") ditolak Pak Dir** ("gak usah alur-alur"). Tetap format tunggal + CTA "Mau dibahas apa lagi?". Draf disimpan di `references/serial-jelajah-mulut-eps01.md` sebagai arsip.
-=======
 - **20 Nov: konsep serial interaktif/voting A-B ("Jelajah Mulut") ditolak Pak Dir** ("gak usah alur-alur"). Tetap format tunggal + CTA "Mau dibahas apa lagi?". Draf arsipnya dihapus 2 Des 2026 (ada di riwayat git).
->>>>>>> origin/main
 
 - **#05: Pak Dir minta proses plak/karang/gusi ditunjukkan di gigi geraham** (lebih jelas & paling sering terjadi di sana). Default untuk topik gusi/karang/lubang: tampak samping geraham bawah, gigi sisi seberang disembunyikan.
 - **#05: Pak Dir minta bentuk geraham dibuat betul-betul seperti asli.** Pakai fungsi `sculpt()` di `gusi.html` (mahkota menggembung, leher menyempit, 4–5 cusp menyatu + fisur; premolar 2 cusp). Plak/karang = salinan geometri gigi yang diperbesar sedikit dan dipotong (clipping) di tepi gusi, bukan kotak.
