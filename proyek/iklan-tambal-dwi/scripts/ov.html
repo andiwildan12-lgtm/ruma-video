@@ -1,0 +1,28 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Lapisan Iklan Tambal Dwi</title><link rel="stylesheet" href="ov.css"></head><body><div id="r"></div><script>
+const sb=s=>`<div class="sub pp"><p>${s}</p></div>`, ST=(n,s)=>`<div class="st pp"><b>${n}/4</b><span>${s}</span></div>`;
+const E=[
+ [0.1,2.3,`<div class="ttl pp"><span>Tambal gigi</span></div>`],
+ [2.3,4.3,`<div data-nf><div class=ttl><span>Tambal gigi</span><span class="k pp">mulai Rp250.000</span></div></div>`],
+ [4.35,6.33,`<div class="ttl pp" style="top:1150px"><span>POV: Kak Dwi</span><span class=k>tambal gigi di Ruma</span></div>`],
+ [6.4,7.87,sb(`masuk, <span class=k>ganti sandal</span>`)],
+ [7.92,9.93,sb(`sambil nunggu, <span class=k>ada camilan</span>`)],
+ [9.95,13.93,`<div class="ttl pp"><span>Dicek dulu,</span><span class=k>lihat di layar</span></div>`],
+ [12.88,13.93,sb(`<span class=k>mana yang berlubang</span>`)],
+ [13.97,16.27,sb(`lubang gigi <span class=k>nggak nutup sendiri</span>`)],
+ [16.32,18.6,sb(`masih kecil? <span class=k>cukup ditambal</span>`)],
+ [18.67,20.8,sb(`biaya <span class=k>dijelaskan dulu</span>`)],
+ [21.16,23.23,`<div class="ttl pp"><span>Dikerjakan langsung</span><span class=k>dokter gigi</span></div>`],
+ [23.3,26.97,`<div class="pr pp"><i>Tambal gigi</i><b><small>mulai </small>Rp250.000</b></div>`],
+ [25.07,26.97,sb(`ada <span class=k>garansi</span>`)],
+ [27.02,29.57,`<div class="ttl pp"><span>Selesai.</span><span class=k>Senyum lagi.</span></div>`],
+ [29.6,34.97,`<div data-nf><div class=card><div class="s el">Klinik Gigi Ruma Dental</div><h1 class=el>Tambal gigi</h1><div class="p el">mulai<b>Rp250.000</b></div><div class="c el">Garansi setelah perawatan</div><div class="c el">Biaya dijelaskan sebelum tindakan</div><div class="w el">Jadwalkan via WA · 0898-7735-463</div></div></div>`],
+ [4.3,9.93,ST(1,'Datang')],[9.93,18.6,ST(2,'Dicek')],[18.6,26.97,ST(3,'Ditambal')],[26.97,29.57,ST(4,'Selesai')],
+ [0,34.97,`<div data-nf data-lp><div class=lp><img src="logo.png" alt="Ruma Dental"></div></div>`]];
+window.go=t=>{const r=document.getElementById('r');let h='';
+ E.forEach(([a,b,x])=>{if(t>=a&&t<b){let op=x.startsWith('<div data-nf')?1:Math.min(1,(t-a)/0.18);if(!x.includes('data-lp'))op=Math.min(op,(b-t)/0.1);h+=`<div style="opacity:${Math.max(0,op).toFixed(3)}" data-a="${a}">${x}</div>`}});
+ r.innerHTML=h;
+ r.querySelectorAll('[data-a]').forEach(w=>{const a=+w.dataset.a;const p=Math.min(1,(t-a)/0.16);
+  const sc=p<1?(0.86+0.18*p):(1.04-0.04*Math.min(1,(t-a-0.16)/0.1));
+  w.querySelectorAll('.pp').forEach(e=>{e.style.transform=`scale(${sc})`});
+  w.querySelectorAll('.el').forEach((e,i)=>{const q=Math.max(0,Math.min(1,(t-a-0.1-0.18*i)/0.25));e.style.opacity=q;e.style.transform=`translateY(${(1-q)*14}px)`});});};
+</script></body></html>

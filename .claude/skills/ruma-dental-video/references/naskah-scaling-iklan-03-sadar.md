@@ -1,4 +1,4 @@
-# Naskah Iklan Scaling Ruma v3: "Rajin sikat gigi, belum tentu bebas karang" (21 Nov 2026) — naskah OK, papan v1 menunggu ACC (`papan-gambar-iklan-scaling-v3.png`)
+# Naskah Iklan Scaling Ruma v3: "Rajin sikat gigi, belum tentu bebas karang" (21 Nov 2026): naskah OK, papan v1 menunggu ACC (`papan-gambar-iklan-scaling-v3.png`)
 Arahan Pak Dir: harga normal Rp250.000–350.000, promo Rp200.000 kuota terbatas; "susun ulang naskahnya, bikin orang sadar bahwa dia harus scaling".
 Alur: hook fakta → cek sendiri (tanda) → kenapa sikat tidak cukup → akibat → solusi + brand → mitos → promo → ajakan + penutup standar.
 Footage folder Scalling `1ieZcNOggEojQsC2T4a-knJcgAIKurj79`. Iklan Meta ±50 dtk, Ricky satu generasi, caption kinetik 2–4 kata + kartu centang, standar natural, logo pojok, penutup standar.
@@ -11,19 +11,21 @@ Footage folder Scalling `1ieZcNOggEojQsC2T4a-knJcgAIKurj79`. Iklan Meta ±50 dtk
 | 4 | 21–26 | Kalau dibiarkan, karangnya makin tebal dan gusi bisa turun. | 4337 | Gusi bisa turun |
 | 5 | 26–33 | Bersihkannya dengan scaling. Di Klinik Gigi Ruma Dental, dicek dulu, dijelaskan dulu, lalu dikerjakan dokter gigi. | 4324 → 4326 | Solusinya: scaling |
 | 6 | 33–38 | Scaling bukan bikin gigi renggang. Celah itu dulunya tertutup karang. | 4341 (wajah blur) | Bukan bikin renggang |
-| 7 | 38–45 | Khusus bulan ini, ada promo scaling dua ratus ribu. Kuotanya terbatas. | 4422 + kartu harga | ~~Rp250.000–350.000~~ → Rp200.000 · kuota terbatas |
-| 8 | 45–50 | Idealnya tiap enam bulan. Chat admin Ruma, amankan jadwalmu. | 4420 → penutup standar | Tiap 6 bulan |
+| 7 | 38–45 | Ada promo scaling dua ratus ribu. Kuotanya terbatas. | 4422 + kartu harga | ~~Rp250.000–350.000~~ → Rp200.000 · kuota terbatas |
+| 8 | 45–50 | Idealnya tiap enam bulan. Chat admin, konsultasi dulu, ya. | 4420 → penutup standar | Tiap 6 bulan |
+
+Diubah 2 Des 2026 (audit antislop 001 no. 1 dan 19): adegan 7 tanpa "khusus bulan ini"; ajakan adegan 8 memakai ajakan resmi SKILL §9 (sebelumnya "amankan jadwalmu", frasa jualan umum). Render v1 lama tidak diubah.
 
 ## Menunggu validasi
 1. Tanda-tanda karang, "gusi bisa turun", mitos renggang.
-2. Batas promo (tanggal/kuota) — urgensi harus benar.
+2. Batas promo (tanggal/kuota), urgensi harus benar.
 3. Harga normal dicoret atau hanya harga promo.
 
 ## Validasi Pak Dir (21 Nov 2026)
 1. Tanda-tanda karang, gusi turun, mitos renggang: **OK**.
-2. Promo tanpa batas waktu → bahasakan **"khusus bulan ini"** (bisa dipakai terus; promo memang berlaku tiap bulan).
+2. Promo tanpa batas waktu. ~~Bahasakan "khusus bulan ini"~~ **Diganti 2 Des 2026 (audit antislop 001 no. 1, Pak Dir: "gas semua"):** tulis **"Promo scaling Rp200.000, kuota terbatas"** tanpa batas waktu; jangan tulis "khusus bulan ini" (terbaca sebagai urgensi palsu karena promo berlaku tiap bulan).
 3. Harga normal **dicoret**: ~~Rp250.000–350.000~~ → Rp200.000.
-Penutup standar: pesan "Scaling Rp200.000 | khusus bulan ini" + IG @rumadentalmks + WA + alamat. Logo pojok kiri atas sepanjang video.
+Penutup standar: pesan "Scaling Rp200.000 | kuota terbatas" (diubah 2 Des 2026; render v1 lama masih memuat "khusus bulan ini", tidak dirender ulang) + IG @rumadentalmks + WA + alamat. Logo pojok kiri atas sepanjang video.
 
 ## Papan v2 (koreksi Pak Dir 21 Nov 2026)
 - Iklan: wajah pasien **tidak di-blur**; minta close-up pasien di-scaling; papan v1 memakai pasien yang juga resepsionis (folder Agustus) → "kesannya ala-ala".

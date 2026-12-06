@@ -1,4 +1,4 @@
-# Naskah Konten 3 drg. Ainun: "Sebelum Ditambal, Kamu Berhak Tahu Dulu" v1 (23 Nov 2026) — naskah OK, papan v1 ACC ("render coba") → **v1 dirender**: `organik-hak-pasien-ainun-v1.mp4` 27,8 dtk, −16,0 LUFS, logo pojok tanpa latar putih
+# Naskah Konten 3 drg. Ainun: "Sebelum Ditambal, Kamu Berhak Tahu Dulu" v1 (23 Nov 2026): naskah OK, papan v1 ACC ("render coba") → **v1 dirender**: `organik-hak-pasien-ainun-v1.mp4` 27,8 dtk, −16,0 LUFS, logo pojok tanpa latar putih
 Organik ±31 dtk. Hanya klip yang BELUM dipakai di konten 1 (konsultasi), konten 2 (alat/loupe), dan Tambal Ulang v1/v2.
 Peta klip terpakai sebelumnya: 0642, 0644 (38–46), 0645, 0650, 0651, 0668, 0680, 0695, 0671, 0687, 0708/0709/0712, VID 125349/130716/130953/131509/172352.
 
@@ -17,6 +17,6 @@ Peta klip terpakai sebelumnya: 0642, 0644 (38–46), 0645, 0650, 0651, 0668, 068
 | 14–19 | 0658 35–40 (cek bordir UPG asisten) | "Saya izin foto gigi sebelum dan setelah ditambal." | 2/2 Dimintai izin dulu |
 | 19–24 | montase klip belum terpakai (0654–0694 non-UPG, VID 125553/131725/171607) | alat + whoosh | baru ditambal |
 | 24–27 | drg. Ainun + loupe (klip belum terpakai) | ruangan | Di Ruma, kamu ikut lihat dulu. |
-| 27–31 | penutup standar | — | logo · IG @rumadentalmks · WA · alamat |
+| 27–31 | penutup standar | - | logo · IG @rumadentalmks · WA · alamat |
 
 Wajib: blur wajah pasien (organik), logo pojok tanpa latar putih, standar natural, penutup standar.

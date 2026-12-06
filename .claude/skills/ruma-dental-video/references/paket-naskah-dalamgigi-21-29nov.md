@@ -20,7 +20,7 @@ Urutan #07 → #08 sengaja: mitos sikat keras jadi pintu masuk ke video ngilu.
 
 ---
 
-## #06 Gimana behel menggeser gigi? (Utama, ±45 dtk) — uji durasi pendek
+## #06 Gimana behel menggeser gigi? (Utama, ±45 dtk): uji durasi pendek
 **Uji Value:** ✅ proses tak terlihat (tulang dibongkar–dibangun) · ✅ sebab→akibat · ✅ cara (jangan kencangkan sendiri, retainer) · ✅ abadi · ✅ tenang, tanpa jualan. Segmen S3.
 
 **Narasi**
@@ -123,7 +123,7 @@ Beda dengan noda kopi atau teh. Noda itu menempel di permukaan, dan bisa dibersi
 **Adegan:** gigi seri 3D close-up kekuningan + label "kotor?" dicoret · gigi jadi semi-transparan: lapisan luar bening, dentin kuning menyala (`gua.html` transparan, ingat `needsUpdate`) · lapisan luar menipis → kuning makin kuat · cangkir kopi, bercak cokelat menempel di permukaan, disapu bersih alat poles · CTA 2 tombol "BAWAAN / NODA" · kartu logo.
 **Caption:** "Rajin sikat tapi gigi tetap agak kuning? Bisa jadi bukan kotor.\n\nLapisan luar gigi agak bening, lapisan dalamnya kekuningan. Makin tipis lapisan luar, makin kelihatan kuningnya. Warna gigi alami memang tidak putih bersih.\nNoda kopi/teh beda: menempel di permukaan dan bisa dibersihkan dokter gigi.\n\nWarna gigimu bawaan atau noda? Tulis di komentar 👇\nSimpan & follow @dalamgigi 🦷\n\n#dalamgigi #faktagigi #gigikuning #kesehatangigi #makassar"
 **Komentar pertama:** "Tebakanmu: BAWAAN atau NODA? 👇"
-**Validasi:** (1) enamel translusen, dentin kekuningan menentukan warna · (2) enamel menipis → tampak lebih kuning · (3) noda ekstrinsik kopi/teh bisa dibersihkan (scaling/polishing) — tanpa janji hasil, tanpa menyebut bleaching.
+**Validasi:** (1) enamel translusen, dentin kekuningan menentukan warna · (2) enamel menipis → tampak lebih kuning · (3) noda ekstrinsik kopi/teh bisa dibersihkan (scaling/polishing), tanpa janji hasil, tanpa menyebut bleaching.
 
 ---
 

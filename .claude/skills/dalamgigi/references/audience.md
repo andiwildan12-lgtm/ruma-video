@@ -16,7 +16,7 @@ Versi 1 · 19 Nov 2026. **Status: HIPOTESIS kerja.** Bukti nyata baru sedikit (3
 
 ## Segmen
 
-### S1 — UTAMA (follower): "Baru sadar kalau sudah sakit" · 20–35 th, Makassar, aktif di IG (H)
+### S1: UTAMA (follower): "Baru sadar kalau sudah sakit" · 20–35 th, Makassar, aktif di IG (H)
 | Dimensi | Isi |
 |---|---|
 | Tugas fungsional | Mengerti apa yang terjadi di giginya (ngilu, berdarah, bolong) tanpa harus ke dokter dulu. |
@@ -30,20 +30,20 @@ Versi 1 · 19 Nov 2026. **Status: HIPOTESIS kerja.** Bukti nyata baru sedikit (3
 | Platform & suasana | IG Reels malam hari (santai, scroll setelah kerja/kuliah); TikTok untuk hiburan. |
 | Konten yang disukai | Fakta "ternyata", visual memuaskan (proses 3D), cara cepat yang bisa langsung dicoba. |
 
-### S2 — Orang tua muda / pengambil keputusan keluarga · 28–42 th (H)
+### S2: Orang tua muda / pengambil keputusan keluarga · 28–42 th (H)
 - Tugas: memastikan gigi anak & keluarga aman; tahu kapan harus ke dokter gigi.
 - Sakit: anak takut dokter gigi, gigi susu berlubang ("toh nanti ganti"), bingung kapan pertama periksa.
 - Mitos: gigi susu tidak perlu dirawat; anak boleh ngedot sambil tidur.
 - Peran: **pembeli** (memutuskan klinik untuk keluarga) → nilai jangka panjang untuk Ruma tinggi.
 
-### S3 — Sadar penampilan (behel, gigi kuning, rapi) · 18–35 th, menengah-atas (H)
+### S3: Sadar penampilan (behel, gigi kuning, rapi) · 18–35 th, menengah-atas (H)
 - Tugas: senyum lebih percaya diri; ingin tahu proses sebelum memutuskan perawatan estetik.
 - Mitos: behel = gigi rapi permanen; pasta pemutih bisa memutihkan seperti bleaching; kopi tidak berpengaruh kalau rajin sikat.
 - Cocok dengan positioning Ruma (premium, clean). Topik: behel menggeser gigi, retainer, noda kopi.
 
 **Follower vs pembeli:** konten memimpin dengan **S1** (paling luas, paling suka membagikan). S2 & S3 adalah calon pasien bernilai tinggi Ruma; diberi 1 dari tiap 3–4 konten.
 
-## Bank Bahasa (H — pakai kata mereka, bukan kata dokter)
+## Bank Bahasa (H: pakai kata mereka, bukan kata dokter)
 | Kata dokter | Kata audiens (dugaan, validasi dari komentar) |
 |---|---|
 | karies | gigi bolong, gigi berlubang, titik hitam di gigi |

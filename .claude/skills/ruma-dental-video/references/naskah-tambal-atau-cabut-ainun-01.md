@@ -12,6 +12,6 @@
 | 4 | 14,4–19,8 | a0092 36,5 | "Dan tambah dalam juga lubangnya. Takutnya enggak bisa dipertahankan, bisa dicabut" | penanda: Dua kemungkinan |
 | 5 | 19,8–21,9 | a0092 41,9 (punch-in) | "Kalau masih bisa, ditambal kembali" | subtitle |
 | 6 | 21,9–24,7 | 0086 (dokter di kursi) | (suasana ruangan) | Ditambal atau dicabut, / **dicek dulu.** |
-| 7 | 24,7–28,7 | penutup standar | — | pesan "Ditambal atau dicabut?\|Dicek dulu." |
+| 7 | 24,7–28,7 | penutup standar | - | pesan "Ditambal atau dicabut?\|Dicek dulu." |
 
 Catatan: kata antara "saraf" dan "saluran akar" (34,4–35,5) tidak jelas di transkrip; subtitle hanya kata yang terdengar jelas.
