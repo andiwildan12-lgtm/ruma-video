@@ -16,6 +16,8 @@ Strategi besar akun (tujuan, kanal, cara menang, fase): **`references/social-str
 2. **Video tidak lewat Google Drive.** Dikirim ke Pak Dir di chat; **Pak Dir mengunggah sendiri ke Instagram.** Claude TIDAK memposting Reel.
 3. Jadwal otomatis yang **masih aktif** (chat "Audit akun dan upload otomatis"): balas komentar tgl ganjil 20.22 (`trig_01TnPm9nDRoJYfowrQurgcZY`; request topik → papan status Drive) dan laporan mingguan Senin 07.35 (`trig_015b45txWH6yDG6PUv3nFFNR`). **Dimatikan 20 Nov:** posting otomatis (`trig_01Y5Drz2z5yXBaVX7W2Rx12a`) dan paket naskah mingguan (`trig_01RVnpTZLs6KoojaJQKqn7UA`). Chat produksi punya pengingat pagi 08.33 WITA tgl ganjil.
 
+**Ritme terbaru [Keputusan Dir 7 Des 2026]:** unggah **1 Reel setiap hari** (bukan lagi selang 1 hari), diunggah Dir sendiri ±18.00–20.00 WITA. Cek komentar otomatis tiap hari 21.07 WITA (`trig_01TnPm9nDRoJYfowrQurgcZY`). Target mingguan (bagian 14a) dibaca untuk ±7 Reel/minggu.
+
 ## 0. SINKRON ANTAR-CHAT [WAJIB, Pak Dir 20 Nov 2026]
 Pak Dir tidak mau menjadi "penghubung" antar-chat. Setiap chat yang mengerjakan @dalamgigi, **sebelum mulai kerja**:
 1. `git pull origin main` dulu supaya memakai versi skill terbaru. **Jangan menggabungkan cabang lain** (cabang `claude/*` dan `usulan/*` bisa milik staf; usulan staf hanya masuk lewat tinjauan Dir).
