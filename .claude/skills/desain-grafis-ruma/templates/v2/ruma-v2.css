@@ -1,0 +1,48 @@
+/* GAYA BAKU v2 RUMA DENTAL (2 Des 2026, diusulkan setelah audit antislop 002, disetujui Pak Dir: "ikuti saranmu").
+   Alasan tiap unsur (R-31):
+   - Latar Mint #E8F8F6: warna latar resmi Ruma; membedakan dari latar putih UPG di grid.
+   - Kartu kertas #FFFDF8: benda fisik "kartu klinik", padanan kalem dari kertas sobek UPG; membuat desain terasa dibuat tangan.
+   - Foto cetak berbingkai putih: foto asli Ruma diperlakukan seperti cetakan, bukan kotak digital.
+   - SATU benda utama per slide (.utama) yang diberi bayangan + miring; benda lain (.datar) rata tanpa bayangan: satu titik fokus.
+   - Garis atap Turquoise di bawah kata kunci (.kunci): dari bentuk atap logo; pengganti stabilo agar tidak mirip UPG.
+   - Motif daun hasil jiplak mural dinding Ruma (IMG_19), bukan gambar karangan.
+   - Logo kiri atas, selalu: searah thumbnail Reels yang di-ACC.
+   - Montserrat: pasangan resmi (pengganti Neue Montreal; keputusan Pak Dir 2 Des 2026 tetap Montserrat).
+   - Teks minimum 24 px; judul 84-104 px; carousel maks. ±4 slide.
+   Dial: ENERGY 1 / RHYTHM 2 / MOTION 1 (video: 2.5D). */
+@font-face{font-family:M;font-weight:400;src:url(montserrat-latin-400-normal.woff2)}
+@font-face{font-family:M;font-weight:500;src:url(montserrat-latin-500-normal.woff2)}
+@font-face{font-family:M;font-weight:600;src:url(montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(montserrat-latin-700-normal.woff2)}
+:root{--deep:#354B49;--turq:#28CDBD;--mint:#E8F8F6;--muted:#54665D;--kertas:#FFFDF8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#999;font-family:M,sans-serif;color:var(--deep)}
+.k{position:relative;width:1080px;height:1440px;overflow:hidden;background:var(--mint);margin-bottom:20px}
+.logo{position:absolute;top:70px;left:80px;height:72px;z-index:9}
+.no,.geser{position:absolute;right:80px;bottom:56px;font:500 26px M;color:var(--muted);z-index:9}
+.geser{font-weight:600;color:var(--deep)}
+.label{font:600 28px M;color:var(--muted)}
+.judul{position:absolute;left:80px;font:700 92px/1.04 M;letter-spacing:-2.5px;z-index:5}
+.kunci{position:relative;white-space:nowrap}
+.kunci::after{content:"";position:absolute;left:-.04em;right:-.04em;bottom:-.16em;height:.2em;background:url(atap.svg) center/100% 100% no-repeat}
+.catatan{position:absolute;left:80px;bottom:56px;font:500 26px M;color:var(--muted);z-index:9}
+/* benda */
+.foto{position:absolute;background:#fff;padding:16px 16px 64px;z-index:2}
+.foto img{width:100%;height:100%;object-fit:cover;display:block}
+.foto i{position:absolute;left:0;right:0;bottom:16px;text-align:center;font:500 24px M;color:var(--muted);font-style:normal}
+.kartu{position:absolute;background:var(--kertas);border-radius:22px;padding:48px 56px;z-index:3}
+.kartu p{font:400 36px/1.42 M;margin-top:20px}
+.kartu p:first-child{margin-top:0}
+.kartu b{font-weight:600}
+.kartu h2{font:700 58px/1.06 M;letter-spacing:-1px;margin-top:10px}
+.utama{box-shadow:0 26px 50px rgba(53,75,73,.22);z-index:4}
+.datar{box-shadow:none;border:2px solid #D9E6E2}
+.penuh{position:absolute;left:0;right:0;overflow:hidden;z-index:1}
+.penuh img{width:100%;height:100%;object-fit:cover;display:block}
+.daun{position:absolute;z-index:1;opacity:.55;pointer-events:none}
+/* daftar centang pena */
+.cek{list-style:none}
+.cek li{display:flex;gap:24px;align-items:flex-start;padding:14px 0;border-top:2px dashed #DCE4E1;font:600 34px/1.25 M}
+.cek li:first-child{border-top:0}
+.cek li small{display:block;font:400 26px/1.35 M;color:var(--muted);margin-top:4px}
+.cek li::before{content:"";flex:none;width:44px;height:44px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'><path d='M7 24 C12 28 15 32 18 36 C24 24 31 14 39 7' fill='none' stroke='%2328CDBD' stroke-width='6' stroke-linecap='round'/></svg>") center/contain no-repeat}

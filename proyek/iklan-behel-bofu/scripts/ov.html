@@ -1,0 +1,22 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Lapisan Iklan Behel BOFU</title><link rel="stylesheet" href="ov.css"></head><body><div id="r"></div><script>
+const sb=s=>`<div class="sub pp"><p>${s}</p></div>`, ST=(n,s)=>`<div class="st pp"><b>${n}/4</b><span>${s}</span></div>`;
+const E=[
+ [0.1,2.4,`<div class="ttl pp"><span>Pasang behel</span></div>`],
+ [2.4,3.93,`<div data-nf><div class=ttl><span>Pasang behel</span><span class="k pp">Rp3 juta per rahang</span></div></div>`],
+ [4.0,7.03,`<div class="ttl pp"><span>Harganya jelas</span><span class=k>dari awal</span></div>`],
+ [5.68,7.03,sb(`<span class=k>bisa dicicil</span>`)],
+ [7.12,8.97,sb(`ngobrol dulu <span class=k>dengan dokter gigi</span>`)],
+ [9.0,10.47,sb(`<span class=k>dicetak,</span>`)],
+ [10.52,13.0,sb(`difoto, <span class=k>kelihatan di layar</span>`)],
+ [13.08,15.67,`<div class="ttl pp"><span>Dipasang langsung</span><span class=k>dokter gigi</span></div>`],
+ [15.8,17.93,`<div class="ttl pp"><span>Tempat nyaman untuk</span><span class=k>kembali tersenyum</span></div>`],
+ [17.98,23.47,`<div data-nf><div class=card><div class="s el">Klinik Gigi Ruma Dental</div><h1 class=el>Pasang behel</h1><div class="p el">per rahang<b>Rp3 juta</b></div><div class="w el">Chat admin · WA 0898-7735-463</div></div></div>`],
+ [0,23.47,`<div data-nf data-lp><div class=lp><img src="logo.png" alt="Ruma Dental"></div></div>`]];
+window.go=t=>{const r=document.getElementById('r');let h='';
+ E.forEach(([a,b,x])=>{if(t>=a&&t<b){let op=x.startsWith('<div data-nf')?1:Math.min(1,(t-a)/0.18);if(!x.includes('data-lp'))op=Math.min(op,(b-t)/0.1);h+=`<div style="opacity:${Math.max(0,op).toFixed(3)}" data-a="${a}">${x}</div>`}});
+ r.innerHTML=h;
+ r.querySelectorAll('[data-a]').forEach(w=>{const a=+w.dataset.a;const p=Math.min(1,(t-a)/0.16);
+  const sc=p<1?(0.86+0.18*p):(1.04-0.04*Math.min(1,(t-a-0.16)/0.1));
+  w.querySelectorAll('.pp').forEach(e=>{e.style.transform=`scale(${sc})`});
+  w.querySelectorAll('.el').forEach((e,i)=>{const q=Math.max(0,Math.min(1,(t-a-0.1-0.18*i)/0.25));e.style.opacity=q;e.style.transform=`translateY(${(1-q)*14}px)`});});};
+</script></body></html>

@@ -1,0 +1,12 @@
+/* Gaya rubrik Ruma Dental (keputusan Pak Dir 2 Des 2026). Font lokal supaya render tidak bergantung internet. */
+@font-face{font-family:Montserrat;font-weight:400;src:url(fonts/montserrat-latin-400-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:500;src:url(fonts/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:600;src:url(fonts/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:700;src:url(fonts/montserrat-latin-700-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:800;src:url(fonts/montserrat-latin-800-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:300;font-style:italic;src:url(fonts/montserrat-latin-300-italic.woff2)}
+@font-face{font-family:Montserrat;font-weight:400;font-style:italic;src:url(fonts/montserrat-latin-400-italic.woff2)}
+@font-face{font-family:Montserrat;font-weight:700;font-style:italic;src:url(fonts/montserrat-latin-700-italic.woff2)}
+*{box-sizing:border-box}
+body{margin:0;background:#999}
+/* Font italic 500 tidak dimuat: pakai 300 (judul miring tipis), 400, atau 700. */
