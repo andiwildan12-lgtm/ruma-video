@@ -149,6 +149,7 @@ Struktur baku ±60 detik:
 - Judul 2 baris di tengah: **baris 1 putih** (Outfit 700), **baris 2 mint #5FE3D3 HURUF BESAR** (Outfit 800), berbentuk pertanyaan.
 - Simbol Ruma kecil di lingkaran krem, pojok kiri atas.
 - Teks di zona crop grid 3:4 (y 240–1680 dari 1920).
+- **Nomor konten/seri tidak ditampilkan** di sampul maupun di video (keputusan Pak Dir 9 Des 2026: urutan unggah acak, angka di grid jadi tidak rapi). Label pojok cukup "DALAM GIGI" atau "SEJARAH GIGI" tanpa "#N". Nomor tetap dipakai di dalam: nama file, folder kerja, log, dan judul file caption.
 - Template: `scripts/cover.html` + `scripts/cover.js`. Sudut kamera sampul selang-seling (close-up ↔ dari atas).
 
 ## 6. Caption
