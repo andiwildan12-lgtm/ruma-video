@@ -125,6 +125,7 @@ Struktur baku ±60 detik:
 ## 4. Gaya Visual dan Audio
 
 - 3D bersih: latar krem hangat #F4EFE6, gigi putih matte, gusi #E3A49B, **satu aksen teal #2CCDBD**, teks gelap #0F4F4B. Dunia 3D krem ini **pengecualian resmi khusus @dalamgigi** (keputusan Pak Dir 2 Des 2026, demi konsistensi grid; `ruma-dental-video/references/aturan-berlaku.md` §5). Akun utama Ruma tetap palet resmi.
+- **Pixel art tidak dipakai** untuk @dalamgigi (keputusan Pak Dir 9 Des 2026: tidak cocok dengan gaya editing akun ini; dipakai di proyek lain). Referensi seperti @seeinnerworks hanya diambil alur isinya, bukan gaya gambarnya.
 - Gigi berbentuk dikenali (seri pipih, taring runcing, premolar 2 tonjol, geraham 4 tonjol). Ilustrasi senyum/lengkung gigi, **tanpa wajah dan tanpa mata**.
 - **Anti-monoton**: kamera berganti tiap 2–4 detik (atas → menyusur rendah → mengitari → masuk lorong sela gigi → close-up → naik), blend 0,75 detik + bunyi whoosh. **Setiap shot wajib bergerak pelan (drift)**, tidak boleh diam ≥1,5 detik (QC akan menandai).
 - **Angka besar** di pojok kanan atas (Outfit 200) + **subtitle kinetik** di tengah (Outfit 700): kata muncul tepat saat diucapkan, kata kunci berlatar teal pop (`kinetic.js`, sejak #04). Label kecil (tag) menempel ke objek 3D.
