@@ -23,3 +23,9 @@ Hasil ukur 7 hari setelah tayang (IG: simpan, bagikan, jangkauan; TikTok: rata-r
 | R15 | 29 Nov 2026 | ACC oleh pembuat konten (Pak Dir atau staf pembuatnya) dengan rancangan berversi + `acc_gate.py --by`. Perubahan aturan dari staf = usulan. |
 | R16 | 2 Des 2026 | Bersih-bersih repo (keputusan Pak Dir; 3 prinsip: tidak terasa AI, sedikit revisi, sesuai brief & style guide). Dibuat `aturan-berlaku.md` (satu sumber kebenaran + 10 penyebab revisi) dan catatan ini; gerbang mutu bersama `panduan-visual-terpadu/references/gerbang-mutu.md`. Dihapus: papan gambar PNG lama di references (±40 MB), draf naskah yang sudah diganti, template poster lama (Poppins/krem), draf poster lama di `output/desain`. Palet di SKILL disamakan ke palet resmi. |
 | R17 | 2 Des 2026 | Keputusan Pak Dir: template desain Ruma (carousel dll.) disusun tim marketing, lewat usulan + ACC Pak Dir. Pemicu otomatis: hook `UserPromptSubmit` (`.claude/hooks/pengingat-skill.sh`) mengingatkan Claude di setiap pesan untuk memuat peta skill, aturan berlaku, dan gerbang mutu tanpa disebut pengguna. Audit antislop 001 Ruma: `anti-slop/audit-001-2026-12-02.md`. |
+
+## 11 Des 2026 (proyek veneer drg. Meuthia, Dental Spa V8)
+- Alat `panduan-visual-terpadu/scripts/cek_area_aman.py` + bingkai CapCut/Canva jadi langkah wajib setelah render (uji Dental Spa V7→V8: subtitle 4 baris keluar area aman, diperbaiki dengan subtitle dipatok dari bawah).
+- Privasi: nama pasien terucap boleh terdengar; samarkan wajah hanya bila wajah jelas terlihat (keputusan Dir).
+- Audit titik potong suara dengan 2 model Whisper (kata tersisa di awal potongan baru ketahuan di model kedua). Kata bertanda hubung di subtitle diberi `white-space:nowrap`.
+- 7 efek baru (glass type, pull-back reveal, zoom-through cut, paper cut, doodle boil, checklist, cover story) disetujui Dir: "semua efek", Claude menyarankan per konten.

@@ -30,7 +30,7 @@ Skill `desain-grafis-ruma`: feed/carousel **4:5 (1080×1350)**, story 9:16, pale
 ## 4. Orang, privasi, klaim
 | Hal | Aturan berlaku |
 |---|---|
-| Wajah pasien | Organik: **blur halus** (bukan mosaik) bila berpotensi terlihat. Testimoni: wajah boleh bila pasien izin (dikonfirmasi Pak Dir per pasien); klip tindakan tetap blur. Iklan: tidak di-blur (21 Nov) |
+| Wajah pasien | Organik: **blur halus** (bukan mosaik) **hanya bila wajah pasien jelas terlihat** (cek tiap 0,5 dtk); dari belakang/tertutup tangan dokter = tanpa blur. Nama pasien yang terucap boleh tetap terdengar, tidak ditulis di teks layar (keputusan Dir 11 Des 2026, berlaku UPG dan Ruma). Pasien di bawah umur: izin tertulis orang tua. Testimoni: wajah boleh bila pasien izin (dikonfirmasi Pak Dir per pasien); klip tindakan tetap blur. Iklan: tidak di-blur (21 Nov) |
 | Wajah dokter | Video: boleh. Poster/desain: tidak ditampilkan |
 | Close-up tindakan | Organik: boleh. Iklan: hanya bila Pak Dir meminta; risiko penolakan Meta disampaikan sekali |
 | Casting | Orang yang tampil sebagai pasien tidak boleh muncul juga sebagai admin/resepsionis di video yang sama |
