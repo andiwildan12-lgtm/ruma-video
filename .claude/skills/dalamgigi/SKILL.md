@@ -303,7 +303,7 @@ Akun IG @dalamgigi terhubung ke Claude lewat konektor **Windsor.ai for Social Me
 5. Spam/akun bodong/promosi orang lain → `hide_comment` (bukan hapus), laporkan di ringkasan.
 6. Dilarang: komentar palsu, like/komentar dari akun lain, menyebut harga/promo, membalas dengan diagnosis.
 
-**Gaya balasan komentar [Keputusan Dir 11 Des 2026]:** singkat 1–2 kalimat, santai, tanpa daftar bernomor dan tanpa kesan mengajari. Beri satu saran kecil, lalu ajak cek ke dokter gigi. Contoh: "Waduh, semoga cepat beres ya kak 🙏 Kalau patahannya ketemu, simpan di susu dulu, terus langsung cek ke dokter gigi biar bisa ditangani secepatnya."
+**Gaya balasan komentar [Keputusan Dir 11 Des 2026]:** singkat 1–2 kalimat, santai, tanpa daftar bernomor dan tanpa kesan mengajari. Beri satu saran kecil, lalu ajak cek ke dokter gigi. Tanpa basa-basi pembuka ("Waduh, semoga cepat beres…") dan tanpa langkah-langkah. Contoh yang di-OK: "Jangan dipakai mengunyah dulu ya kak, langsung cek ke dokter gigi biar bisa ditangani secepatnya 🙏"
 
 ### 12c. Langkah Teknis Unggah
 
