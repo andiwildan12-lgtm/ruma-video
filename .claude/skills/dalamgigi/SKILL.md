@@ -10,9 +10,9 @@ Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir"
 Strategi besar akun (tujuan, kanal, cara menang, fase): **`references/social-strategy.md`**. Siapa penontonnya (segmen, mitos, bank bahasa): **`references/audience.md`**. Baca keduanya sebelum merencanakan konten.
 
 ## 00. ALUR BERLAKU SEKARANG [DISEPAKATI Pak Dir 20 Nov 2026: menggantikan alur otomatis di bagian 12, 14b, 15 bila bertentangan]
-1. **Konten dibuat di HARI tayang** (tanggal ganjil, tayang 19.00 WITA; video jadi paling lambat 12.00 WITA) oleh chat produksi. Ada request topik di komentar → itu yang dibuat; tidak ada → topik cadangan (urutan: behel → mitos sikat keras → gigi kuning → tebak geraham → ngilu; draf di `references/paket-naskah-dalamgigi-21-29nov.md` & `naskah-behel-07.md`).
+1. **Tanpa jadwal tayang tetap (keputusan Pak Dir 10 Des 2026, menggantikan "tanggal ganjil 19.00" dan "selang 1 hari"):** Pak Dir mengunggah kapan saja (bisa 1×/hari, 2 hari sekali, atau 2×/hari). Konten dibuat sebagai **stok**, bukan per tanggal: di log, naskah, caption, dan laporan **jangan tulis "rencana tayang <tanggal>"**, cukup "stok, jadi <tanggal>". Topik berikutnya: request komentar yang lolos uji value dulu, lalu daftar topik cadangan. Karena urutan unggah acak, **tiap video harus berdiri sendiri** (tanpa nomor di layar, tanpa "seperti video kemarin").
 2. **Video tidak lewat Google Drive.** Dikirim ke Pak Dir di chat; **Pak Dir mengunggah sendiri ke Instagram.** Claude TIDAK memposting Reel.
-3. Jadwal otomatis yang **masih aktif** (chat "Audit akun dan upload otomatis"): balas komentar tgl ganjil 20.22 (`trig_01TnPm9nDRoJYfowrQurgcZY`; request topik → papan status Drive) dan laporan mingguan Senin 07.35 (`trig_015b45txWH6yDG6PUv3nFFNR`). **Dimatikan 20 Nov:** posting otomatis (`trig_01Y5Drz2z5yXBaVX7W2Rx12a`) dan paket naskah mingguan (`trig_01RVnpTZLs6KoojaJQKqn7UA`). Chat produksi punya pengingat pagi 08.33 WITA tgl ganjil.
+3. Jadwal otomatis yang **masih aktif** (chat "Audit akun dan upload otomatis"): balas komentar tgl ganjil 20.22 (`trig_01TnPm9nDRoJYfowrQurgcZY`; request topik → papan status Drive) dan laporan mingguan Senin 07.35 (`trig_015b45txWH6yDG6PUv3nFFNR`). **Dimatikan 20 Nov:** posting otomatis (`trig_01Y5Drz2z5yXBaVX7W2Rx12a`) dan paket naskah mingguan (`trig_01RVnpTZLs6KoojaJQKqn7UA`). Pengingat pagi 08.33 tgl ganjil (`trig_01HMF5MWDpTMx9UFZKA3cdkr`) **dimatikan 10 Des** (tidak ada jadwal tayang lagi).
 
 ## 0. SINKRON ANTAR-CHAT [WAJIB, Pak Dir 20 Nov 2026]
 Pak Dir tidak mau menjadi "penghubung" antar-chat. Setiap chat yang mengerjakan @dalamgigi, **sebelum mulai kerja**:
@@ -87,6 +87,29 @@ Editing **tetap dikerjakan Claude sampai video jadi** (animasi 3D, teks, SFX, tr
 
 ## 3. Formula Video
 
+### 3a-0. SYARAT TOPIK: "KEBIASAAN TERBALIK" [Pak Dir 28 Nov 2026] — wajib lolos sebelum naskah
+Topik hanya dipilih bila memenuhi salah satu:
+1. **Yang orang hindari, padahal justru harus dilakukan** (contoh pemenang #05: gusi berdarah dihindari saat sikat → justru harus disikat).
+2. **Yang orang lakukan, padahal justru bikin makin parah.**
+Penjelasannya harus di luar dugaan penonton (tidak bisa ditebak dari judul). Topik "pengetahuan umum" (kenapa kopi bikin kuning, kenapa ngilu) tanpa kebiasaan yang dibalik = DITOLAK. Data 28 Nov: #05 61,9 rb vs #06–#10 0,9–2,3 rb; yang turun adalah simpan & bagikan, bukan durasi tonton.
+Format ikut: teks hook besar di layar 0–2 dtk (gejala/kebiasaan langsung terlihat), ±45 dtk, ajakan bagikan ("kirim ke yang masih begini"), maks 5 hashtag.
+
+**Gaya tutur [Pak Dir 1 Des 2026]:** label "Tahap satu/dua/tiga" dan "Satu, dua, tiga" di narasi terasa template. Alur formula tetap (hook kontra → follow → penyebab berurutan → analogi → masalahnya → cara → ingat → CTA), tapi diucapkan sebagai cerita mengalir ("Ceritanya begini…", "Kenapa nggak kerasa? Karena…", "Jadi…"). Angka besar di layar boleh tetap sebagai penanda visual.
+
+**Storytelling tanpa tokoh [Pak Dir 2 Des 2026]:** cerita boleh, tapi JANGAN pakai tokoh bernama (Rina, Pak Anto, dll.). Pakai sudut pandang "kamu" + garis waktu (hari ke-1, ke-3, ke-7 / jam 22.00, 22.05 …) atau perjalanan proses di dalam gigi. Suara pilihan saat ini: **Gunawan** (`Bg6KNp66MkNAZdWJECjU`, hangat-dalam).
+
+### 3a. FORMULA PEMENANG (#05 Gusi berdarah, 56,7 rb views) — WAJIB jadi pola naskah [Pak Dir 23 Nov: "tetap pakai gaya konten yang tembus 50 rb"]
+Urutan narasi (target ≤75 dtk; retensi #05 34%, jangan lebih panjang):
+1. **Hook kontra/relatable (0–4 dtk):** satu kalimat yang membalik anggapan ("Justru…") atau momen yang penonton kenal sendiri ("…lidah sibuk ngorek-ngorek?"). Visual sudah bergerak di frame 1.
+2. Satu kalimat follow singkat ("Follow Dalam Gigi, ya.").
+3. **"Kok bisa?" → TEPAT 3 tahap bernomor** (angka besar di pojok), tiap tahap satu proses yang terlihat.
+4. **Satu analogi sehari-hari** di tahap kunci (#05: kerak di dasar teko; #04: jari terjepit cincin; #07: pindah rumah bata). Analogi harus bisa digambar.
+5. **"Masalahnya, banyak orang malah…"** = kebiasaan salah yang penonton akui ("oh pantas, saya juga begitu"), suasana redup.
+6. **"Kabar baiknya…" → 3 cara konkret bernomor** + patokan waktu/hasil (mis. "1–2 minggu"), suasana terang.
+7. **"Ingat, X itu tanda Y, bukan Z."** (#05: "gusi berdarah itu tanda minta dibersihkan, bukan minta dihindari").
+8. CTA standar ("Mau dibahas apa lagi soal gigi?…") + "Jangan lupa follow, ya."
+Kalau topik punya banyak penyebab, pilih maksimal 2 yang paling sering; sisanya jadi video terpisah atau caption. Lebih baik satu proses jelas daripada banyak daftar.
+
 Gaya isi mengikuti referensi yang disukai Pak Dir:
 - **jktlagi** ("Bayangin kalau seluruh Jakarta tinggal di menara"): pengandaian → **rantai angka** → **"sisanya?"** → manfaat pribadi.
 - **Studio AnakArsi** (The Interlace): "Coba bayangin…" → jawaban gampang → **"tapi…"** → solusi bertahap.
@@ -102,6 +125,7 @@ Struktur baku ±60 detik:
 ## 4. Gaya Visual dan Audio
 
 - 3D bersih: latar krem hangat #F4EFE6, gigi putih matte, gusi #E3A49B, **satu aksen teal #2CCDBD**, teks gelap #0F4F4B. Dunia 3D krem ini **pengecualian resmi khusus @dalamgigi** (keputusan Pak Dir 2 Des 2026, demi konsistensi grid; `ruma-dental-video/references/aturan-berlaku.md` §5). Akun utama Ruma tetap palet resmi.
+- **Pixel art tidak dipakai** untuk @dalamgigi (keputusan Pak Dir 9 Des 2026: tidak cocok dengan gaya editing akun ini; dipakai di proyek lain). Referensi seperti @seeinnerworks hanya diambil alur isinya, bukan gaya gambarnya.
 - Gigi berbentuk dikenali (seri pipih, taring runcing, premolar 2 tonjol, geraham 4 tonjol). Ilustrasi senyum/lengkung gigi, **tanpa wajah dan tanpa mata**.
 - **Anti-monoton**: kamera berganti tiap 2–4 detik (atas → menyusur rendah → mengitari → masuk lorong sela gigi → close-up → naik), blend 0,75 detik + bunyi whoosh. **Setiap shot wajib bergerak pelan (drift)**, tidak boleh diam ≥1,5 detik (QC akan menandai).
 - **Angka besar** di pojok kanan atas (Outfit 200) + **subtitle kinetik** di tengah (Outfit 700): kata muncul tepat saat diucapkan, kata kunci berlatar teal pop (`kinetic.js`, sejak #04). Label kecil (tag) menempel ke objek 3D.
@@ -125,6 +149,7 @@ Struktur baku ±60 detik:
 - Judul 2 baris di tengah: **baris 1 putih** (Outfit 700), **baris 2 mint #5FE3D3 HURUF BESAR** (Outfit 800), berbentuk pertanyaan.
 - Simbol Ruma kecil di lingkaran krem, pojok kiri atas.
 - Teks di zona crop grid 3:4 (y 240–1680 dari 1920).
+- **Nomor konten/seri tidak ditampilkan** di sampul maupun di video (keputusan Pak Dir 9 Des 2026: urutan unggah acak, angka di grid jadi tidak rapi). Label pojok cukup "DALAM GIGI" atau "SEJARAH GIGI" tanpa "#N". Nomor tetap dipakai di dalam: nama file, folder kerja, log, dan judul file caption.
 - Template: `scripts/cover.html` + `scripts/cover.js`. Sudut kamera sampul selang-seling (close-up ↔ dari atas).
 
 ## 6. Caption
@@ -140,7 +165,7 @@ Unggah: sampul dari rol kamera, atur crop grid, tanpa musik, lokasi Makassar, ja
 2. Tulis **naskah** (narasi + adegan + angka pojok + subtitle) sesuai formula bagian 3 dan aturan bagian 2. Sertakan daftar fakta medis yang perlu divalidasi.
 3. Pak Dir validasi / OK naskah.
 3b. **Papan gambar** (frame probe per adegan) dikirim → **ACC Pak Dir**. Tanpa ACC papan gambar: dilarang membuat suara atau render.
-4. Narasi ElevenLabs (2 take, satu generasi) → pilih take → **transkripsi Scribe** (timestamp per kata) → kunci waktu adegan + `words` di cfg.
+4. Narasi ElevenLabs **1 versi saja (generations_count: 1)**, keputusan Pak Dir 20 Nov: hemat kredit → **transkripsi Scribe** (timestamp per kata) → kunci waktu adegan + `words` di cfg. Perbaikan kecil: sambung potongan TTS pendek.
 5. **Gerbang Audit 4 Lapis** (naskah/fakta → frame probe → sinkron teknis → setelah encode: `qc.sh` harus LULUS), tanpa saran baru; perbaiki sendiri. Tampilkan ke Pak Dir tabel "sebelum → sesudah" bila naskah diubah.
 6. Render penuh di latar → lembar kontak render penuh → mix SFX → encode tanpa `-shortest` → `qc.sh` → sampul.
 7. **Paket kirim**: video `dalamgigi-NN-topik-vN.mp4`, sampul, caption IG, caption TikTok, komentar pertama (file `output/dalamgigi-NN-caption.md`). Caption wajib lolos **Checklist Caption** (bagian 12d).
@@ -148,7 +173,7 @@ Unggah: sampul dari rol kamera, atur crop grid, tanpa musik, lokasi Makassar, ja
 9. **Kelola**: +1 jam cek & balas komentar (bagian 12b); +24 jam dan +72 jam tarik data, isi log (bagian 9) dan tabel evaluasi (bagian 13).
 10. Setelah terbit: perbarui **log unggahan** (bagian 9) dan status di tabel rencana. Pelajaran baru → bagian 11.
 
-**Ritme [DISEPAKATI 19 Nov 2026, menggantikan "tiap hari"]: posting SELANG 1 HARI** (19 Nov, 21 Nov, 23 Nov, …) jam 19.00 WITA, ±15 Reel/30 hari, bergantian video utama ↔ Reel pendek (bagian 14b). Selalu ada **stok ≥2 konten jadi**. Fakta medis divalidasi Pak Dir **sekaligus seminggu sekali**.
+**[TIDAK BERLAKU sejak 10 Des 2026: unggah bebas waktu, lihat bagian 00 no. 1]** Ritme lama: posting SELANG 1 HARI (19 Nov, 21 Nov, 23 Nov, …) jam 19.00 WITA, ±15 Reel/30 hari, bergantian video utama ↔ Reel pendek (bagian 14b). Selalu ada **stok ≥2 konten jadi**. Fakta medis divalidasi Pak Dir **sekaligus seminggu sekali**.
 
 ## 8. Rencana Konten
 
@@ -160,9 +185,10 @@ Unggah: sampul dari rol kamera, atur crop grid, tanpa musik, lokasi Makassar, ja
 | 04 | Sakit gigi hilang | Sakit gigi hilang / BERARTI SEMBUH? | Lanjutan #02: 4 tahap (lubang → saraf radang, analogi jari terjepit cincin → saraf mati, dikira sembuh → nanah, gusi bengkak) → 3 cara + tanda bahaya → **CTA "mau dibahas apa lagi?" + follow** | ✅ Terbit 18 Nov |
 | 05 | Gusi berdarah | Gusi berdarah / BERHENTI SIKAT? | Sisa makanan → plak (jam) → mineral air liur → karang (analogi kerak teko) → karang kasar, gusi meradang, berdarah → sikat miring, benang, scaling, 1–2 minggu → CTA. Ilustrasi M1 bawah, gusi bergelombang | 🎬 v2 jadi (74,6 dtk), QC lulus |
 | 06 | Bau mulut (request penonton) | Sudah sikat gigi, / KOK MASIH BAU MULUT? | Lapis demi lapis: 1 lidah (pangkal, tidur → air liur turun → gas belerang, sikat lidah belakang→depan + minum air) → 2 sela gigi & gusi (sisa makanan, karang, radang, lubang → benang + scaling/tambal) → 3 luar mulut (hidung, tenggorokan, lambung → dokter) → "dicari sumbernya, bukan cuma ditutupi" → CTA | 🎬 v1 jadi 20 Nov (73,9 dtk), QC lulus |
-| 07 | Behel menggeser gigi | Gimana behel / MENGGESER GIGI? | Tulang dibongkar di sisi tertekan, dibangun di sisi tertarik (analogi pindah rumah bata demi bata) → dorongan kawat melemah → kontrol = setel ulang (grafik progres tangga) → CTA. Naskah `references/naskah-behel-07.md` | Draf, menunggu validasi Pak Dir |
-| 08 | Ngilu kena dingin | Kenapa gigi / NGILU KENA DINGIN? | Saluran halus di lapisan dalam; penyebab bisa macam-macam | Ide |
-| 09 | 365 cangkir kopi | Setahun 365 cangkir / GIGIMU IKUT NGOPI? | Noda menempel lalu meresap; permukaan vs lapisan dalam | Ide |
+| 07 | Behel menggeser gigi | Gimana behel / MENGGESER GIGI? | Tulang dibongkar di sisi tertekan, dibangun di sisi tertarik (analogi pindah rumah bata demi bata) → dorongan kawat melemah → kontrol = setel ulang (grafik progres tangga) → CTA. Naskah `references/naskah-behel-07.md` | ⛔ v1 DITAHAN (anatomi belum benar, lihat bagian 11); perbaikan menunggu instruksi Pak Dir, narasi tetap |
+| 08 | Makanan nyangkut di gigi belakang (request penonton #05) | Makanan nyangkut / DI GIGI BELAKANG? | Celah antar geraham → 4 penyebab (lubang sisi, tambalan kurang pas, bungsu miring, gigi dicabut) → serat terjepit → gusi sela radang & berdarah → benang/sikat sela, jangan dicungkil → 1–2 minggu → periksa, tambalan menutup celah → CTA | ✅ v1 jadi 23 Nov (90 dtk, QC lulus), dikirim ke Pak Dir untuk tayang 23 Nov 19.00 |
+| 09 | Sikat keras bikin ngilu (cadangan, tanpa request) | Sikat keras-keras / JUSTRU BIKIN NGILU? | Formula #05: gosok keras → 1 gusi terkikis turun (analogi panci antilengket + sabut kawat) → 2 leher gigi terbuka tanpa email, ribuan saluran mikro → 3 dingin → cairan bergerak → saraf kaget → "malah ganti sikat lebih keras" → 3 cara (bulu lembut pegang pensil · pendek pelan miring ke gusi · pasta sensitif, menetap → dokter) → "bersih itu soal cara, bukan soal tenaga" → CTA | ✅ v1 jadi 25 Nov (73,8 dtk) |
+| 10 | 365 cangkir kopi (✅ jadi 27 Nov) | Setahun 365 cangkir / GIGIMU IKUT NGOPI? | Noda menempel lalu meresap; permukaan vs lapisan dalam | Ide |
 | 10 | Gigi bungsu miring | Kenapa gigi bungsu / TUMBUH MIRING? | Rahang tidak cukup ruang | Ide |
 | 11 | Retainer | Behel lepas / GIGI BISA BALIK? | Gigi cenderung kembali; retainer menjaga hasil | Ide |
 
@@ -172,7 +198,8 @@ Isi dari komentar "mau dibahas apa lagi?". Topik dengan peminta terbanyak diprio
 
 | Topik | Jumlah peminta | Sumber (video #) | Tanggal pertama | Status |
 |---|---|---|---|---|
-| Proses bau mulut | ≥1 (komentar) | #04/#05 | 19 Nov 2026 | Dijawab di #06 (render 20 Nov) |
+| Proses bau mulut | 1 (@ryzenx_86) | #05 | 19 Nov 2026 | ✅ Tayang #06 21 Nov; pengusul sudah dibalas "Sudah kami jawab" |
+| (kandidat) Makanan nyangkut di geraham paling belakang + gusi berdarah saat dibersihkan | 1 (keluhan, bukan request langsung) | #05 | 20 Nov 2026 | Usul: video "Kenapa makanan sering nyangkut di gigi paling belakang?" (sela renggang, lubang, gusi menutupi gigi bungsu). Perlu OK Pak Dir |
 
 ## 9. Log Unggahan
 
@@ -184,7 +211,21 @@ Isi dari komentar "mau dibahas apa lagi?". Topik dengan peminta terbanyak diprio
 | 03 | ⏭️ DILEWATI (keputusan Pak Dir 18 Nov: "kurang materinya") | `dalamgigi-03-efek-domino-v1.mp4` (69 dtk, QC lulus) | `cover-domino-a.png` | Caption `output/dalamgigi-03-caption.md`. Asumsi: definisi saluran akar, gigi pengganti tanpa sebut jenis. Sampul `cover-domino-a.png`: **arsip, jangan dijadikan acuan gaya** (gigi tampil seperti kapsul, tidak dikenali; audit antislop 001 no. 11) |
 | 04 | 18 Nov 2026 (terbit 11.50 WITA, di luar jam utama) | `dalamgigi-04-sakit-hilang-v1.mp4` (75,5 dtk, QC lulus) | `cover-sakit-a.png` | Caption `output/dalamgigi-04-caption.md` (+ balasan admin). CTA request topik. Caption terbit tanpa #makassar & tanpa ajakan simpan/follow |
 | 05 | 19 Nov 2026 19.11 WITA (posting otomatis Windsor) | `dalamgigi-05-gusi-berdarah-v2.mp4` (74,6 dtk) | sampul: frame 1,5 dtk (`thumb_offset`), PNG tidak bisa dipakai | https://www.instagram.com/reel/Df68RvBDpuV/ · media_id 18042968876907330 · komentar pertama 18119640761114393. Video diunggah manual ke Drive oleh Pak Dir |
-| 06 | Jadwal Sab 21 Nov 19.07 WITA (menunggu video di Drive Siap Tayang; sampul sudah, ID `1MrzToT4yTMqBGAQnzlZ3VcpsKebOfRKd`) | `dalamgigi-06-bau-mulut-v1.mp4` (73,9 dtk, QC lulus) + `-drive.mp4` 9,5 MB | `cover-bau-mulut.png` | Caption `output/dalamgigi-06-caption.md` (+ balasan ke pengusul). Adegan `napas.html`: lidah 3D (papila + lapisan putih instanced), panel siluet kepala (tanpa wajah). Narasi take B |
+| 06 | 21 Nov 2026 (diunggah Pak Dir) | `dalamgigi-06-bau-mulut-v1.mp4` (73,9 dtk, QC lulus) + `-drive.mp4` 9,5 MB | `cover-bau-mulut.png` | Caption `output/dalamgigi-06-caption.md` (+ balasan ke pengusul). Adegan `napas.html`: lidah 3D (papila + lapisan putih instanced), panel siluet kepala (tanpa wajah). Narasi take B |
+| 07 | (DITAHAN, jangan diunggah) | `dalamgigi-07-behel-v1.mp4` (79,5 dtk, QC lulus) | `cover-behel.png` | Caption `output/dalamgigi-07-caption.md`. Adegan `behel.html`: braket+kawat, diorama gigi dalam tulang (bantalan, tulang diurai/dibangun), rumah bata, meter per, grafik tangga |
+| 08 | v2 jadi 23 Nov (dikirim ke Pak Dir; v1 diganti) | `dalamgigi-08-makanan-nyangkut-v2.mp4` (88 dtk, QC lulus; formula pemenang, irisan gigi, resleting) | `cover-makanan-nyangkut.png` | Caption `output/dalamgigi-08-caption.md` (format lengkap). Adegan `celah.html` (lengkung rahang diperbaiki). Request keluhan penonton #05 |
+| 09 | v1 jadi 25 Nov (dikirim ke Pak Dir) | `dalamgigi-09-sikat-keras-v1.mp4` (73,8 dtk) | `cover-sikat-keras.png` | Caption `output/dalamgigi-09-caption.md`. Adegan `sikat.html`: sikat berbulu (tuft, mekar saat ditekan), resesi gusi + pita leher gigi kuning, panci + sabut kawat (lapisan terkelupas), irisan mikro SVG (saluran → saraf merah berkedip) |
+| 10 | v1 jadi 27 Nov (dikirim ke Pak Dir) | `dalamgigi-10-kopi-v1.mp4` (59,5 dtk, ≤60 dtk pertama; narasi atempo 1,07) | `cover-kopi.png` | Caption `output/dalamgigi-10-caption.md` (teks polos 1. 2. 3.). Adegan `kopi.html`: gigi seri bawah rapat + noda leher gigi, irisan permukaan SVG (selaput → zat warna → pori → lapisan), cangkir putih bercincin, es kopi + sedotan. Papan diaudit 2× sendiri sebelum dikirim |
+| 11 | v1 jadi 28 Nov, tayang 29 Nov | `dalamgigi-11-kumur-v1.mp4` (53 dtk; narasi atempo 1,1) | `cover-kumur.png` | Topik kebiasaan terbalik pertama (kumur setelah sikat). Adegan `kumur.html`: satu mulut penuh, rahang atas dibangun terpisah (koreksi anatomi Pak Dir), kilau fluoride, irisan cekungan asam ditambal, tembok dicat disiram, CTA ajakan kirim. Caption 5 hashtag |
+| 12 | v1 jadi 1 Des (UJI GAYA BARU) | `dalamgigi-12-scaling-v1.mp4` (64 dtk; narasi atempo 1,18) | `cover-scaling.png` | Gaya kolase kertas ala Vox (panduan github.com/ilomon10/vox-style-animation, MIT) + potongan animasi 3D bergerak di dalam foto (`scripts/vox12/`). Suara **Lucky Adrian** (`Bwqn6cc0SdnxwdEP80mf`). Hook open-loop: "ada sesuatu yang menyembunyikannya" → dibuka di dtk ±29 ("kayak semen"). Bandingkan angka dengan #11 untuk putuskan gaya tetap |
+| 14 | v1 jadi 3 Des | `dalamgigi-14-gertak-gigi.mp4` (52,8 dtk; narasi Gunawan eleven_v4, tanpa atempo) | `cover-gertak-gigi.png` | Gertak gigi saat tidur (bruxism). Adegan `gertak14.html`: ilustrasi 2D orang tidur tanpa mata (permintaan Pak Dir: siluet, natural) + mulut penuh 3D menggertak, keausan ujung gigi (clipping), retak halus, pasangan dengar krek-krek, pelindung gigi. Dorongan kamera pelan di 0–5,5 dtk agar pembuka tidak diam. Caption `output/dalamgigi-14-caption.md`. Validasi medis Pak Dir: tanda-tanda, pelindung gigi |
+| 15 | v2 jadi 5 Des (tempo dilambatkan atas masukan Pak Dir) | `dalamgigi-15-zaman-gigi.mp4` (56 dtk; jeda 0,2–0,75 dtk disisipkan di 10 pergantian zaman, titik potong dicari di bagian paling sunyi; narasi Gunawan eleven_v4, angka tahun ditulis dengan kata agar terbaca benar) | `cover-zaman-gigi.png` | Sejarah perawatan gigi (ide Pak Dir: storytelling dulu vs sekarang). Adegan `zaman15.html`: ilustrasi 2D orang tanpa mata ("kamu" baju toska hadir di tiap zaman: bor busur, tukang cukur di pasar, gigi palsu, gas bius 1844, klinik sekarang) lalu zoom ke geraham 3D (bentuk baru: 2 akar menyatu). Pembuka ilustrasi, bukan gigi 3D, untuk uji retensi. Caption `output/dalamgigi-15-caption.md` |
+| 16 | v1 jadi 5 Des, rencana tayang 7 Des | `dalamgigi-16-sejarah-gigi-1.mp4` (69,4 dtk; narasi Gunawan eleven_v4, jeda disisipkan di 11 titik; layar akhir: pertanyaan BERANI/NGGAK + follow, caption + komentar sematan sesuai aturan 2.8) | `cover-sejarah-gigi-1.png` | Seri baru **Sejarah Gigi #1** (ide Pak Dir: satu sejarah per episode, dibahas tuntas). Bor batu Mehrgarh, fakta dicek ke Coppa dkk. Nature 2006 (klaim dilunakkan: 7.500–9.000 th, "diduga", "kemungkinan mengobati"; tanpa klaim gigi berlubang meningkat/tanpa tambalan). Pola pembuka seri: "Zaman dulu, sakit gigi diapain?" + pertanyaan pancingan "apa mereka selamat?" dijawab di akhir. Adegan `bor16.html`: siluet orang (anggota tubuh meruncing, kepala proporsional), geraham dengan dua akar lathe yang mulai di dalam mahkota (tanpa pita silinder). Durasi melebihi 60 dtk karena jeda tempo; pantau rata-rata tonton. |
+| 17 | v1 jadi 5 Des, rencana tayang 9 Des | `dalamgigi-17-sejarah-gigi-2.mp4` (64,5 dtk; narasi Gunawan eleven_v4, jeda disisipkan di 12 titik, jeda tegang 0,7 dtk setelah "apa yang sering terjadi?"; layar akhir BERANI/NGGAK + follow; caption + komentar sematan aturan 2.8) | `cover-sejarah-gigi-2.png` | **Sejarah Gigi #2**: kunci gigi (dental key) Eropa ±1700–1800-an. Fakta dicek ke Science Museum Group, Pacific Dental Museum, Wikipedia Dental key: patah gigi/akar tertinggal/gusi robek/rahang patah; tang anatomis ±1840-an (Tomes). Tidak menyebut siapa pencabutnya dan tidak memberi tahun bius. Adegan `kunci17.html`: mahkota & akar dua bagian terpisah (mahkota terangkat, akar tertinggal); label ganda dicegah dengan fill-opacity + render dua rAF. |
+| 18 | v1 jadi 5 Des, rencana tayang 11 Des | `dalamgigi-18-sejarah-gigi-3.mp4` (69,3 dtk; narasi Gunawan eleven_v4, jeda 0,7 dtk setelah "cacing gigi itu benar ada?"; layar akhir PERNAH/BELUM + follow; caption + komentar sematan aturan 2.8) | `cover-sejarah-gigi-3.png` | **Sejarah Gigi #3**: mitos cacing gigi (sudut lokal "gigi berulat"). Fakta dicek: mantra Babilonia (tahun tidak disebut, klaim "Sumeria 5000 SM" dihindari), pengasapan biji henbane (disebut "tanaman beracun", tanpa klaim ampuh), saraf dikira cacing ("diduga"), Fauchard 1728 tolak teori cacing & kaitkan dengan gula, Miller 1890 bakteri→asam. Klaim "cacing = kecambah henbane" sengaja tidak dipakai (tak ada sumber kuat). Adegan dengan cacing diberi chip "kepercayaan zaman dulu" supaya potongan video tidak menyebar mitos. Adegan `cacing18.html`; QC menangkap 2 frame beku (gigi terlalu pelan) → ayunan gigi dipercepat. |
+| 19 | v1 jadi 5 Des, rencana tayang 13 Des | `dalamgigi-19-sejarah-gigi-4.mp4` (72,7 dtk; narasi Gunawan eleven_v4, jeda 0,7 dtk setelah "dari mana mereka dapat?"; layar akhir MAU/NGGAK + follow; caption + komentar sematan aturan 2.8) | `cover-sejarah-gigi-4.png` | **Sejarah Gigi #4**: gigi palsu dari gigi orang lain (gigi Waterloo). Fakta dicek: gigi manusia di dudukan gading (Eropa 1700–1800-an), dijual orang miskin/diambil dari jenazah/medan perang, Waterloo 1815 tanpa angka korban pasti ("puluhan ribu"), istilah "dijuluki", porselen Prancis akhir 1700-an (penemu tidak disebut), vulcanite ~1850-an. Klaim perampok makam & gigi George Washington sengaja tidak dipakai. Visual: revisi Dir papan v1 ("ilustrasi gigi goreng") → gigi tiruan 3D satu mulut atas-bawah + siluet tersenyum zoom ke mulut (`palsu19.html`, `dent3d.js`). Cek glitch menangkap potongan kasar era→gading → ditambah fade. |
+| 20 | v1 jadi 9 Des, rencana tayang 15 Des | `dalamgigi-20-tambal-gigi.mp4` (73,7 dtk; narasi Gunawan eleven_v4 1 take, jeda disisipkan di 9 titik; layar akhir BELUM LAMA/SUDAH LUPA + follow; caption + komentar sematan aturan 2.8) | `cover-dalamgigi-20-tambal.png` | **Tambal gigi sakit gak?** Topik dari riset pencarian Google (pola "takut sakit"), lolos uji kebiasaan terbalik: takut → nunda → justru lebih berat. Struktur email (tanpa saraf) → dentin (saluran halus, ngilu dingin/manis) → saraf (tambal saja tak cukup) + analogi atap bocor. Fakta dijaga: "biasanya singkat dan nyaman" (tidak menjanjikan tanpa sakit), "periksa rutin" tanpa angka bulan, tidak menyebut perawatan saraf/harga. Adegan `tambal20.html` (indikator rasa TENANG/NGILU/SAKIT, kotak LAPISAN 1/2/3 di layar, tanpa ucapan "tahap"). Loudness awal -18 LUFS → audio dinaikkan 1,8 dB. |
+| 21 | v1 jadi 10 Des, stok (unggah bebas) | `dalamgigi-21-sejarah-bius.mp4` (±79,5 dtk; narasi Gunawan eleven_v4 1 take 70,2 dtk, jeda disisipkan di 19 titik; layar akhir TAKUT/BIASA AJA + follow; caption + komentar sematan) | `cover-dalamgigi-21-bius.png` | **Sejarah Gigi: bius.** Ilustrasi orang tanpa mata gaya #15 (permintaan Dir: papan v1 ikon ditolak, v2 orang di-OK). Alur tanpa bius → Wells gas tertawa 1844, demo gagal (layar 1845) → Morton eter Boston 1846 ("operasinya", bukan cabut gigi) → bius lokal: kokain 1884 (candu), procaine awal 1900-an, lidocaine 1948 → gel bius sebelum suntik. Indikator "rasa pasien" SAKIT/TENANG/TIDAK SADAR/MATI RASA. Label pojok "SEJARAH GIGI" **tanpa nomor** (aturan 9 Des). Adegan `bius21.html`. |
 
 Naskah + hasil audit per konten (di `ruma-dental-video/references/`): #01 `naskah-scaling-160.md`, #02 `naskah-lubang-gua-02.md`, #03 `naskah-domino-03.md`, #04 `naskah-sakit-04.md`, #05 `naskah-gusi-05.md`, #06 naskah di caption + `scripts/napas_cfg.json`. Rencana dan caption #01: `rencana-konten-dalamgigi.md`.
 File video tidak masuk Git (sesi cloud sementara): selalu ingatkan Pak Dir mengunduh.
@@ -194,6 +235,14 @@ File video tidak masuk Git (sesi cloud sementara): selalu ingatkan Pak Dir mengu
 Cek 48–72 jam setelah terbit: bertahan lewat 3 detik, rata-rata waktu tonton, % selesai, **disimpan**, **dibagikan**. Views minggu pertama belum patokan; akun baru butuh 5–10 video.
 
 ## 11. Pelajaran yang Tidak Boleh Diulang
+
+- **Prinsip "oh pantas, saya juga begitu" (Pak Dir 23 Nov):** tiap video harus menampilkan kebiasaan/pengalaman penonton yang dikenali (mis. lidah ngorek-ngorek setelah makan ayam, takut membersihkan gusi yang berdarah, tusuk gigi terasa lega). Tunjukkan di narasi DAN visual, lalu jelaskan akibatnya. Gerakan halus: tiap langkah ditahan ±2 dtk, kamera mengalir (blend 1,2 dtk). Gigi sehat digambar rapat dengan gusi sela (papila) mengisi penuh sampai titik kontak.
+
+- **#08 v1 (23 Nov), koreksi Pak Dir:** (1) jangan pakai kalimat "tiap 2 hari" di narasi/layar/caption, cukup "Follow Dalam Gigi, ya." / "Jangan lupa follow, ya."; (2) proses inti harus tergambar jelas dan halus: makanan tersangkut (dikunyah → tertekan → serat masuk pelan → tertahan), cara benang gigi (masuk maju-mundur → peluk sisi gigi bentuk C → naik-turun → sisi sebelahnya), gigi berlubang dilihat dari samping (gigi tetangga dibuat transparan), tambalan rusak (pinggir tidak rapat + menonjol + sisa makanan). Perbaikan narasi kecil: sambung potongan TTS pendek, jangan generate ulang semua.
+
+- **Bug lengkung rahang (ditemukan 23 Nov, #08):** di `gusi.html`/`napas.html`/`behel.html` lengkung `a=3.0,b=3.5,cz=-0.4` terlalu pendek, jadi M2 (k6) bertumpuk dengan M1 (k5) dan M3 salah posisi. Mulai `celah.html` pakai `a=3.0,b=4.8,cz=-1.4` (jarak M1–M2 benar ±1,1). Adegan baru wajib pakai nilai ini; cek posisi gigi sebelum membuat adegan sela/celah.
+
+- **#07 behel (20 Nov): papan dikirim dan dirender walau anatomi belum benar.** Temuan Pak Dir + audit: (1) gigi berjejal dibuat terangkat tapi gusi tidak ikut, jadi gigi tampak melayang; (2) di lengkung gigi bergerak naik-turun, di irisan tulang geser ke samping (tidak nyambung); (3) ada celah putih akar–tulang; (4) gusi di irisan berupa balok terpisah; (5) panah dorongan dari atas mahkota & terlalu besar; (6) tidak ada momen "gigi jadi rapi"; (7) rumah analogi hanya 2 dinding; (8) label bertabrakan. Aturan: jalankan **Audit anatomi** (skill produksi-video-klinik, Audit 2) sebelum papan dikirim, dan tulis hasil audit singkat di pesan papan. Perbaikan #07 **ditahan sampai instruksi Pak Dir** (usulan: gigi menonjol keluar lengkung + miring, gusi ikut, sudut ¾, celah diisi bantalan, gusi membungkus leher, panah dari arah kawat, +1,5 dtk gigi rapi, rumah utuh, label dirapikan; narasi tidak diulang).
 
 - **20 Nov: konsep serial interaktif/voting A-B ("Jelajah Mulut") ditolak Pak Dir** ("gak usah alur-alur"). Tetap format tunggal + CTA "Mau dibahas apa lagi?". Draf arsipnya dihapus 2 Des 2026 (ada di riwayat git).
 
@@ -269,6 +318,7 @@ Akun IG @dalamgigi terhubung ke Claude lewat konektor **Windsor.ai for Social Me
 7. Windsor masih **paket TRIAL** (18 Nov 2026): data bisa tertunda (cache, tanpa `force_refresh`) dan koneksi bisa putus saat trial habis. Kalau aksi gagal → laporkan, Pak Dir unggah manual dari paket kirim.
 
 ### 12c-2. Pelajaran Teknis Posting #05 (19 Nov 2026) [WAJIB]
+- **27 Nov (#10):** dicoba posting otomatis atas permintaan Pak Dir → gagal: video 3,9 MB (versi kecil 2-pass 450k, kualitas masih bersih) tetap di atas batas ±3,1 MB per panggilan, dan `share_file anyoneWithLink` ditolak sistem izin sesi. Pak Dir memilih unggah manual. Posting otomatis hanya bisa bila Pak Dir sendiri menaruh video di Drive + membuka akses link.
 - **Konektor Drive Claude hanya bisa mengunggah ±3 MB per file** → video (10–15 MB) TIDAK bisa diunggah Claude ke Drive. Video harus diunggah manual ke `Dalam Gigi/Siap Tayang` (atau pakai hosting lain, mis. repo publik + GitHub Pages bila Pak Dir buat).
 - Link yang terbukti diterima Instagram: `https://drive.usercontent.google.com/download?id=<ID>&export=download&confirm=t` (file `anyoneWithLink` reader). Container ini tidak bisa mengecek link Drive (proxy memblokir), jadi cek izin dengan `get_file_permissions`.
 - `create_video_post` bisa **timeout 60 dtk padahal berhasil**. JANGAN ulang. Cek `media_count` (user_info, data segar) lalu ambil media_id dengan `get_data` `date_from`=hari ini (field berbeda dari tarikan sebelumnya supaya tidak kena cache).
@@ -280,9 +330,11 @@ Akun IG @dalamgigi terhubung ke Claude lewat konektor **Windsor.ai for Social Me
 - [ ] Daftar bernomor rapi (`1. ` dengan spasi), tiap anjuran ada caranya
 - [ ] Pertanyaan komentar sama dengan di video + "Pertanyaan terbanyak kita jadikan video berikutnya"
 - [ ] Ajakan **simpan + follow @dalamgigi** ada
+- [ ] **MAKSIMAL 5 hashtag**, urutan baku `#dalamgigi #faktagigi #makassar` + 2 topik (temuan Audit 27 Nov: hashtag ke-6 dst. selalu kehilangan # saat diunggah, terjadi di #01, #02, #08, #10)
 - [ ] Semua hashtag pakai `#` (pelajaran #01/#02: `scaling makassar` tanpa #), **#makassar wajib**
 - [ ] Tanpa harga, promo, "chat admin", ajakan ke klinik
 - [ ] ≤2.200 karakter
+- [ ] **Caption dikirim ke Pak Dir sebagai teks polos siap salin** (blok kode di chat, bukan hanya file .md), angka `1. 2. 3.` bukan emoji keycap, hashtag satu baris di akhir. Pelajaran 25 Nov: caption #08 terbit dengan `benanggigi makassar` tanpa #, #09 terbit tanpa cara bernomor & tanpa #makassar padahal file benar → bagian hilang saat disalin. Setelah terbit, cocokkan caption yang tayang dengan file.
 
 ## 13. Evaluasi & Target [USULAN 18 Nov 2026, dari audit 3 video pertama]
 
@@ -313,6 +365,22 @@ Total jangkauan ±17 ribu → hanya **18 follower** (0,1%). Masalah utama akun =
 4. Pola #02 (benda kecil → ternyata besar di dalam) paling banyak dibagikan → prioritaskan topik yang punya "pembalikan" serupa.
 5. Profil: ganti nama tampilan jadi **"Dalam Gigi | Fakta Gigi 3D"** (kolom nama ikut dicari di IG) [DISEPAKATI, eksekusi manual Pak Dir].
 6. Setiap evaluasi ditulis ringkas di log (bagian 9) + pelajaran baru di bagian 11.
+
+### 13b. Laporan Mingguan #1 (Senin 23 Nov 2026, data s.d. 22 Nov)
+Follower 44 (18 → 44 sejak 18 Nov) · 5 reel · total views 81,8 rb · perkiraan like ±1,7 rb (2,1%).
+| # | Views | Tonton rata2 | Skip | Simpan | Bagikan | ±Like |
+|---|---|---|---|---|---|---|
+| 01 | 13.083 | 24,2 dtk (37%) | 26,5% | 77 | 22 | ±290 |
+| 02 | 7.622 | 23,2 dtk (32%) | 28,6% | 57 | 46 | ±275 |
+| 04 | 2.279 | 17,9 dtk (24%) | 50,9% | 17 | 16 | ±60 |
+| 05 | **56.695** | 25,4 dtk (34%) | 31% | 161 | 97 | ±1.070 |
+| 06 (36 jam) | 2.092 | 21,5 dtk (29%) | 33,7% | 6 | 2 | ±35 |
+KPI 30 hari: views 82% ✅ · like 58% ⚠️ (rate 2,1% < 3%) · follower 9% ❌ (44/500).
+Temuan: (1) #05 viral 50 rb jangkauan tapi follower hanya +±20 → konversi follow ±0,05% = masalah utama; (2) hook kontra ("Justru bagian itu yang paling perlu disikat") & "kecil→besar" (#02) menang, pembuka "sakit" kalah (#04); (3) caption #06 dipangkas tanpa isi/cara → simpan 0,3% (terendah).
+**Keputusan [DISEPAKATI Pak Dir 23 Nov 2026, "OK 123"] — berlaku untuk semua video mulai 23 Nov:**
+1. **Mesin follow:** label "DALAM GIGI #NN" di pojok tiap video & sampul; alasan follow di ±detik 3–5 DAN di penutup. **Revisi Pak Dir 23 Nov: JANGAN pakai kalimat "tiap 2 hari"**; pakai "Follow Dalam Gigi, ya." (awal) dan "Jangan lupa follow, ya." (penutup). Pak Dir menyematkan #05, #01, #02 di grid (manual).
+2. **Hook:** pola membalik anggapan ("justru…") atau "kecil ternyata besar". Jangan membuka dengan kata "sakit".
+3. **Caption lengkap** (bagian 6): hook → isi 2 baris → cara bernomor → pertanyaan komentar → simpan & follow → 5–7 hashtag dengan #makassar. Caption pendek dilarang (pelajaran #06: simpan 0,3%).
 
 ## 14. Strategi Pertumbuhan & KPI (TOFU / Awareness) [DISEPAKATI 18 Nov 2026]
 
