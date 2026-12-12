@@ -1,4 +1,4 @@
-# Efek video tambahan untuk Ruma (I–O) (disetujui Dir 11 Des 2026: "semua efek", Claude menyarankan per konten)
+# Efek video tambahan untuk Ruma (I–Q) (I–O disetujui Dir 11 Des 2026: "semua efek", Claude menyarankan per konten)
 Sumber ide: reel charliecumming_ "17 video effects Claude can create" (instagram.com/reels/DgzRM1ypyUf). Contoh jadi: proyek veneer drg. Meuthia, `contoh-efek/efek.py` (skrip contoh: repo upg-video `.claude/skills/upg-video/alat-tambahan/efek_contoh.py`). Setiap efek ±8 dtk di contoh; di konten nyata cukup 2–4 dtk. **Pakai 1–3 efek per video**, sarankan ke Dir/staf di tahap rancangan beserta alasannya, tampilkan di papan gambar.
 
 | Efek | Sarankan untuk | Syarat footage | Cara singkat |
@@ -10,7 +10,12 @@ Sumber ide: reel charliecumming_ "17 video effects Claude can create" (instagram
 | **M. Doodle boil** | Menunjuk gigi/area yang dirawat | Close-up terang | Lingkaran coretan oranye #FA7209 tebal 12 px, 3 variasi bergantian tiap 3 frame (efek bergetar), panah + tulisan tangan Caveat. Pengganti/varian alat B |
 | **N. Checklist** | Proses bertahap (3–6 langkah) | Footage tindakan apa saja (dibuat buram) | Kartu kertas Courier, langkah dicentang satu per satu (±1 dtk per langkah), footage di belakang `boxblur` + sedikit gelap |
 | **O. Cover story** | Perkenalan dokter / judul seri | Dokter duduk menghadap kamera, ada dinding di atas kepala | Masthead Alfa Slab oranye (maks. 168 px, tetap di area aman), baris sampul gelap #2A2A2A di dinding krem, nama dokter putih bergaris tepi gelap. **Jangan menulis cabang/jabatan yang belum dikonfirmasi** |
+| **P. Digital zoom** | Kata kunci di kalimat bicara (pertanyaan hook, angka, nama tindakan) | Orang bicara ke kamera, rekaman ≥1080p (4K lebih tajam) | Seluruh gambar mendekat 1,22× (maks. 1,3×) dalam 0,2 dtk tepat saat kata kunci diucapkan, kembali dalam 0,35 dtk; kata kunci muncul membesar di label (blok turquoise). **Tanpa bunyi.** Maks. 1–2 denyut per video, bukan di setiap potongan (pelajaran 3.30: zoom berulang di adegan sama terasa berkedip) |
+| **Q. Phone mockup** | Mengajak "intip" ruangan/tindakan, atau menampilkan konten yang memang terlihat di layar HP | Footage apa saja (latar dibuat buram) | Footage tampil di bingkai HP putih di tengah, latar footage yang sama dibuat buram, HP masuk dengan pantulan kecil; teks bawah. **Tanpa nomor WA, harga, atau ikon like/komentar palsu di layar HP** |
 
-Ruma: efek yang sama boleh, tetapi warna dan font mengikuti Ruma (turquoise/Deep Teal, Neue Montreal/Montserrat, tanpa kertas sobek oranye); utamakan I, J, N yang kalem. Efek tidak dipakai: green screen, phone mockup (organik tanpa WA), chart grow (butuh data asli), orbit, frame break (butuh pemisahan objek).
+Ruma: efek yang sama boleh, tetapi warna dan font mengikuti Ruma (turquoise/Deep Teal, Neue Montreal/Montserrat, tanpa kertas sobek oranye); utamakan I, J, N yang kalem. Efek tidak dipakai: green screen, chart grow (butuh data asli), orbit, frame break (butuh pemisahan objek).
 
-**Untuk Ruma:** label kertas sobek, stabilo oranye, Caveat oranye (L, M, N versi UPG) diganti versi Ruma: kartu putih bersih, teks Deep Teal #354B49, aksen turquoise #28CDBD, font Montserrat. Sarankan I, J, N lebih dulu (kalem).
+**Untuk Ruma:** label kertas sobek, stabilo oranye, Caveat oranye (L, M, N versi UPG) diganti versi Ruma: kartu putih bersih, teks Deep Teal #354B49, aksen turquoise #28CDBD, font Montserrat. Sarankan I, J, N lebih dulu (kalem). P cukup 1 denyut per video.
+
+**Siap pakai (12 Des 2026, permintaan Dir setelah melihat video contoh 5 efek):** efek **P, N, Q, O, J** bisa langsung dibuat dengan `produksi-video-klinik/scripts/efek/efek_lima.py` (`zoom`, `checklist`, `ponsel`, `sampul`, `mundur`; `--brand ruma`), cara pakai di `produksi-video-klinik` SKILL.md §12i. Tambah `--pratinjau 0.5,2` untuk PNG papan gambar. Efek lain (I, K, L, M) masih dibuat manual mengikuti resep di tabel.
+
