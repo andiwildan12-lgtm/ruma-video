@@ -24,3 +24,6 @@ work18/
 work19/
 work20/
 work21/
+
+# Zip skill dibuat ulang kapan saja: bash .claude/scripts/skill-bersama.sh zip (tidak disimpan di repo, perapian 13 Des 2026)
+dist/*.zip
