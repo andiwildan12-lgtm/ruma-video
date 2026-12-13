@@ -24,7 +24,7 @@ Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir"
 
 **Platform:** template rubrik untuk **Instagram** (feed + story). **TikTok Ruma full video** (keputusan Pak Dir 3 Des 2026), jadi tidak ada template foto TikTok; sampul TikTok memakai thumbnail Reels (`ruma-dental-video` bagian 10, catatan TikTok).
 
-**Cara pakai:** salin **satu file** template ke `output/desain/<slug>/` (file asli di skill tidak diubah), ganti teks (dan foto) sesuai komentar di kepala file, lalu jalankan `node .claude/skills/desain-grafis-ruma/templates/rubrik/render.js output/desain/<slug>/<file>.html --out output/desain/<slug>/out`. `rubrik.css`, `aset/`, `fonts/` otomatis diambil dari folder template, jadi jalurnya tidak perlu diubah. Skrip melaporkan gambar yang tidak ditemukan. Foto pasien ditaruh di `foto/` (diabaikan git, sumbernya dicatat di `FOTO.md`). Tunjukkan dulu di kanvas/PNG, **ACC dulu, baru render final**.
+**Cara pakai:** salin **satu file** template ke `proyek/<slug>/` (file asli di skill tidak diubah; bila proyek itu juga punya video, taruh di `proyek/<slug>/desain/`), ganti teks (dan foto) sesuai komentar di kepala file, lalu jalankan `node .claude/skills/desain-grafis-ruma/templates/rubrik/render.js proyek/<slug>/<file>.html --out proyek/<slug>/out`. `rubrik.css`, `aset/`, `fonts/` otomatis diambil dari folder template, jadi jalurnya tidak perlu diubah. Skrip melaporkan gambar yang tidak ditemukan. Foto pasien ditaruh di `foto/` (diabaikan git, sumbernya dicatat di `FOTO.md`). Tunjukkan dulu di kanvas/PNG, **ACC dulu, baru render final**.
 
 **Aturan warna (keputusan Pak Dir 2 Des 2026: "pakai warna yang lebih muda; Deep Teal sebagai latar terlalu tua"):**
 | Warna | Tugas | Catatan |
@@ -112,7 +112,7 @@ Dipakai untuk **slide isi carousel** dan info panjang (contoh `carousel-scaling.
 
 ## 4. Alur
 Filter **antislop** (mode during, lihat CLAUDE.md) berlaku untuk setiap desain: kontras WCAG, tanpa klaim/angka karangan, alasan tertulis per keputusan visual, laporan PASS/FAIL saat kirim. Identitas Ruma tetap menang bila bentrok.
-Brief + cek Brand/Bukan-AI/Data (`panduan-visual-terpadu/references/gerbang-mutu.md`, aturan `ruma-dental-video/references/aturan-berlaku.md`) → teks/konsep OK pembuat konten → render → audit (zona aman, wajah utuh, blur, kontras, data resmi) → kirim feed + story → simpan ke `ruma-dental-video/desain-<layanan>-<tanggal>/` (folder proyek desain) dan catat penyebab revisi di `ruma-dental-video/references/catatan-pembelajaran.md`.
+Brief + cek Brand/Bukan-AI/Data (`panduan-visual-terpadu/references/gerbang-mutu.md`, aturan `ruma-dental-video/references/aturan-berlaku.md`) → teks/konsep OK pembuat konten → render → audit (zona aman, wajah utuh, blur, kontras, data resmi) → kirim feed + story → simpan ke `proyek/desain-<layanan>-<tanggal>/` (semua proyek Ruma di `proyek/`, perapian 13 Des 2026) dan catat penyebab revisi di `ruma-dental-video/references/catatan-pembelajaran.md`.
 
 ## 5. Contoh terbit
 Hasil akhir lama sudah diarsipkan di Drive. Poster bleaching FINAL dan tambal v2 di `output/desain/` adalah **arsip, jangan dijadikan acuan gaya** (foto ungu-biru/close-up klinis dan bulatan dekoratif; alasan di `output/README.md`). Polanya: scaling promo v2 feed 4:5 + story 9:16 (dipakai; v1 close-up diganti, 21 Nov 2026).
