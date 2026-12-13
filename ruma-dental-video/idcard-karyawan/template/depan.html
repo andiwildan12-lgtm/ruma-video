@@ -1,0 +1,31 @@
+<!doctype html>
+<!-- ID card Ruma Dental, depan (1080x1712 = kartu 54 x 85,6 mm). Usulan dari Tika, belum disetujui Dir.
+     Jangan ubah warna/huruf/logo: Deep Teal #354B49, Turquoise #28CDBD (bidang saja, bukan teks), Silver #54665D, Montserrat, tanpa huruf kapital semua.
+     Yang diisi otomatis oleh buat.py: NAMA, JABATAN, FOTO (foto asli yang latarnya sudah dihapus). -->
+<html lang="id"><head><meta charset="utf-8"><title>ID card Ruma depan</title>
+<style>
+@font-face{font-family:Montserrat;font-weight:500;src:url(aset/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:Montserrat;font-weight:700;src:url(aset/montserrat-latin-700-normal.woff2)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1712px;overflow:hidden}
+.kartu{position:relative;width:1080px;height:1712px;overflow:hidden;background:#FFFFFF;font-family:Montserrat,sans-serif;color:#354B49}
+.logo{position:absolute;left:72px;top:88px;height:96px}
+.jendela{position:absolute;left:72px;top:420px;width:936px;height:900px;border-radius:56px;background:#28CDBD}
+.potong{position:absolute;left:72px;top:0;width:936px;height:1320px;overflow:hidden;border-radius:0 0 56px 56px}
+.potong img{position:absolute;left:50%;bottom:0;height:1180px;transform:translateX(-50%)}
+.teks{position:absolute;left:72px;right:72px;top:1396px}
+.nama{font-size:80px;font-weight:700;line-height:1.1;letter-spacing:-1px}
+.jabatan{margin-top:26px;font-size:38px;font-weight:500;color:#54665D}
+</style></head><body>
+<div class="kartu">
+  <img class="logo" src="aset/logo-deep.png" alt="Ruma Dental">
+  <div class="jendela" aria-hidden="true"></div>
+  <div class="potong"><img src="{{FOTO}}" alt="Foto {{NAMA}}"></div>
+  <div class="teks"><h1 class="nama" id="nama">{{NAMA}}</h1><div class="jabatan">{{JABATAN}}</div></div>
+</div>
+<script>
+// nama panjang: kecilkan sampai muat satu baris (paling kecil 60 px, sesudah itu boleh 2 baris)
+const n=document.getElementById('nama');let s=80;
+while(n.scrollWidth>n.clientWidth+1||n.getClientRects().length&&n.offsetHeight>s*1.2){if(s<=60)break;s-=2;n.style.fontSize=s+'px'}
+</script>
+</body></html>
