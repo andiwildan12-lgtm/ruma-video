@@ -1,0 +1,111 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Lapisan Teks Iklan Tambal Gigi</title><style>
+/* Iklan Tambal Gigi Ruma (Rancangan V4 storytelling, ACC Dwi 4 Des 2026). Gaya sama dengan iklan cabut V4-V6. Waktu = narasi Ricky (narasi.mp3) + 0,3 dtk. */
+@font-face{font-family:M;src:url(montserrat-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:M;src:url(montserrat-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:M;src:url(montserrat-latin-700-normal.woff2);font-weight:700}
+:root{--deep:#354B49;--turq:#28CDBD;--mint:#E8F8F6;--silver:#54665D}
+*{box-sizing:border-box;margin:0}
+html,body{background:transparent}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:M,sans-serif;color:var(--deep)}
+.o{position:absolute}
+.lp{position:absolute;left:72px;top:262px}
+.lp img{height:72px;display:block;filter:drop-shadow(0 0 2px rgba(255,255,255,.9)) drop-shadow(0 2px 8px rgba(0,0,0,.45))}
+.ttl{left:72px;right:120px;top:1330px;display:flex;flex-direction:column;align-items:flex-start;gap:10px;transform-origin:left center}
+.ttl span{font:700 62px/1.12 M;white-space:nowrap;background:#fff;padding:10px 22px 12px;border-radius:12px}
+.ttl span.k{background:var(--turq)}
+.harga{left:72px;top:380px;background:rgba(255,255,255,.96);border-radius:22px;padding:26px 30px 28px;box-shadow:0 10px 30px rgba(53,75,73,.18);transform-origin:left top}
+.harga .a{font:600 36px/1.2 M}
+.harga .m{font:600 32px/1 M;margin-top:16px;color:var(--silver)}
+.harga .b{display:inline-block;font:700 96px/1 M;background:var(--turq);padding:14px 22px 16px;border-radius:14px;margin-top:8px}
+.harga .c{display:flex;gap:12px;margin-top:20px}
+.harga .c span{font:700 34px/1 M;padding:14px 18px;border-radius:12px;background:var(--mint)}
+.harga .c span.t{background:var(--turq)}
+.step{left:72px;top:380px;display:flex;align-items:center;gap:14px;transform-origin:left center}
+.step b{font:700 34px/1 M;background:var(--turq);padding:14px 18px;border-radius:12px}
+.step span{font:700 42px/1 M;background:#fff;padding:14px 22px;border-radius:12px}
+.lst{left:72px;top:380px;width:560px;background:rgba(255,255,255,.96);border-radius:22px;padding:24px 22px 14px;box-shadow:0 10px 30px rgba(53,75,73,.16)}
+.lst h4{font:700 36px/1.2 M;margin:0 0 14px 6px}
+.lst .it{display:flex;align-items:center;gap:16px;padding:10px 12px;border-radius:14px;margin-bottom:8px;font:600 36px/1.2 M;background:var(--mint)}
+.lst .it i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--turq);position:relative}
+.lst .it i:after{content:'';position:absolute;left:15px;top:9px;width:11px;height:20px;border:solid var(--deep);border-width:0 5px 5px 0;transform:rotate(45deg)}
+.wa{left:0;right:0;top:1180px;display:flex;justify-content:center}
+.wa div{display:flex;align-items:center;gap:18px;background:#fff;border-radius:18px;padding:16px 22px;box-shadow:0 10px 30px rgba(53,75,73,.2)}
+.wa b{font:700 30px/1 M;background:var(--turq);padding:14px 16px;border-radius:10px}
+.wa span{font:700 46px/1 M}
+.pen{left:0;top:0;width:1080px;height:1920px;background:var(--mint)}
+.pen .wrap{position:absolute;left:90px;right:150px;top:330px;bottom:420px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:34px}
+.pen .logo{width:500px}
+.pen .tag{font:600 32px/1.3 M;color:var(--silver);text-align:center;margin-top:-10px}
+.pen .kontak{display:flex;flex-direction:column;gap:18px;margin-top:18px;width:100%;max-width:760px}
+.pen .row{display:flex;align-items:center;gap:20px;background:#fff;border-radius:18px;padding:18px 22px}
+.pen .row b{flex:none;font:700 26px/1 M;background:var(--turq);padding:12px 14px;border-radius:10px;min-width:150px;text-align:center}
+.pen .row span{font:600 34px/1.25 M}
+.harga .b small{font:700 44px/1 M}
+.harga .n{font:500 28px/1.3 M;color:var(--silver);margin-top:16px}
+.jn{left:72px;top:490px;width:600px;background:rgba(255,255,255,.96);border-radius:22px;padding:20px 22px 16px;box-shadow:0 10px 30px rgba(53,75,73,.16)}
+.jn .it{display:flex;align-items:center;gap:16px;padding:10px 12px;border-radius:14px;margin-bottom:8px;font:600 36px/1.2 M;background:var(--mint)}
+.jn .it i{flex:none;width:18px;height:18px;border-radius:50%;background:var(--turq)}
+.jn .n{font:500 28px/1.3 M;color:var(--silver);margin:8px 6px 4px}
+.wa div{flex-direction:column;align-items:stretch;gap:14px;padding:20px 22px}
+.wa div.r{display:flex;flex-direction:row;align-items:center;gap:18px;padding:0;box-shadow:none;border-radius:0;background:none}
+.wa .r b{min-width:200px;text-align:center}
+.wa .r.al span{font:600 34px/1.25 M}
+.sub{left:90px;right:90px;top:1360px;display:flex;justify-content:center}
+.sub span{font:600 40px/1.3 M;background:rgba(255,255,255,.94);padding:12px 22px;border-radius:12px;text-align:center}
+.kj{position:absolute;left:90px;right:90px;top:430px;background:rgba(255,255,255,.97);border-radius:28px;padding:34px 40px 38px;box-shadow:0 14px 40px rgba(53,75,73,.22)}
+.kj .no{display:inline-block;font:700 30px/1 M;background:var(--turq);padding:12px 16px;border-radius:10px}
+.kj h3{font:700 54px/1.15 M;margin:18px 0 8px}
+.kj .il{display:flex;justify-content:center;background:var(--mint);border-radius:20px;margin:20px 0 26px;padding:20px 0}
+.kj ul{list-style:none;padding:0;display:flex;flex-direction:column;gap:14px}
+.kj li{display:flex;align-items:center;gap:16px;font:600 38px/1.25 M}
+.kj li i{flex:none;width:18px;height:18px;border-radius:50%;background:var(--turq)}
+.step{left:72px;top:1380px;display:flex;align-items:center;gap:14px;transform-origin:left center}
+.step b{font:700 34px/1 M;background:var(--turq);padding:14px 18px;border-radius:12px}
+.step span{font:700 42px/1 M;background:#fff;padding:14px 22px;border-radius:12px}
+.ttl.up{top:1180px}
+.bar{left:0;right:0;top:1436px;display:flex;justify-content:center}
+.bar div{display:flex;align-items:center;gap:14px;background:rgba(255,255,255,.95);border-radius:16px;padding:12px 18px;box-shadow:0 8px 24px rgba(53,75,73,.18)}
+.bar b{font:700 26px/1 M;background:var(--turq);padding:10px 12px;border-radius:9px}
+.bar span{font:600 32px/1 M}
+.wa h4{font:700 40px/1.1 M;text-align:center;margin:2px 0 4px}
+.mol{left:40px;top:380px;width:1000px}
+.mol text{font:700 22px M;fill:#354B49}
+</style></head><body><div id="r"></div><script>
+const MOL=(t)=>{const s=0.3+0.7*Math.min(1,Math.max(0,(t-6.0)/5.6)),lab=Math.min(1,Math.max(0,(t-5.3)/0.4)),lb=Math.min(1,Math.max(0,(t-9.0)/0.4));
+ const k=Math.max(0,(s-0.75)/0.25),pc=`rgb(${Math.round(240-16*k)},${Math.round(143-56*k)},${Math.round(147-54*k)})`;
+ return `<svg class="o mol" viewBox="-110 20 560 420">
+<path d="M60,190 C40,120 60,60 110,60 C140,60 150,82 170,82 C190,82 200,60 230,60 C280,60 300,120 280,190 C270,240 265,300 250,385 C244,412 218,412 214,385 L200,285 C195,262 145,262 140,285 L126,385 C122,412 96,412 90,385 C75,300 70,240 60,190 Z" fill="#FFFFFF" stroke="#354B49" stroke-width="4"/>
+<path d="M78,190 C62,130 78,82 112,80 C138,80 150,100 170,100 C190,100 202,80 228,80 C262,82 278,130 262,190 C254,235 250,290 238,370 C234,388 226,388 224,370 L212,282 C205,248 135,248 128,282 L116,370 C114,388 106,388 102,370 C90,290 86,235 78,190 Z" fill="#F3E3BC"/>
+<path d="M120,175 C120,150 135,140 150,148 C160,152 180,152 190,148 C205,140 220,150 220,175 C220,205 214,230 210,255 L206,360 C205,368 200,368 199,360 L192,262 C185,240 155,240 148,262 L141,360 C140,368 135,368 134,360 L130,255 C126,230 120,205 120,175 Z" fill="${pc}"/>
+<g transform="translate(170 82) scale(${s.toFixed(3)}) translate(-170 -82)"><path d="M150,84 C152,82 188,82 190,84 C196,110 192,140 178,152 C172,157 168,157 162,152 C148,140 144,110 150,84 Z" fill="#3B2A22"/></g>
+<g opacity="${lab}" stroke="#54665D" stroke-width="2"><line x1="70" y1="126" x2="14" y2="126"/><line x1="92" y1="215" x2="14" y2="215"/><line x1="160" y1="200" x2="300" y2="300"/></g>
+<g opacity="${lab}"><text x="6" y="134" text-anchor="end">email</text><text x="6" y="223" text-anchor="end">dentin</text><text x="308" y="308">saraf</text></g>
+<g opacity="${lb}"><line x1="176" y1="110" x2="300" y2="40" stroke="#54665D" stroke-width="2"/><text x="308" y="48">lubang</text></g>
+</svg>`};
+const E=[
+ [0.25,4.95,`<div class="o ttl pp"><span>Lubang kecil di gigi,</span><span class=k>dibiarkan saja?</span></div>`],
+ [4.95,13.05,`<div class="o pen"></div>`],
+ [4.95,13.05,MOL],
+ [5.0,8.35,`<div class="o ttl pp"><span>Lubang gigi</span><span class=k>tidak menutup sendiri</span></div>`],
+ [8.4,13.05,`<div class="o ttl pp"><span>Makin lama dibiarkan,</span><span class=k>makin dekat ke saraf</span></div>`],
+ [13.1,19.5,`<div class="o ttl pp"><span>Langkah pertama:</span><span class=k>periksakan dulu</span></div>`],
+ [19.65,24.7,`<div class="o harga pp"><div class=a>Perawatan tambal gigi</div><div class=m>mulai</div><div class=b>Rp250.000</div><div class=n>Klinik Gigi Ruma Dental · Jl. Rusa, Makassar</div></div>`],
+ [24.75,27.0,`<div class="o ttl up pp"><span>Ditangani langsung</span><span class=k>dokter gigi</span></div>`],
+ [27.05,29.2,`<div class="o ttl up pp"><span>Bahan tambalan</span><span class=k>sewarna gigi</span></div>`],
+ [29.25,33.2,`<div class="o ttl up pp"><span>Ada garansi</span><span class=k>setelah perawatan</span></div>`],
+ [33.4,36.1,`<div class="o ttl up pp"><span>Tenang, nggak harus</span><span class=k>langsung tindakan</span></div>`],
+ [36.15,40.8,`<div class="o ttl up pp"><span>Konsultasi dulu,</span><span class=k>baru tentukan</span></div>`],
+ [19.6,40.85,`<div class="o bar"><div><b>WhatsApp</b><span>Jadwalkan konsultasi · 0898-7735-463</span></div></div>`],
+ [41.0,55.3,`<div class="o wa pp"><div><h4>Jadwalkan konsultasimu</h4><div class=r><b>WhatsApp</b><span>0898-7735-463</span></div><div class="r al"><b>Alamat</b><span>Jl. Rusa No. 65,<br>Maricaya, Makassar</span></div></div></div>`],
+ [0.00,55.3,`<div class=lp><img src="logo.png" alt="Ruma Dental"></div>`],
+ [55.3,59.3,`<div class="o pen"><div class=wrap><img class="logo el" src="logo.png" alt="Ruma Dental"><p class="tag el">Tempat Nyaman untuk Kembali Tersenyum</p><div class=kontak><div class="row el"><b>Instagram</b><span>@rumadentalmks</span></div><div class="row el"><b>WhatsApp</b><span>0898-7735-463</span></div><div class="row el"><b>Alamat</b><span>Jl. Rusa No. 65, Maricaya, Makassar</span></div></div></div></div>`]];
+const END=55.3;
+const pop=(t,a)=>{const p=Math.min(1,(t-a)/0.16);return p<1?(0.86+0.18*Math.max(0,p)):(1.04-0.04*Math.min(1,(t-a-0.16)/0.1))};
+window.go=t=>{const r=document.getElementById('r');let h='';
+ E.forEach(([a,b,x])=>{if(t>=a&&t<b){const s=typeof x==='function'?x(t):x;const fade=a===0?1:Math.min(1,(t-a)/0.18);const out=(b-t)<0.15&&b<END?Math.max(0,(b-t)/0.15):1;
+   h+=`<div style="opacity:${(Math.min(fade,out)).toFixed(3)}" data-a="${a}">${s}</div>`}});
+ r.innerHTML=h;
+ r.querySelectorAll('[data-a]').forEach(w=>{const a=+w.dataset.a;
+   w.querySelectorAll('.pp').forEach(e=>{e.style.transform=`scale(${pop(t,a)})`});
+   w.querySelectorAll('.el').forEach((e,i)=>{const q=Math.max(0,Math.min(1,(t-a-0.1-0.22*i)/0.25));e.style.opacity=q;e.style.transform=`translateY(${(1-q)*14}px)`});});};
+</script></body></html>
