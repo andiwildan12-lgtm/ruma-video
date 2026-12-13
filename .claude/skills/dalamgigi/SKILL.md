@@ -418,6 +418,11 @@ Follower 65 (+11) · 13 reel · views minggu ini 10,1 rb (target ≥25 rb ❌) �
 Temuan: seri "Sejarah Gigi" (#14, #15) paling lemah: tanpa "cara malam ini" → simpan 0–1, skip 41–51%; menyimpang dari Uji Value 1b (#2, #3). Kebiasaan harian yang ternyata salah (#11) tetap paling banyak disimpan. Ajakan "kirim ke yang krek-krek" (#13) memicu bagikan terbanyak.
 Usulan (menunggu OK): (1) hentikan/batasi seri Sejarah Gigi (maks 1 per 2 minggu, wajib ada pelajaran praktis); (2) 2 opsi hook, target skip ≤30%; (3) video utama 35–45 dtk.
 
+### 13e. Laporan Mingguan #4 (Senin 14 Des 2026, data 6–12 Des)
+Follower 73 (+8) · 20 reel · views minggu ini 9,9 rb ❌ · like rate ±2,4% ⚠️.
+Terbaik: tambal gigi sakit? (simpan 8, bagikan 4) & behel (1.645 views, tonton 28,6 dtk). Terlemah: sejarah kunci cabut (621 views, skip 50%) & mitos cabut atas bikin buta (tonton 14,6 dtk). Hook terbaik minggu ini: sejarah gigi palsu (skip 26%) tapi simpan rendah. Rata-rata tonton naik ke 22–30 dtk di video berproses (behel, bungsu).
+Usulan: prioritaskan topik praktis yang dekat keluhan pasien (tambal, behel, gigi copot); seri sejarah maks 1/minggu; pakai pola hook pertanyaan + plot twist (gigi palsu, bungsu).
+
 ## 14. Strategi Pertumbuhan & KPI (TOFU / Awareness) [DISEPAKATI 18 Nov 2026]
 
 **Tujuan akun:** awareness. Orang Makassar kenal & ingat "Dalam Gigi oleh Ruma Dental". **KPI utama: Views, Like, Follow.** Indikator pendukung (penyebab): skip <3 dtk, rata-rata tonton, simpan, bagikan, komentar.
