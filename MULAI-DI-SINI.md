@@ -15,22 +15,22 @@ Brand & cabang · organik atau iklan · platform (IG/TikTok/feed/carousel) · pe
 Footage → Claude menawarkan paket (TikTok, IG Reels, carousel, before-after bila ada izin) → pilih → rancangan + papan gambar → Anda balas **acc / gas / ok / setuju** → video dibuat & dicek 2× → video dikirim di chat → thumbnail → **Anda unggah manual**. Setelah 7 hari, kirim angkanya ke Claude untuk dicatat.
 
 ## Yang tidak bisa diubah staf
-Harga, promo, nomor WA, alamat, klaim klinis; warna/font/logo/gaya brand; aturan privasi pasien; pilar & gaya hook; aturan ACC; skill. Kalau perlu perubahan, minta Claude menulisnya sebagai **usulan** (cabang `usulan/<nama>-<topik>`), lalu klik **Create PR** agar Dir meninjau. Nama dokter baru boleh langsung dipakai di konten.
+Harga, promo, nomor WA, alamat, klaim klinis; warna/font/logo; aturan privasi pasien; pilar & alur kerja; aturan ACC; memasang/menghapus skill. (Gaya, efek, style editing, dan gaya baku boleh diubah langsung, lihat bagian di bawah.) Kalau perlu perubahan, minta Claude menulisnya sebagai **usulan** (cabang `usulan/<nama>-<topik>`), lalu klik **Create PR** agar Dir meninjau. Nama dokter baru boleh langsung dipakai di konten.
 
-## Mau menambah sound effect, efek, gaya konten, atau gaya carousel?
+## Mau menambah atau mengubah sound effect, efek, style editing, gaya konten, gaya carousel, atau gaya baku?
 **Langsung saja, tidak perlu menunggu Dir** (keputusan Dir 14 Des 2026). Ketik ke Claude:
 
-> Saya **[nama]**, staf. Tambahkan ke **pustaka tim [UPG / Ruma]**: **[sound effect / efek / gaya konten / gaya carousel]** berupa **[jelaskan singkat]**. Sumber/lisensinya **[tautan atau "buatan sendiri"]**. Contoh pemakaiannya di proyek **[nama proyek]**.
+> Saya **[nama]**, staf. **[Tambahkan / Ubah]** **[sound effect / efek / style editing / gaya konten / gaya carousel / gaya baku]** untuk **[UPG / Ruma / dua brand]**: **[jelaskan singkat]**. Alasannya **[kenapa]**. Sumbernya **[tautan / buatan sendiri]**.
 
-Claude menyimpannya di folder `pustaka-tim/` dan langsung masuk `main`, jadi teman satu tim bisa langsung memakainya.
+Claude langsung menyimpannya ke `main` (bahan baru di `pustaka-tim/`, perubahan gaya di skill), jadi semua tim langsung memakai versi terbaru.
 
 Syaratnya cuma empat:
-1. **Menambah, bukan mengganti** gaya atau efek yang sudah ada.
-2. Sound effect/musik/gambar **berlisensi bebas pakai**, sebut sumbernya.
-3. Tetap pakai **warna, huruf, dan logo resmi** brand.
-4. Tidak ada wajah/data pasien tanpa izin.
+1. Bahan **gratis / open source / bebas hak cipta**, sebut sumbernya.
+2. **Warna, huruf, dan logo resmi tidak diubah.**
+3. **Wajah/data pasien hanya kalau pasien sudah setuju** (misalnya untuk iklan); catat izinnya di proyek.
+4. Perubahan gaya baku dicatat Claude: siapa, tanggal, alasan, sebelum → sesudah.
 
-Yang **tetap perlu usulan ke Dir** (cabang `usulan/[nama]-[topik]` lalu Create PR): mengubah harga, promo, nomor WA, alamat, klaim klinis; mengubah warna/font/logo; mengubah aturan privasi, ACC, atau gaya baku; menghapus/mengganti skill.
+Yang **tetap perlu usulan ke Dir** (cabang `usulan/[nama]-[topik]` lalu Create PR): harga, promo, nomor WA, alamat, klaim klinis; warna/font/logo; gerbang ACC; pilar konten dan alur kerja; memasang atau menghapus skill.
 
 ## Penting
 - Sebut **brand dan cabang** dengan jelas; UPG dan Ruma, Antang dan Hertasning tidak boleh tertukar.
