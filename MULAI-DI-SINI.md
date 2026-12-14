@@ -17,9 +17,9 @@ Brand & cabang · organik atau iklan · platform (IG/TikTok/feed/carousel) · pe
 Footage → Claude menawarkan paket (TikTok, IG Reels, carousel, before-after bila ada izin) → pilih → rancangan + papan gambar → Anda balas **acc / gas / ok / setuju** → video dibuat & dicek 2× → video dikirim di chat → thumbnail → **Anda unggah manual**. Setelah 7 hari, kirim angkanya ke Claude untuk dicatat.
 
 ## Yang tidak bisa diubah staf
-Harga, promo, nomor WA, alamat, klaim klinis; warna/font/logo; aturan privasi pasien; pilar & alur kerja; aturan ACC; memasang/menghapus skill. (Gaya, efek, style editing, dan gaya baku boleh diubah langsung, lihat bagian di bawah.) Kalau perlu perubahan, minta Claude menulisnya sebagai **usulan** (cabang `usulan/<nama>-<topik>`), lalu klik **Create PR** agar Dir meninjau. Nama dokter baru boleh langsung dipakai di konten.
+Harga, promo, nomor WA, alamat, klaim klinis; warna/font/logo; aturan privasi pasien; menghapus pilar & alur kerja; aturan ACC; memasang/menghapus skill. (Gaya, efek, style editing, dan gaya baku boleh diubah langsung, lihat bagian di bawah.) Kalau perlu perubahan, minta Claude menulisnya sebagai **usulan** (cabang `usulan/<nama>-<topik>`), lalu klik **Create PR** agar Dir meninjau. Nama dokter baru boleh langsung dipakai di konten.
 
-## Mau menambah atau mengubah sound effect, efek, style editing, gaya konten, gaya carousel, atau gaya baku?
+## Mau menambah atau mengubah sound effect, efek, style editing, style video, gaya konten, gaya carousel, gaya baku, atau pilar?
 **Langsung saja, tidak perlu menunggu Dir** (keputusan Dir 14 Des 2026). Ketik ke Claude:
 
 > Saya **[nama]**, staf. **[Tambahkan / Ubah]** **[sound effect / efek / style editing / gaya konten / gaya carousel / gaya baku]** untuk **[UPG / Ruma / dua brand]**: **[jelaskan singkat]**. Alasannya **[kenapa]**. Sumbernya **[tautan / buatan sendiri]**.
@@ -32,7 +32,7 @@ Syaratnya cuma empat:
 3. **Wajah/data pasien hanya kalau pasien sudah setuju** (misalnya untuk iklan); catat izinnya di proyek.
 4. Perubahan gaya baku dicatat Claude: siapa, tanggal, alasan, sebelum → sesudah.
 
-Yang **tetap perlu usulan ke Dir** (cabang `usulan/[nama]-[topik]` lalu Create PR): harga, promo, nomor WA, alamat, klaim klinis; warna/font/logo; gerbang ACC; pilar konten dan alur kerja; memasang atau menghapus skill.
+Yang **tetap perlu usulan ke Dir** (cabang `usulan/[nama]-[topik]` lalu Create PR): harga, promo, nomor WA, alamat, klaim klinis; warna/font/logo; gerbang ACC; menghapus pilar dan mengubah alur kerja; memasang atau menghapus skill. (Pilar baru boleh langsung ditambah di `pustaka-tim/pilar-tambahan.md`; setiap konten harus masuk salah satu pilar.)
 
 ## Penting
 - Sebut **brand dan cabang** dengan jelas; UPG dan Ruma, Antang dan Hertasning tidak boleh tertukar.
