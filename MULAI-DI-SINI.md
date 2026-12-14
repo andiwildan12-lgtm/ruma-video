@@ -1,5 +1,7 @@
 # Mulai di Sini (tim marketing)
 
+> **Kalimat siap salin untuk semua tugas (bikin konten, ACC, revisi, tambah/ubah gaya, usulan):** buka **`PANDUAN-TIM.md`**.
+
 Repo ini dipakai Dir dan staf marketing untuk membuat konten UPG Dental Care / Ruma Dental bersama Claude.
 
 ## Cara mulai
