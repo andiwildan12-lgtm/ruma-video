@@ -41,3 +41,6 @@ output/**/*.png
 output/**/*.jpg
 output/**/*.jpeg
 output/**/*.mp4
+
+# Sound effect di pustaka tim boleh .wav (keputusan Dir 14 Des 2026)
+!pustaka-tim/**/*.wav
