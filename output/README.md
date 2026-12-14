@@ -1,6 +1,6 @@
 # Folder `output/`: arsip hasil terbit
 
-Isi folder ini adalah **arsip** hasil yang sudah dikirim/terbit (16 sampai 21 Nov 2026). File di sini **jangan dijadikan acuan gaya** untuk desain atau caption baru. Acuan yang berlaku: `ruma-dental-video/references/aturan-berlaku.md`, skill `desain-grafis-ruma` (Ruma) dan skill `dalamgigi` (@dalamgigi).
+Isi folder ini adalah **arsip** hasil yang sudah dikirim/terbit (16 sampai 21 Nov 2026). Sejak perapian 13 Des 2026 proyek Ruma (video, iklan, desain) ada di `proyek/<slug>/`; folder ini tinggal paket @dalamgigi dan arsip. File di sini **jangan dijadikan acuan gaya** untuk desain atau caption baru. Acuan yang berlaku: `ruma-dental-video/references/aturan-berlaku.md`, skill `desain-grafis-ruma` (Ruma) dan skill `dalamgigi` (@dalamgigi).
 
 Catatan audit antislop 001 (2 Des 2026, Pak Dir: "gas semua, pakai pilihanmu"):
 

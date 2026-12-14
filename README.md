@@ -18,9 +18,8 @@ Tidak terasa buatan AI · sedikit revisi · sesuai brief & style guide. Caranya 
 | `.claude/skills/desain-grafis-ruma/` | Desain grafis statis Ruma (feed 4:5, story) |
 | `.claude/skills/dalamgigi/` | Akun @dalamgigi (format 3D sendiri, bagian 00 = alur berlaku) |
 | `.claude/skills/panduan-visual-terpadu/` | Panduan visual terkunci UPG · Ruma · GrowWith, peta skill, alur kerja tim, gerbang mutu |
-| `proyek/<slug>/` | Proyek video & iklan Ruma (rancangan, papan, acc.json, caption) |
-| `ruma-dental-video/<slug>/` | Proyek desain grafis Ruma (jam operasional, ID card, nametag) |
-| `output/` | Sampul, caption, dan hasil @dalamgigi serta poster Ruma |
+| `proyek/<slug>/` | **Semua proyek Ruma**: video, iklan, desain grafis (rancangan, papan, acc.json, caption). Desain untuk proyek yang juga punya video ada di `proyek/<slug>/desain/` |
+| `output/` | Paket @dalamgigi (sampul, caption) dan arsip poster Ruma lama (bukan acuan gaya, lihat `output/README.md`) |
 | `MULAI-DI-SINI.md`, `PANDUAN-KOLABORATOR.md` | Panduan staf baru dan panduan Dir untuk tim |
 
 Repo dipisah: Ruma + @dalamgigi di sini; UPG + GrowWith di `upg-video`. Skill bersama (daftar `.claude/skill-bersama.txt`) identik di kedua repo, disamakan dengan `bash .claude/scripts/skill-bersama.sh kirim`. Unduh semua skill: `bash .claude/scripts/skill-bersama.sh zip`.
