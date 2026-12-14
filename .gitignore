@@ -27,3 +27,17 @@ work21/
 
 # Zip skill dibuat ulang kapan saja: bash .claude/scripts/skill-bersama.sh zip (tidak disimpan di repo, perapian 13 Des 2026)
 dist/*.zip
+
+# File hasil proyek (render, gambar final, PDF, video) tidak disimpan di repo; dikirim lewat grup chat/Drive (keputusan Dir 14 Des 2026)
+proyek/*/out/
+proyek/*/**/out/
+proyek/*/hasil/**/*.png
+proyek/*/hasil/**/*.jpg
+proyek/**/*.mp4
+proyek/**/*.mov
+proyek/**/*.pdf
+proyek/**/*.zip
+output/**/*.png
+output/**/*.jpg
+output/**/*.jpeg
+output/**/*.mp4
