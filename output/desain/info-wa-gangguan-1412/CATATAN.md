@@ -7,3 +7,4 @@
 - Nama brand ditulis "Ruma Dental" mengikuti panduan (bukan huruf kapital semua seperti di brief).
 - Kanvas desain: https://claude.ai/artifact/QykczWQsqL6Leduh6Za1XG
 - PNG di `out/` tidak masuk repo.
+- v3 (`story-server.html`, story saja): versi Ruma dari brief UPG soal gangguan server WhatsApp 14 Des 2026, gaya rubrik pengumuman Turquoise. Penyebab gangguan tidak ditulis (belum diumumkan Meta). Berita hari itu juga menyebut Instagram ikut terganggu: cek DM Instagram berjalan sebelum tayang.
