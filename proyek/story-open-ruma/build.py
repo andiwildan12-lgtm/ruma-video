@@ -1,4 +1,4 @@
-"""Story IG Ruma "Yes We Are OPEN" V5 (ACC Dwi 16 Des 2026). Warna asli iPhone HDR (HLG) dipertahankan,
+"""Story IG Ruma "Yes We Are OPEN" V6 (ACC Dwi 16 Des 2026; V6: baki tanpa alat = 1 rekaman IMG_1116). Warna asli iPhone HDR (HLG) dipertahankan,
 teks layar (layar-lama.html) diubah ke HLG lewat hlg.py. Pakai: python3 build.py  -> output/*.mp4"""
 import os, subprocess, sys, shutil
 from multiprocessing import Pool
@@ -12,7 +12,7 @@ ENCF = ['-c:v', 'libx265', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv42
         '-x265-params', 'colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc:range=limited:log-level=error']
 def run(*a): subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', *a], check=True)
 # (klip, detik sumber mulai, mulai di video, selesai di video, crop1.3 bawah, zoom pelan, blur mulai (detik di segmen))
-SEG = [(1113, 10.2, 0.00, 1.30, 0, 1, None), (1116, 5.8, 1.30, 1.95, 0, 0, None), (1118, 0.4, 1.95, 3.25, 0, 1, None),
+SEG = [(1116, 4.5, 0.00, 1.95, 0, 0, None), (1118, 0.4, 1.95, 3.25, 0, 1, None),
        (1121, 0.5, 3.25, 4.55, 0, 1, None), (1123, 4.0, 4.55, 5.20, 0, 0, None), (1124, 0.5, 5.20, 6.50, 0, 1, None),
        (1148, 6.0, 6.50, 7.80, 1, 0, None),   # meja kosong -> orang lewat (satu rekaman)
        (1144, 0.5, 7.80, 9.10, 1, 1, None),   # meja camilan
@@ -56,6 +56,6 @@ run('-i', f'{K}/gambar0.mp4', '-framerate', str(FPS), '-i', f'{K}/ov/f%04d.png',
 # --- suara: musik (fade-out 0,5 dtk) -14 LUFS; cadangan tanpa musik = senyap ---
 DUR = NF / FPS
 run('-i', 'aset/musik-draf.mp3', '-af', f"atrim=0:{DUR},afade=t=out:st={DUR - 0.5}:d=0.5,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000", '-ar', '48000', f'{K}/musik.wav')
-run('-i', f'{K}/gambar.mp4', '-i', f'{K}/musik.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-v5-musik.mp4')
-run('-i', f'{K}/gambar.mp4', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-v5-tanpa-musik.mp4')
+run('-i', f'{K}/gambar.mp4', '-i', f'{K}/musik.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-v6-musik.mp4')
+run('-i', f'{K}/gambar.mp4', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-v6-tanpa-musik.mp4')
 print('selesai')
