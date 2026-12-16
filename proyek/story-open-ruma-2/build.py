@@ -1,4 +1,4 @@
-"""Story IG Ruma #2 "Yes We Are OPEN" (tap to color) V1 (ACC Dwi 16 Des 2026). Tiap shot hitam-putih sampai jari menyentuh,
+"""Story IG Ruma #2 "Yes We Are OPEN" (tap to color) V2 (ACC Dwi 16 Des 2026; V2: cermin = IMG_1178 distabilkan). Tiap shot hitam-putih sampai jari menyentuh,
 lalu berwarna. Warna asli iPhone HDR (HLG), teks layar = story #1 (layar-lama.html) diubah ke HLG (putih ~600 nit).
 Pakai: python3 build.py -> output/*.mp4"""
 import os, subprocess, sys, shutil
@@ -13,8 +13,9 @@ ENCF = ['-c:v', 'libx265', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv42
         '-x265-params', 'colorprim=bt2020:transfer=arib-std-b67:colormatrix=bt2020nc:range=limited:log-level=error']
 def run(*a): subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', *a], check=True)
 # (klip, detik sumber mulai, mulai di video, selesai di video, detik sumber jari menyentuh = mulai berwarna)
+STAB = {1178}  # V2: cermin distabilkan ringan (vidstab, perbesar 4%)
 SEG = [(1141, 1.30, 0.00, 1.30, 1.95), (1138, 4.55, 1.30, 2.60, 5.20), (1187, 2.50, 2.60, 3.90, 3.15),
-       (1181, 5.75, 3.90, 5.20, 6.40), (1177, 1.30, 5.20, 6.50, 1.95), (1189, 2.10, 6.50, TOTAL, 2.75)]
+       (1181, 5.75, 3.90, 5.20, 6.40), (1178, 1.90, 5.20, 6.50, 2.55), (1189, 2.10, 6.50, TOTAL, 2.75)]
 parts = []
 for i, (c, s, a, b, sentuh) in enumerate(SEG):
     n = round(b * FPS) - round(a * FPS); out = f'{K}/p{i}.mp4'; parts.append(out); w = sentuh - s
@@ -24,6 +25,10 @@ for i, (c, s, a, b, sentuh) in enumerate(SEG):
         bl = AKHIR - a
         v += (f",split[s][t];[t]gblur=sigma=32,format=yuva420p10le,fade=t=in:st={bl:.3f}:d=1.0:alpha=1[u];"
               f"[s][u]overlay=0:0:format=yuv420p10,format=yuv420p10le")
+    if c in STAB:  # pass 1: deteksi goyang pada potongan yang sama
+        trf = f'{K}/stab{c}.trf'
+        run('-ss', f'{s}', '-i', f'{SRC}/IMG_{c}.MOV', '-frames:v', str(n), '-vf', f"fps={FPS},vidstabdetect=shakiness=5:result={trf}", '-f', 'null', '-')
+        v = v.replace(f"fps={FPS},setsar=1,", f"fps={FPS},vidstabtransform=input={trf}:smoothing=30:zoom=4,setsar=1,", 1)
     run('-ss', f'{s}', '-i', f'{SRC}/IMG_{c}.MOV', '-frames:v', str(n), '-filter_complex', f"[0:v]{v}", '-an', *ENC, out)
     print('shot', i + 1, c, n, 'frame, berwarna di frame', round(w * FPS))
 # --- teks layar per frame (animasi huruf 0-1,6 dtk; membesar mulai AKHIR) ---
@@ -50,6 +55,6 @@ run('-i', f'{K}/gambar0.mp4', '-framerate', str(FPS), '-i', f'{K}/ov/f%04d.png',
 # --- suara: musik -14 LUFS lalu -35 dB (permintaan Dwi), fade-out 0,5 dtk; cadangan tanpa musik ---
 DUR = NF / FPS
 run('-i', 'aset/musik-draf.mp3', '-af', f"atrim=0:{DUR},afade=t=out:st={DUR - 0.5}:d=0.5,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,volume=-35dB", '-ar', '48000', f'{K}/musik.wav')
-run('-i', f'{K}/gambar.mp4', '-i', f'{K}/musik.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-2-v1-musik.mp4')
-run('-i', f'{K}/gambar.mp4', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-2-v1-tanpa-musik.mp4')
+run('-i', f'{K}/gambar.mp4', '-i', f'{K}/musik.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-2-v2-musik.mp4')
+run('-i', f'{K}/gambar.mp4', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-2-v2-tanpa-musik.mp4')
 print('selesai')
