@@ -14,7 +14,8 @@ def run(*a): subprocess.run(['ffmpeg', '-nostdin', '-v', 'error', '-y', *a], che
 # (klip, detik sumber mulai, mulai di video, selesai di video, crop1.3 bawah, zoom pelan, blur mulai (detik di segmen))
 SEG = [(1116, 4.77, 0.00, 1.95, 0, 0, None),  # V7: orang lewat (6,27-6,45) diperlambat 0,4x, lihat LAMBAT
        (1118, 0.4, 1.95, 3.25, 0, 1, None),
-       (1121, 0.5, 3.25, 146 / 30, 0, 1, None), (1123, 4.45, 146 / 30, 5.20, 0, 0, None)  # V8: sapuan 1123 hanya orang lewat, (1124, 0.5, 5.20, 6.50, 0, 1, None),
+       (1121, 0.5, 3.25, 146 / 30, 0, 1, None), (1123, 4.45, 146 / 30, 5.20, 0, 0, None),  # V8: sapuan 1123 hanya orang lewat
+       (1124, 0.5, 5.20, 6.50, 0, 1, None),
        (1148, 6.0, 6.50, 7.80, 1, 0, None),   # meja kosong -> orang lewat (satu rekaman)
        (1144, 0.5, 7.80, 9.10, 1, 1, None),   # meja camilan
        (1128, 3.65, 9.10, 11.05, 0, 0, None), # ruang praktik -> orang lewat (satu rekaman)
