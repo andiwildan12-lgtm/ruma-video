@@ -1,10 +1,10 @@
 {
   "status": "ACC_PRODUKSI",
-  "version": "V9",
-  "draft_file": "rancangan-V9.md",
-  "draft_sha256": "4199e8ceb00884abf40e94654e30547a0557cb25d6da3704125752a5b9adc144",
+  "version": "V10",
+  "draft_file": "rancangan-V10.md",
+  "draft_sha256": "62e661b1968387052d81bfa0b581dd005dd9d6031e9b0f995b644eee8a261b96",
   "acc_by": "Dwi",
-  "user_message": "acc",
-  "scope": "Story IG Ruma Yes We Are OPEN V9: musik diturunkan 35 dB (±-49 LUFS), gambar sama dengan V8; musik perlu OK Pak Dir sebelum unggah + versi tanpa musik",
-  "recorded_at": "2026-12-16T02:51:33+00:00"
+  "user_message": "ok, kita pakai opsi c yang tadi d atas. Lalu pakai wrna yang terbaru. ACC",
+  "scope": "posisi teks opsi C + warna Deep Teal bercahaya putih (video 1 V10, video 2 V3)",
+  "recorded_at": "2026-12-16T03:55:24+00:00"
 }

@@ -1,4 +1,4 @@
-"""Story IG Ruma #2 "Yes We Are OPEN" (tap to color) V2 (ACC Dwi 16 Des 2026; V2: cermin = IMG_1178 distabilkan). Tiap shot hitam-putih sampai jari menyentuh,
+"""Story IG Ruma #2 "Yes We Are OPEN" (tap to color) V3 (ACC Dwi 16 Des 2026; V3: posisi teks opsi C + warna Deep Teal bercahaya putih; V2: cermin = IMG_1178 distabilkan). Tiap shot hitam-putih sampai jari menyentuh,
 lalu berwarna. Warna asli iPhone HDR (HLG), teks layar = story #1 (layar-lama.html) diubah ke HLG (putih ~600 nit).
 Pakai: python3 build.py -> output/*.mp4"""
 import os, subprocess, sys, shutil
@@ -55,6 +55,6 @@ run('-i', f'{K}/gambar0.mp4', '-framerate', str(FPS), '-i', f'{K}/ov/f%04d.png',
 # --- suara: musik -14 LUFS lalu -35 dB (permintaan Dwi), fade-out 0,5 dtk; cadangan tanpa musik ---
 DUR = NF / FPS
 run('-i', 'aset/musik-draf.mp3', '-af', f"atrim=0:{DUR},afade=t=out:st={DUR - 0.5}:d=0.5,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,volume=-35dB", '-ar', '48000', f'{K}/musik.wav')
-run('-i', f'{K}/gambar.mp4', '-i', f'{K}/musik.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-2-v2-musik.mp4')
-run('-i', f'{K}/gambar.mp4', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-2-v2-tanpa-musik.mp4')
+run('-i', f'{K}/gambar.mp4', '-i', f'{K}/musik.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-2-v3-musik.mp4')
+run('-i', f'{K}/gambar.mp4', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-2-v3-tanpa-musik.mp4')
 print('selesai')

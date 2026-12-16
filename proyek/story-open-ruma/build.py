@@ -1,4 +1,4 @@
-"""Story IG Ruma "Yes We Are OPEN" V9 (ACC Dwi 16 Des 2026; V9: musik diturunkan 35 dB; V8: sapuan 1123 hanya orang lewat; V7: orang lewat 1116 diperlambat; V6: baki tanpa alat = 1 rekaman IMG_1116). Warna asli iPhone HDR (HLG) dipertahankan,
+"""Story IG Ruma "Yes We Are OPEN" V10 (ACC Dwi 16 Des 2026; V10: posisi teks opsi C + warna Deep Teal bercahaya putih; V9: musik diturunkan 35 dB; V8: sapuan 1123 hanya orang lewat; V7: orang lewat 1116 diperlambat; V6: baki tanpa alat = 1 rekaman IMG_1116). Warna asli iPhone HDR (HLG) dipertahankan,
 teks layar (layar-lama.html) diubah ke HLG lewat hlg.py. Pakai: python3 build.py  -> output/*.mp4"""
 import os, subprocess, sys, shutil
 from multiprocessing import Pool
@@ -69,6 +69,6 @@ run('-i', f'{K}/gambar0.mp4', '-framerate', str(FPS), '-i', f'{K}/ov/f%04d.png',
 # --- suara: musik (fade-out 0,5 dtk) -14 LUFS; cadangan tanpa musik = senyap ---
 DUR = NF / FPS
 run('-i', 'aset/musik-draf.mp3', '-af', f"atrim=0:{DUR},afade=t=out:st={DUR - 0.5}:d=0.5,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000,volume=-35dB", '-ar', '48000', f'{K}/musik.wav')
-run('-i', f'{K}/gambar.mp4', '-i', f'{K}/musik.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-v9-musik.mp4')
-run('-i', f'{K}/gambar.mp4', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-v9-tanpa-musik.mp4')
+run('-i', f'{K}/gambar.mp4', '-i', f'{K}/musik.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-v10-musik.mp4')
+run('-i', f'{K}/gambar.mp4', '-f', 'lavfi', '-i', 'anullsrc=r=48000:cl=stereo', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-tag:v', 'hvc1', '-c:a', 'aac', '-b:a', '128k', '-shortest', '-movflags', '+faststart', 'output/story-open-ruma-v10-tanpa-musik.mp4')
 print('selesai')

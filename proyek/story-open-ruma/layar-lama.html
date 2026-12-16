@@ -1,6 +1,8 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8"><title>Layar story open Ruma (tampilan lama)</title><style>
 /* V2 (Dwi, 16 Des 2026): tulisan, logo, dan bar kontak memakai TAMPILAN LAMA dari "contoh tampilan.mp4"
-   (story Ruma yang sudah ada), hanya videonya yang baru. window.go({bg, t, akhir}); t = detik video untuk animasi huruf di awal. */
+   (story Ruma yang sudah ada), hanya videonya yang baru.
+   V10/V3 (ACC Dwi 16 Des 2026): posisi opsi C (teks naik ke bawah logo, jam/hari ikut naik sedikit),
+   warna teks Deep Teal #354B49 + cahaya putih (warna format terbaru); huruf tetap. window.go({bg, t, akhir}); t = detik video untuk animasi huruf di awal. */
 @font-face{font-family:PF;src:url(playfair-700i.woff2);font-weight:700;font-style:italic}
 @font-face{font-family:OS;src:url(opensans-400.woff2);font-weight:400}
 @font-face{font-family:M;src:url(montserrat-latin-700-normal.woff2);font-weight:700}
@@ -12,11 +14,11 @@ body{width:1080px;height:1920px;position:relative;overflow:hidden;color:#fff}
 .logo{position:absolute;left:50%;top:48px;transform:translateX(-50%);width:312px;height:145px}
 .logo img{width:312px;display:block;filter:drop-shadow(0 1px 3px rgba(0,0,0,.25))}
 .logo .tag{position:absolute;left:156px;top:104px;font:500 13.5px/1.25 M;color:#354B49;white-space:nowrap}
-.sh{text-shadow:0 2px 10px rgba(0,0,0,.35)}
-.yes{position:absolute;left:0;right:0;top:902px;text-align:center;font:700 italic 92px/1 PF;letter-spacing:1px}
-.open{position:absolute;left:0;right:0;top:1012px;text-align:center;font:700 124px/1 M;letter-spacing:2px}
-.jam{position:absolute;left:0;right:0;top:1528px;text-align:center;font:400 52px/1 OS}
-.hari{position:absolute;left:0;right:0;top:1624px;text-align:center;font:700 32px/1 M;letter-spacing:1px}
+.sh{color:#354B49;text-shadow:0 0 14px rgba(255,255,255,.95),0 0 28px rgba(255,255,255,.75),0 0 2px rgba(255,255,255,.9)}
+.yes{position:absolute;left:0;right:0;top:300px;text-align:center;font:700 italic 92px/1 PF;letter-spacing:1px}
+.open{position:absolute;left:0;right:0;top:410px;text-align:center;font:700 124px/1 M;letter-spacing:2px}
+.jam{position:absolute;left:0;right:0;top:1450px;text-align:center;font:400 52px/1 OS}
+.hari{position:absolute;left:0;right:0;top:1546px;text-align:center;font:700 32px/1 M;letter-spacing:1px}
 .bar{position:absolute;left:43px;right:43px;top:1798px;height:64px;border-radius:32px;background:#28CDBD;
   display:flex;align-items:center;justify-content:space-around;padding:0 26px;font:400 25px/1 OS;white-space:nowrap}
 .bar div{display:flex;align-items:center;gap:12px}

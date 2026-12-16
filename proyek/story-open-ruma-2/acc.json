@@ -1,10 +1,10 @@
 {
   "status": "ACC_PRODUKSI",
-  "version": "V2",
-  "draft_file": "rancangan-V2.md",
-  "draft_sha256": "8b159eef5c3a08f596b3cb93186272ca9787041ff03d774f06fc81738d3b35c3",
+  "version": "V3",
+  "draft_file": "rancangan-V3.md",
+  "draft_sha256": "26fb7726d0804ef30d964cf68fdbd00730c55367f18ed8fdc4b155007843cf8e",
   "acc_by": "Dwi",
-  "user_message": "acc",
-  "scope": "Story IG Ruma #2 V2: shot cermin = IMG_1178 + penstabil ringan, lainnya sama dengan V1 (tulisan tetap tampil, musik -35 dB perlu OK Pak Dir sebelum unggah) + versi tanpa musik",
-  "recorded_at": "2026-12-16T03:25:46+00:00"
+  "user_message": "ok, kita pakai opsi c yang tadi d atas. Lalu pakai wrna yang terbaru. ACC",
+  "scope": "posisi teks opsi C + warna Deep Teal bercahaya putih (video 1 V10, video 2 V3)",
+  "recorded_at": "2026-12-16T03:55:24+00:00"
 }
