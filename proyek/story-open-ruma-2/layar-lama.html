@@ -23,6 +23,8 @@ body{width:1080px;height:1920px;position:relative;overflow:hidden;color:#fff}
 .bar svg{height:40px;flex:none}
 .c{display:inline-block;opacity:0}
 body.akhir .yes,body.akhir .open{transform:scale(1.08)}
+/* warna baru (permintaan Dwi 16 Des 2026): teks Deep Teal + cahaya putih lembut, huruf & posisi tetap */
+body.teal .sh{color:#354B49;text-shadow:0 0 14px rgba(255,255,255,.95),0 0 28px rgba(255,255,255,.75),0 0 2px rgba(255,255,255,.9)}
 </style></head><body>
 <div class=bg id=bg></div>
 <div class=logo><img src="logo.png" alt="Ruma Dental"><div class=tag>Tempat Nyaman untuk<br>Kembali Tersenyum</div></div>
@@ -45,6 +47,6 @@ window.go=function(d){d=d||{};const b=document.getElementById('bg');
  const t=d.t===undefined?99:d.t;let k=0;
  document.querySelectorAll('.c').forEach(c=>{const a=0.03*k+(c.parentElement.id=='jam'||c.parentElement.id=='hari'?0.25:0);k++;
    const p=Math.max(0,Math.min(1,(t-a)/0.25));c.style.opacity=p;c.style.transform='translateY('+(12*(1-p))+'px)'});
- document.body.classList.toggle('akhir',!!d.akhir);};
+ document.body.classList.toggle('akhir',!!d.akhir);document.body.classList.toggle('teal',!!d.teal);};
 go({});
 </script></body></html>
