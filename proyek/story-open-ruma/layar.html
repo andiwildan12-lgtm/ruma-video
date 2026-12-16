@@ -1,0 +1,44 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Layar story open Ruma</title><style>
+/* Overlay story "Yes, we are open" Ruma (Dwi, 16 Des 2026). Palet & huruf resmi Ruma, logo pojok kiri atas tanpa latar.
+   Teks penting di zona aman story y 270-1620. window.go({bg, akhir}) */
+@font-face{font-family:M;src:url(montserrat-latin-500-normal.woff2);font-weight:500}
+@font-face{font-family:M;src:url(montserrat-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:M;src:url(montserrat-latin-700-normal.woff2);font-weight:700}
+:root{--deep:#354B49;--turq:#28CDBD;--mint:#E8F8F6}
+*{box-sizing:border-box;margin:0}
+html,body{background:transparent}
+body{width:1080px;height:1920px;position:relative;overflow:hidden;font-family:M,sans-serif;color:var(--deep)}
+.bg{position:absolute;inset:0;background-size:cover;background-position:center;display:none}
+.lp{position:absolute;left:72px;top:262px}
+.lp img{height:72px;display:block;filter:drop-shadow(0 0 2px rgba(255,255,255,.9)) drop-shadow(0 2px 8px rgba(0,0,0,.45))}
+.judul{position:absolute;left:0;right:0;top:820px;display:flex;flex-direction:column;align-items:center;gap:14px}
+.judul .a{font:700 64px/1 M;background:#fff;padding:14px 28px 16px;border-radius:14px}
+.judul .b{font:700 96px/1 M;background:var(--turq);padding:14px 34px 20px;border-radius:16px}
+.jam{position:absolute;left:0;right:0;top:1130px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.jam span{background:rgba(255,255,255,.94);border-radius:12px;padding:10px 22px 12px}
+.jam .j{font:700 46px/1 M}
+.jam .h{font:600 34px/1 M}
+.bar{position:absolute;left:90px;right:90px;top:1478px;border-radius:30px;background:var(--turq);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:center;column-gap:40px;row-gap:16px;padding:20px 24px;font:600 30px/1 M;white-space:nowrap}
+.bar div{display:flex;align-items:center;gap:10px}
+.bar svg{width:34px;height:34px;flex:none}
+body.akhir .judul{top:760px}
+body.akhir .judul .a{font-size:72px}
+body.akhir .judul .b{font-size:120px}
+body.akhir .jam{top:1110px}
+</style></head><body>
+<div class=bg id=bg></div>
+<div class=lp><img src="logo.png" alt="Ruma Dental"></div>
+<div class=judul><span class=a>Yes, we are</span><span class=b>open</span></div>
+<div class=jam><span class=j>10.00–22.00 WITA</span><span class=h>Senin–Minggu</span></div>
+<div class=bar>
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="#354B49" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/><path d="M9 9.5c.3 1.8 2.2 3.8 4 4.3l1.2-1.2 1.8.8-.4 1.6c-3 .2-6.6-3.2-6.6-6.4l1.6-.4.8 1.8z"/></svg>0898-7735-463</div>
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="#354B49" stroke-width="2"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="#354B49"/></svg>@rumadentalmks</div>
+ <div><svg viewBox="0 0 24 24" fill="none" stroke="#354B49" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Jl. Rusa No. 65, Maricaya, Makassar</div>
+</div>
+<script>
+window.go=function(d){d=d||{};const b=document.getElementById('bg');
+ if(d.bg){b.style.backgroundImage='url('+d.bg+')';b.style.display='block'}else b.style.display='none';
+ document.body.classList.toggle('akhir',!!d.akhir);};
+const q=new URLSearchParams(location.search);if(q.has('bg'))go({bg:q.get('bg'),akhir:q.has('akhir')});
+</script></body></html>
