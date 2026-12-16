@@ -1,10 +1,10 @@
 {
   "status": "ACC_PRODUKSI",
-  "version": "V8",
-  "draft_file": "rancangan-V8.md",
-  "draft_sha256": "426f1e580faf474eb887debf21c10f05ba9f9c6d465aef26eae6a30bd6b67a29",
+  "version": "V9",
+  "draft_file": "rancangan-V9.md",
+  "draft_sha256": "4199e8ceb00884abf40e94654e30547a0557cb25d6da3704125752a5b9adc144",
   "acc_by": "Dwi",
   "user_message": "acc",
-  "scope": "Story IG Ruma Yes We Are OPEN V8: sapuan 1123 hanya orang lewat (diperlambat 0,6x), shot 4 diperpanjang; lainnya sama dengan V7; musik perlu OK Pak Dir sebelum unggah + versi tanpa musik",
-  "recorded_at": "2026-12-16T02:43:03+00:00"
+  "scope": "Story IG Ruma Yes We Are OPEN V9: musik diturunkan 35 dB (±-49 LUFS), gambar sama dengan V8; musik perlu OK Pak Dir sebelum unggah + versi tanpa musik",
+  "recorded_at": "2026-12-16T02:51:33+00:00"
 }
