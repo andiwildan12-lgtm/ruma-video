@@ -44,7 +44,7 @@ Tiap shot: hitam-putih sampai jari menyentuh, lalu langsung berwarna (pas di ket
 | 5 | 5,20–6,50 | 9–10 | IMG_1177 (1,30–2,60), sentuh 1,95 → berwarna di 5,85 | cermin dari depan |
 | 6 | 6,50–10,40 | 11–16 | IMG_1189 (2,10–6,00), sentuh 2,75 → berwarna di 7,15 | logo Ruma menyala; mulai blur di 8,45, teks membesar |
 
-## Satu pilihan yang perlu Dwi tentukan (lihat `opsi-teks-logo.jpg`)
+## Tulisan di shot logo dinding: **pilihan A (keputusan Dwi: "tetap tampilkan")** (lihat `opsi-teks-logo.jpg`)
 Di shot 3 dan 6, logo dinding berada tepat di belakang tulisan "Yes We Are OPEN". Footage tidak bisa digeser/diperbesar supaya logo dinding naik (logonya terlalu besar).
 - **A:** tulisan tetap tampil (sama persis video 1), bertumpuk dengan logo dinding.
 - **B:** selama shot 3 dan 6 (sebelum blur), "Yes We Are OPEN" disembunyikan; logo atas, jam, hari, dan bar tetap. Tulisan muncul lagi saat gambar blur di akhir.
