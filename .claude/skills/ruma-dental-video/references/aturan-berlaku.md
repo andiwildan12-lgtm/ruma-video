@@ -1,4 +1,4 @@
-# Aturan Berlaku Ruma Dental: satu sumber kebenaran (dirapikan 2 Des 2026)
+# Aturan Berlaku Ruma Dental: satu sumber kebenaran (diperbarui 1 Jan 2027)
 
 Ringkasan aturan Ruma yang **sedang berlaku**, diambil dari keputusan Pak Dir terbaru. **Kalau bagian lain di `ruma-dental-video`, `desain-grafis-ruma`, `produksi-video-klinik`, atau Panduan Visual Terpadu bertentangan dengan file ini, file ini yang menang.** Ada keputusan baru → perbarui file ini dulu (sesi Dir), lalu `catatan-pembelajaran.md`.
 Baca bersama `panduan-visual-terpadu/references/gerbang-mutu.md` (brief → cek sebelum draf → revisi jadi aturan). Data resmi (harga, WA, alamat): `SKILL.md` §4, disalin persis.
@@ -16,9 +16,15 @@ Baca bersama `panduan-visual-terpadu/references/gerbang-mutu.md` (brief → cek 
 |---|---|
 | Editing video footage/rekaman | **Standar natural (21 Nov 2026)**: crossfade ±0,24 dtk di semua potongan, zoom bergantian/punch-in antar-kalimat, pop saat teks muncul, **suara ruangan terus-menerus** (pengganti musik). Menang atas tulisan Canva "cut bersih, SFX sangat minim" |
 | Bunyi perpindahan | **"Kertas dibalik"** (`sfx_book.mp3`, −12 dB, punch-in −19 dB) untuk video baru sejak 26 Nov 2026. Masih **uji coba**: catat penilaian Pak Dir di catatan pembelajaran. Video lama tetap whoosh |
-| Teks layar & subtitle | Gaya label: **kotak putih ±96%, teks Deep Teal, 1 kata kunci berblok Turquoise**, potongan **2–4 kata** mengikuti waktu ucapan, maks. 2 baris. Bukan teks putih + bayangan |
+| Judul hook | Kalimat dokter di **detik 0**, di dada/meja (x 72, y ±1130): baris 1 kotak putih, baris 2 kotak Turquoise, Montserrat 700 70 px, teks Deep Teal. Boleh muncul lagi di akhir sebagai rangkuman pesan |
+| Subtitle | **2–4 kata** mengikuti ucapan, kotak putih ±96%, kata kunci berblok Turquoise, Montserrat 600 46 px, y ±1418 |
+| Kartu ilustrasi | Kartu putih di kiri atas (y ±356) berisi ilustrasi gigi bernomor atau daftar rangkuman yang berubah mengikuti ucapan dokter |
+| Label | Label tahap putih (y ±372) dan label nama kecil "drg. Nama / Ruma Dental". Semua lapisan siap salin: `assets/gaya-terbaru/lapisan.html` |
+| Warna rekaman | **Warna rekaman tetap asli**: tanpa koreksi warna, filter, saturasi, atau pertajam. Rekaman iPhone HDR harus jadi warna standar sebelum ditempel teks dan logo, dengan alat Apple, bukan FFmpeg biasa (hasilnya pucat): di Mac `avconvert --preset Preset1920x1080 --source A.MOV --output A-sdr.mov` (pakai `Preset3840x2160` bila akan di-zoom). Di sesi cloud yang tidak punya `avconvert`, minta rekaman versi standar: iPhone, Pengaturan, Kamera, Rekam Video, matikan Video HDR |
+| Durasi dan isi | Organik **±50 dtk sampai 1 menit lebih sedikit**. Satu video, satu pesan, satu dokter. Tonjolkan keramahan, obrolan dengan pasien, edukasi, dan saat gigi dikerjakan. Ucapan dokter tidak boleh terpotong |
 | Musik | **Tanpa musik** (organik maupun iklan), kecuali Pak Dir meminta untuk video tertentu |
-| Penutup | **Penutup seragam 4 dtk di semua video** (`assets/penutup/penutup.html`): logo → tagline → @rumadentalmks · WA 0898-7735-463 · Jl. Rusa No. 65, Maricaya, Makassar. Ini satu-satunya tempat WA & alamat di video organik; **harga tidak disebut di organik** kecuali diminta |
+| Suara ruangan | Jangan **mengulang** potongan suara ruangan pendek (terdengar seperti mendesah). Bila potongannya lebih pendek dari adegan, biarkan hening |
+| Penutup | **4 dtk, seragam** (`assets/penutup/penutup.html`): gambar terakhir buram di bawah lapisan Mint, logo, tagline, **pertanyaan untuk penonton**, tombol "Tulis di komentar", lalu Instagram, TikTok, WA 0898-7735-463, Jl. Rusa No. 65A, Maricaya, Makassar. Satu-satunya tempat WA dan alamat di video organik; **harga tidak disebut di organik** kecuali diminta |
 | Tujuan bawaan | **Organik** (Reels/TikTok Ruma). Diperlakukan sebagai iklan Meta hanya bila disebut iklan |
 | Area aman | Video 1080×1920: teks penting y 250–1520 (logo pojok pengecualian). Story desain: y 270–1620. Thumbnail: zona grid 3:4 y 240–1680 |
 | Thumbnail | Template `assets/thumbnail/thumb.html` (ACC 25 Nov): frame bersih → gradasi Deep Teal bawah → judul 2 baris ≤ 6 kata (putih + blok Turquoise) → logo kiri atas tanpa latar putih, dengan gradasi Deep Teal tipis di atas agar logo terbaca di frame terang (2 Des 2026). Dibuat otomatis begitu video final |

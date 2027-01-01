@@ -44,7 +44,7 @@ Dua-duanya sudah satu paket. Datang, duduk santai, camilannya ada, dokter yang k
 > Di Klinik Gigi Ruma Dental, bleaching sudah termasuk scaling: noda di permukaan dibersihkan dulu, baru warna gigi dicerahkan.
 >
 > ✨ Bleaching: ~~Rp1.700.000~~ Rp1.530.000 (diskon 10%)
-> 📍 Jl. Rusa No. 65, Maricaya, Kec. Makassar, Kota Makassar
+> 📍 Jl. Rusa No. 65A, Maricaya, Kec. Makassar, Kota Makassar
 > 💬 Chat admin: 0898-7735-463
 >
 > Perlu konsultasi dulu untuk memastikan kondisi gigi cocok. Hasil bisa berbeda pada tiap orang, gigi bisa terasa ngilu sementara, dan tambalan/crown tidak ikut berubah warna.

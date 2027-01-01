@@ -38,3 +38,9 @@ Hasil ukur 7 hari setelah tayang (IG: simpan, bagikan, jangkauan; TikTok: rata-r
 - Keputusan Dir: **kebebasan staf**. Staf boleh langsung (tanpa persetujuan Dir) menambah dan mengubah sound effect, efek/body effect, transisi, style editing, gaya konten, gaya hook, thumbnail, carousel, template, dan gaya baku, termasuk di skill dan `pustaka-tim/`. Syarat: bahan gratis/open source/bebas hak cipta; warna, huruf, logo resmi tidak diubah; wajah/data pasien hanya bila pasien sudah setuju (mis. iklan); setiap perubahan gaya baku dicatat di sini (siapa, tanggal, alasan, sebelum → sesudah). Tetap usulan: data resmi, warna/font/logo, gerbang ACC, pilar, alur kerja, pasang/hapus skill.
 - Keputusan Dir: **style video** juga boleh diganti staf langsung; syaratnya setiap konten masuk salah satu pilar. Staf boleh **menambah pilar baru** di `pustaka-tim/pilar-tambahan.md` (setara pilar resmi §7); pilar yang ada tidak dihapus.
 - Keputusan Dir: **footage asli dipakai apa adanya**. Aturan "wajib koreksi warna otomatis" dan "wajib HDR→SDR" dicabut. Tidak ada koreksi warna, grading, filter, pertajam, atau konversi HDR otomatis; footage diubah hanya bila aslinya jelek (gelap, buram, warna rusak) dan ada permintaan Dir/staf.
+
+## 1 Jan 2027 (gaya terbaru masuk repo, disetujui Dir)
+- Gaya video Ruma mengikuti konten Januari 2027: judul di dada, kartu ilustrasi gigi, penutup buram dengan pertanyaan; alamat di skill dan template dibetulkan jadi Jl. Rusa No. 65A. Before-after dan story pengumuman memakai latar foto klinik buram.
+- Skill penunjang video dan desain ditambahkan (daftar di `.claude/skill-bersama.txt`).
+- Warna rekaman tetap asli; HDR iPhone diubah dengan alat Apple, bukan FFmpeg biasa (pucat).
+- Proyek lama tidak diubah dan tidak dirender ulang.

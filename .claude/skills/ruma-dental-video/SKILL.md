@@ -9,7 +9,7 @@ Sapaan mengikuti **Peran pengguna** di CLAUDE.md (Dir disapa "Dir"/"Pak Dir", st
 
 Versi: **2.0 (2 Desember 2026)**.
 
-**Mulai dari `references/aturan-berlaku.md`**: satu sumber kebenaran Ruma (palet, huruf, logo, editing, penutup, privasi, ACC, 10 penyebab revisi tersering). **Kalau bagian di bawah bertentangan dengan file itu, file itu yang menang** (bagian di bawah sebagian adalah riwayat 16–28 Nov). Cek mutu sebelum draf pertama: `panduan-visual-terpadu/references/gerbang-mutu.md`. Riwayat keputusan: `references/catatan-pembelajaran.md`. **Efek video tambahan** (glass type, pull-back reveal, zoom-through cut, paper cut, doodle boil, checklist, cover story, digital zoom, phone mockup; versi warna Ruma): `references/efek-tambahan.md`, lima di antaranya siap pakai lewat `produksi-video-klinik/scripts/efek/efek_lima.py --brand ruma`, Claude menyarankan 1–3 per konten. **Setelah render: wajib** `panduan-visual-terpadu/scripts/cek_area_aman.py`.
+**Gaya video terbaru (1 Jan 2027): `assets/gaya-terbaru/lapisan.html` dan `assets/penutup/penutup.html`.** **Mulai dari `references/aturan-berlaku.md`**: satu sumber kebenaran Ruma (palet, huruf, logo, editing, penutup, privasi, ACC, 10 penyebab revisi tersering). **Kalau bagian di bawah bertentangan dengan file itu, file itu yang menang** (bagian di bawah sebagian adalah riwayat 16–28 Nov). Cek mutu sebelum draf pertama: `panduan-visual-terpadu/references/gerbang-mutu.md`. Riwayat keputusan: `references/catatan-pembelajaran.md`. **Efek video tambahan** (glass type, pull-back reveal, zoom-through cut, paper cut, doodle boil, checklist, cover story, digital zoom, phone mockup; versi warna Ruma): `references/efek-tambahan.md`, lima di antaranya siap pakai lewat `produksi-video-klinik/scripts/efek/efek_lima.py --brand ruma`, Claude menyarankan 1–3 per konten. **Setelah render: wajib** `panduan-visual-terpadu/scripts/cek_area_aman.py`.
 
 Alur wajib (semua video Ruma): brief → rancangan berversi → **ACC pembuat konten** (§15) → render → **Gerbang Audit 4 Lapis** + QC otomatis (`produksi-video-klinik` bagian 2, 9, 9c, 11) → kirim → thumbnail.
 
@@ -52,8 +52,8 @@ Persetujuan atas satu bagian hanya berlaku untuk bagian itu.
 9. Angka dan fakta medis wajib masuk akal secara klinis; Pak Dir (dokter gigi) memvalidasi bila ragu.
 10. **Tujuan bawaan = konten organik** (Reels/TikTok akun Ruma). Perlakukan sebagai iklan Meta **hanya bila Pak Dir menyebut iklan** (keputusan 21 Nov 2026). Organik: tanpa harga/WA kecuali diminta, nada edukasi/cerita, close-up klinis boleh (wajah pasien tetap blur); aturan no. 8 hanya untuk iklan.
 11. **STANDAR SEMUA VIDEO RUMA (keputusan Pak Dir 21 Nov 2026, pelajaran 2 konten drg. Ainun):**
-   - **Logo pojok kiri atas sepanjang video** (kecuali penutup): `assets/penutup/logo-pojok.html` → logo transparan 72 px, x 72 / y 262, **TANPA latar/kapsul putih** (koreksi Pak Dir setelah iklan scaling v1: "ada latar putihnya, waduh"); keterbacaan lewat bayangan lembut. Iklan scaling v1 & konten sebelumnya tidak diperbaiki (keputusan Pak Dir), berlaku untuk konten berikutnya. Judul hook dan label langkah mulai **y ≥ 360** (di bawah logo).
-   - **Penutup seragam 4 dtk** di semua video (organik maupun iklan): `assets/penutup/penutup.html?pesan=...|...&ig=...` → pesan penutup video (opsional) → logo → tagline → Instagram · WhatsApp 0898-7735-463 · Jl. Rusa No. 65, Maricaya, Makassar. Ini pengecualian aturan no. 10: WA dan alamat **boleh/wajib** di penutup standar.
+   - **Logo pojok kiri atas sepanjang video** (kecuali penutup): `assets/penutup/logo-pojok.html` → logo transparan 72 px, x 72 / y 262, **TANPA latar/kapsul putih** (koreksi Pak Dir setelah iklan scaling v1: "ada latar putihnya, waduh"); keterbacaan lewat bayangan lembut. Iklan scaling v1 & konten sebelumnya tidak diperbaiki (keputusan Pak Dir), berlaku untuk konten berikutnya. Label langkah mulai **y ≥ 360** (di bawah logo); judul hook di dada, y ±1130 (1 Jan 2027).
+   - **Penutup seragam 4 dtk** di semua video (organik maupun iklan): `assets/penutup/penutup.html?pesan=...|...&ig=...` → logo → tagline → pertanyaan untuk penonton + tombol komentar → Instagram · TikTok · WhatsApp 0898-7735-463 · Jl. Rusa No. 65A, Maricaya, Makassar. Ini pengecualian aturan no. 10: WA dan alamat **boleh/wajib** di penutup standar.
    - Akun Instagram Ruma: **@rumadentalmks** (dari Pak Dir, 21 Nov 2026) → `penutup.html?ig=@rumadentalmks`.
    - **Testimoni pasien (keputusan Pak Dir 28 Nov 2026):** wajah pasien BOLEH tampil di bagian testimoni bila pasien sudah izin (Pak Dir mengonfirmasi per pasien). Klip tindakan di kursi tetap blur. Pertanyaan pewawancara ditampilkan sebagai kartu pertanyaan; ucapan pasien hanya yang konsisten di ≥2 model transkrip.
    - **Suara transisi = "kertas dibalik" (UJI COBA, keputusan Pak Dir 26 Nov 2026, opsi D dari `contoh-suara-transisi.mp4`):** mulai konten setelah "Gigi bungsu dicabut, drg. Akbar", ganti whoosh dengan `produksi-video-klinik/scripts/sfx/sfx_book.mp3` di setiap perpindahan adegan (−12 dB, mulai 0,18 dtk sebelum batas) dan di punch-in antar-kalimat (−19 dB). Pop label, suara ruangan, shimmer penutup tetap. Video sebelumnya tetap whoosh (tidak dirender ulang). Opsi lain yang ditawarkan: B swish lembut, C klik halus, E chime pendek, F tanpa suara. Kalau Pak Dir menilai hasilnya, catat keputusan final di sini.
@@ -65,8 +65,8 @@ Persetujuan atas satu bagian hanya berlaku untuk bagian itu.
 | Data | Isi |
 |---|---|
 | Nama di narasi | **Klinik Gigi Ruma Dental** (bukan hanya "Ruma Dental") |
-| Alamat lengkap | Jl. Rusa No. 65, Maricaya, Kec. Makassar, Kota Makassar, Sulawesi Selatan |
-| Alamat singkat (video) | Jl. Rusa No. 65, Maricaya, Makassar |
+| Alamat lengkap | Jl. Rusa No. 65A, Maricaya, Kec. Makassar, Kota Makassar, Sulawesi Selatan |
+| Alamat singkat (video) | Jl. Rusa No. 65A, Maricaya, Makassar |
 | Nomor admin | WA 0898-7735-463 |
 | Instagram | **@rumadentalmks** |
 | Bleaching | Rp1.700.000, diskon 10% = **Rp1.530.000**, **sudah termasuk scaling**, tanpa batas waktu |

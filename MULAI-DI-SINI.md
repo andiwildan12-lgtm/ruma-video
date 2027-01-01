@@ -16,6 +16,14 @@ Brand & cabang · organik atau iklan · platform (IG/TikTok/feed/carousel) · pe
 ## Alur satu konten
 Footage → Claude menawarkan paket (TikTok, IG Reels, carousel, before-after bila ada izin) → pilih → rancangan + papan gambar → Anda balas **acc / gas / ok / setuju** → video dibuat & dicek 2× → video dikirim di chat → thumbnail → **Anda unggah manual**. Setelah 7 hari, kirim angkanya ke Claude untuk dicatat.
 
+## Baru 1 Jan 2027: gaya video dan desain Ruma
+Claude otomatis memakai gaya ini, tidak perlu diminta. Konten lama tidak perlu diulang.
+- **Video:** kalimat dokter di detik 0 jadi judul di dada, subtitle 2-4 kata, kartu ilustrasi gigi, penutup berisi pertanyaan untuk penonton.
+- **Isi:** sekitar 50 detik sampai 1 menit lebih. Satu video satu pesan satu dokter, ucapan dokter jangan terpotong.
+- **Before-after dan story pengumuman:** latar foto ruang klinik yang diburamkan, satu kartu putih.
+- **Alamat yang benar: Jl. Rusa No. 65A, Maricaya, Makassar.**
+- **Merekam dengan iPhone:** matikan Video HDR (Pengaturan, Kamera, Rekam Video).
+
 ## Yang tidak bisa diubah staf
 Harga, promo, nomor WA, alamat, klaim klinis; warna/font/logo; aturan privasi pasien; menghapus pilar & alur kerja; aturan ACC; memasang/menghapus skill. (Gaya, efek, style editing, dan gaya baku boleh diubah langsung, lihat bagian di bawah.) Kalau perlu perubahan, minta Claude menulisnya sebagai **usulan** (cabang `usulan/<nama>-<topik>`), lalu klik **Create PR** agar Dir meninjau. Nama dokter baru boleh langsung dipakai di konten.
 

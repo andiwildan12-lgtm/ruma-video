@@ -1,0 +1,35 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Lapisan teks video Ruma</title><style>
+/* LAPISAN TEKS VIDEO RUMA, versi 1 Jan 2027 (video yang disetujui Dir 31 Des 2026). Kanvas 1080x1920, latar transparan untuk ditempel di atas footage.
+   Salin kelas yang dibutuhkan: .jd judul hook di dada, .sub subtitle, .nm label nama, .cp label tahap, .kartu kartu ilustrasi gigi, .df daftar rangkuman. Penutup: ../penutup/penutup.html.
+   Warna resmi Turquoise #28CDBD. Huruf Montserrat. Buka berkas ini di Chrome untuk melihat contohnya. */
+@font-face{font-family:M;font-weight:500;src:url(../penutup/montserrat-latin-500-normal.woff2)}
+@font-face{font-family:M;font-weight:600;src:url(../penutup/montserrat-latin-600-normal.woff2)}
+@font-face{font-family:M;font-weight:700;src:url(../penutup/montserrat-latin-700-normal.woff2)}
+:root{--deep:#354B49;--turq:#28CDBD;--silver:#54665D}
+*{box-sizing:border-box;margin:0}body{font-family:M;color:var(--deep);display:flex;gap:30px;background:#9aa}
+.f{width:1080px;height:1920px;position:relative;overflow:hidden;flex:none}
+.lg{position:absolute;left:72px;top:262px;height:72px;filter:drop-shadow(0 0 2px #fffe) drop-shadow(0 2px 6px #0006)}
+.jd{position:absolute;left:72px;top:1130px;line-height:1.06}
+.jd span{display:inline-block;background:#fff;font-weight:700;font-size:70px;padding:14px 26px;border-radius:14px;margin-bottom:12px;white-space:nowrap}.jd .t{background:var(--turq)}
+.sub{position:absolute;left:50%;top:1418px;transform:translateX(-50%);background:#fffffff5;font-weight:600;font-size:46px;padding:12px 18px 12px 22px;border-radius:16px;white-space:nowrap}
+.sub i{font-style:normal;background:var(--turq);padding:4px 12px;border-radius:8px}
+.nm{position:absolute;left:72px;top:1250px;background:#fff;border-left:7px solid var(--turq);font-size:26px;font-weight:500;padding:12px 18px;border-radius:4px;line-height:1.3}.nm b{font-size:32px}
+.cp{position:absolute;left:72px;top:372px;background:#fff;font-weight:700;font-size:42px;padding:14px 22px;border-radius:12px}
+.kartu{position:absolute;left:72px;top:356px;width:760px;background:#fff;border-radius:18px;padding:20px 28px 22px;box-shadow:0 8px 24px #0002}
+.kj{font-weight:700;font-size:38px;margin-bottom:14px;white-space:nowrap}.kj b{display:inline-block;width:46px;height:46px;border-radius:50%;background:var(--turq);text-align:center;font-size:29px;line-height:46px;margin-right:14px;vertical-align:4px}.l{font:600 31px M;fill:var(--deep)}
+.df{width:auto;min-width:640px;padding:22px 24px 14px}.dj{font-size:30px;font-weight:600;margin:0 0 12px 8px;color:var(--silver)}
+.di{font-size:40px;font-weight:600;color:#6E7F7C;padding:12px 26px 12px 14px;border-radius:12px;white-space:nowrap;margin-bottom:8px}
+.di b{display:inline-block;width:48px;height:48px;border-radius:50%;background:#EEF3F2;text-align:center;font-size:29px;line-height:48px;margin-right:16px}.di.on{background:var(--turq);color:var(--deep);font-weight:700}.di.on b{background:#fff}
+</style></head><body>
+<div class="f"><img class="lg" src="../penutup/logo.png" alt="Ruma Dental"><div class="jd"><span>[Kalimat dokter,</span><br><span class="t">maks. 6 kata]</span></div><div class="sub">[2-3 kata] <i>[kata kunci]</i></div></div>
+<div class="f"><img class="lg" src="../penutup/logo.png" alt="Ruma Dental"><div class="cp">Diperiksa dulu</div><div class="nm"><b>drg. [Nama]</b><br>Ruma Dental</div><div class="sub">[potongan] <i>[ucapan]</i></div></div>
+<div class="f"><img class="lg" src="../penutup/logo.png" alt="Ruma Dental">
+ <div class="kartu"><div class="kj"><b>1</b>Lubangnya sudah dalam</div><svg viewBox="0 0 700 218" width="700" height="218">
+  <clipPath id="c"><rect width="360" height="214" rx="14"/></clipPath><g clip-path="url(#c)"><rect y="92" width="360" height="130" fill="#F2BDB8"/></g>
+  <path d="M98 56C96 14 128 4 152 12c18 6 38 6 56 0 24-8 56 2 54 44-1 24-10 38-14 58-5 34-10 92-28 92-16 0-14-54-40-54s-24 54-40 54c-18 0-23-58-28-92-4-20-13-34-14-58Z" fill="#FFF9EC" stroke="#354B49" stroke-width="5"/>
+  <path d="M146 66c18-10 50-10 68 0 6 22 14 28 10 62-3 28-6 56-10 60-6-20-8-54-34-54s-28 34-34 54c-4-4-7-32-10-60-4-34 4-40 10-62Z" fill="#E58A86"/>
+  <path d="M152 12c18 6 38 6 56 0 2 30-6 66-28 68-22-2-30-38-28-68Z" fill="#5B4334" stroke="#354B49" stroke-width="4"/>
+  <path d="M196 40L400 32M200 110L400 122" stroke="#354B49" stroke-width="3"/><circle cx="196" cy="40" r="6" fill="#354B49"/><circle cx="200" cy="110" r="6" fill="#354B49"/><text x="410" y="40" class="l">lubang</text><text x="410" y="130" class="l">saraf</text></svg></div>
+ <div class="sub">[ucapan dokter] <i>[kata kunci]</i></div></div>
+<div class="f"><img class="lg" src="../penutup/logo.png" alt="Ruma Dental"><div class="kartu df"><div class="dj">[Judul rangkuman]:</div><div class="di"><b>1</b>[Poin pertama]</div><div class="di on"><b>2</b>[Poin yang sedang disebut]</div></div><div class="sub">[ucapan dokter] <i>[kata kunci]</i></div></div>
+</body></html>

@@ -29,7 +29,7 @@ Dua versi hook (A dan B), isi dan penutup sama.
 | 8–10,5 | Resepsionis, dinding sage, panel kayu, logo menyala. | IMG_4422 | Ruma Dental, Makassar | "Ruangnya rapi." | suasana ruangan pelan |
 | 10,5–12,5 | Toples camilan dan tisu di ruang tunggu. | IMG_4381 | - | "Camilannya ada." | tutup toples |
 | 12,5–15 | Tangan bersarung tangan bekerja (crop ke tangan dan alat), lalu pasien berkumur dan tersenyum. | IMG_4338 (crop) → IMG_4341 | Scaling · Behel · Bleaching | "Tinggal kamu datang." | air kumur pelan |
-| 15–20 | Papan logo Ruma menyala, kamera mendekat pelan. | IMG_4420 | Jl. Rusa No. 65, Maricaya, Makassar / WA 0898-7735-463 | "Ruma Dental. Tempat nyaman untuk kembali tersenyum." | hening |
+| 15–20 | Papan logo Ruma menyala, kamera mendekat pelan. | IMG_4420 | Jl. Rusa No. 65A, Maricaya, Makassar / WA 0898-7735-463 | "Ruma Dental. Tempat nyaman untuk kembali tersenyum." | hening |
 
 Logo terlihat: kepala kalender / ikon notifikasi (0–2 dtk), resepsionis (8 dtk), papan logo (15 dtk). Memenuhi aturan minimal 3 kali.
 
@@ -37,7 +37,7 @@ Logo terlihat: kepala kalender / ikon notifikasi (0–2 dtk), resepsionis (8 dtk
 
 > Semua sudah masuk jadwal. Yang satu ini jangan kelewat lagi.
 > Ruma Dental, tempat nyaman untuk kembali tersenyum.
-> 📍 Jl. Rusa No. 65, Maricaya, Kec. Makassar, Kota Makassar
+> 📍 Jl. Rusa No. 65A, Maricaya, Kec. Makassar, Kota Makassar
 > 💬 Chat admin: 0898-7735-463
 
 Tombol: Kirim Pesan WhatsApp.

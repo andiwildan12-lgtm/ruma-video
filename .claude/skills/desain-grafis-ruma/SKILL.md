@@ -7,6 +7,8 @@ description: Desain grafis statis Klinik Gigi Ruma Dental (feed 3:4, story 9:16,
 
 Sapaan mengikuti **Peran pengguna** di CLAUDE.md (pemilik disapa "Dir"/"Pak Dir", staf disapa dengan namanya; "Pak Dir" di skill ini = pemilik). Panduan resmi: `references/panduan-visual-ruma.md` (**wajib**; sumber Canva `DAHbTZUHi_Q`, versi 20 Nov 2026). Data resmi (harga, alamat, WA, SOP) diambil dari skill `ruma-dental-video` bagian 4.
 
+> **Pembaruan 1 Jan 2027 (acuan: postingan Instagram Ruma yang disetujui Dir 31 Des 2026).** `before-after.html` dan `pengumuman-story.html` sudah diganti: latar foto ruang klinik **buram** di bawah lapisan Mint, judul dua suara dengan garis Turquoise di kata kunci, satu kartu putih. Before-after = satu kartu berisi dua foto besar. Story = kartu **lurus**, blok Turquoise di bawah berisi WA, Instagram, dan alamat (Jl. Rusa No. 65A). Jenis lain tetap memakai template rubrik; lihat dulu postingan terakhir akun supaya senada.
+
 ## 0. GAYA BAKU RUBRIK [KEPUTUSAN Pak Dir 2 Des 2026: "masukkan semua di skill, tidak keluar dari skill ini"]
 
 **Semua desain grafis Ruma (feed, sampul carousel, promo, before-after, pengumuman, story) dibuat dari template di `templates/rubrik/`.** Jangan membuat gaya baru di luar ini; kalau ada kebutuhan yang belum ada templatenya, turunkan dari template terdekat dengan aturan di bawah, lalu tunjukkan ke Pak Dir sebelum dipakai. Thumbnail Reels **tidak berubah** (tetap `ruma-dental-video/assets/thumbnail/thumb.html`, disukai Pak Dir).

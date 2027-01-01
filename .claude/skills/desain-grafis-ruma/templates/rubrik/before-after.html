@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="rubrik.css">
 <!--
   TEMPLATE RUBRIK RUMA DENTAL: Before-after
-  Warna: Mint + lantai Turquoise. Hasil render: 1080x1440 (feed 3:4).
+  Gaya 1 Jan 2027: foto ruang klinik buram sebagai latar, judul dua suara, satu kartu putih berisi dua foto besar. Hasil render: 1080x1440 (feed 3:4).
   Ukuran desain 540 px lebar, dirender deviceScaleFactor 2 (node render.js).
   Yang diganti per konten: Organik saja, izin tertulis pasien, tanpa filter. Taruh foto di foto/sebelum.jpg dan foto/sesudah.jpg (folder foto/ tidak masuk repo). Catatan "Hasil tiap orang bisa berbeda-beda." wajib.
   Aturan lengkap: SKILL.md bagian 0. Jangan ganti warna, huruf, posisi logo.
@@ -14,23 +14,18 @@
 </head>
 <body>
 <div style="width: 540px; height: 720px; position: relative; overflow: hidden; background: #E8F8F6; font-family: Montserrat, sans-serif; color: #354B49">
-<div style="position: absolute; left: 0; right: 0; bottom: 0; height: 430px; background: #28CDBD"></div>
-<img src="aset/logo.png" alt="Ruma Dental" style="position: absolute; left: 32px; top: 30px; height: 36px">
-<div style="position: absolute; left: 32px; top: 96px; width: 360px">
-<div style="font-size: 16px; font-weight: 600; color: #54665D">Sebelum &amp; sesudah bleaching</div>
-<div style="font-size: 46px; font-weight: 800; line-height: 1.02; letter-spacing: -1.5px; margin-top: 8px">Gigi kuning,</div>
-<div style="font-size: 42px; font-weight: 300; font-style: italic; line-height: 1.04; letter-spacing: -1px">kini lebih cerah.</div>
+<img src="aset/ruang-tunggu.jpg" alt="" aria-hidden="true" style="position: absolute; left: -30px; top: -30px; width: 600px; height: 780px; object-fit: cover; filter: blur(13px)">
+<div style="position: absolute; inset: 0; background: rgba(232,248,246,0.82)"></div>
+<img src="aset/logo.png" alt="Ruma Dental" style="position: absolute; left: 34px; top: 30px; height: 42px">
+<div style="position: absolute; left: 34px; top: 91px; width: 480px">
+<div style="font-size: 41px; font-weight: 800; line-height: 1.1; letter-spacing: -1px">[Keadaan <span style="position: relative; white-space: nowrap">awal,]<svg style="position: absolute; left: -2%; bottom: -7px; width: 104%; height: 8px" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M1 6Q45 1 99 4Q50 4.5 6 9" fill="none" stroke="#28CDBD" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+<div style="font-size: 38px; font-weight: 300; font-style: italic; line-height: 1.15; letter-spacing: -0.75px; margin-top: 4px">[keadaan sesudah.]</div>
 </div>
-<img src="aset/shade-guide.png" alt="" aria-hidden="true" style="position: absolute; right: -60px; top: 70px; width: 230px; transform: rotate(18deg); filter: drop-shadow(0 16px 20px rgba(53,75,73,0.25))">
-<div style="position: absolute; left: 26px; top: 300px; width: 300px; background: #ffffff; padding: 8px 8px 8px; transform: rotate(-3deg); box-shadow: 0 12px 22px rgba(53,75,73,0.25)">
-<img src="foto/sebelum.jpg" alt="Gigi sebelum bleaching" style="width: 100%; height: 174px; object-fit: cover; display: block">
-<span style="position: absolute; left: 16px; top: 16px; background: #FFFDF8; color: #354B49; font-size: 13px; font-weight: 700; border-radius: 999px; padding: 5px 12px">Sebelum</span>
+<div style="position: absolute; left: 34px; top: 206px; width: 472px; background: #ffffff; border-radius: 14px; padding: 14px; box-shadow: 0 11px 22px rgba(53,75,73,0.2); transform: rotate(-1.2deg)">
+<div style="position: relative; height: 194px; border-radius: 7px; overflow: hidden"><img src="foto/sebelum.jpg" alt="Sebelum perawatan" style="width: 100%; height: 100%; object-fit: cover; display: block"><span style="position: absolute; left: 9px; top: 9px; background: #FFFDF8; font-size: 14px; font-weight: 700; border-radius: 6px; padding: 4px 10px">Sebelum</span></div>
+<div style="position: relative; height: 194px; border-radius: 7px; overflow: hidden; margin-top: 11px"><img src="foto/sesudah.jpg" alt="Sesudah perawatan" style="width: 100%; height: 100%; object-fit: cover; display: block"><span style="position: absolute; left: 9px; top: 9px; background: #28CDBD; font-size: 14px; font-weight: 700; border-radius: 6px; padding: 4px 10px">Sesudah</span></div>
 </div>
-<div style="position: absolute; right: 26px; top: 450px; width: 320px; background: #ffffff; padding: 8px; transform: rotate(2.5deg); box-shadow: 0 18px 30px rgba(53,75,73,0.35)">
-<img src="foto/sesudah.jpg" alt="Gigi sesudah bleaching" style="width: 100%; height: 194px; object-fit: cover; display: block">
-<span style="position: absolute; left: 16px; top: 16px; background: #354B49; color: #FFFDF8; font-size: 13px; font-weight: 700; border-radius: 999px; padding: 5px 12px">Sesudah</span>
-</div>
-<div style="position: absolute; left: 32px; bottom: 30px; width: 200px; color: #354B49; font-size: 13px; font-weight: 600; line-height: 1.4">Hasil tiap orang bisa berbeda-beda.</div>
+<div style="position: absolute; left: 34px; bottom: 31px; font-size: 15px; font-weight: 500">Hasil tiap orang bisa berbeda-beda.</div>
 </div>
 </body>
 </html>
